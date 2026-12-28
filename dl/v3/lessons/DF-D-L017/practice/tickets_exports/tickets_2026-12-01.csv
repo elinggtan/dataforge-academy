@@ -1,0 +1,5 @@
+ticket_id,opened_on,channel,status
+T1001,2026-12-01,Email,Closed
+T1002,2026-12-01,Chat,Open
+T1003,2026-12-01,Phone,Closed
+T1004,2026-12-01,"Chat, WhatsApp",Pending

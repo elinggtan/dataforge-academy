@@ -1,0 +1,121 @@
+product_id,product_name,category,list_price_usd,unit_cost_usd,launch_date
+P0001,Office Supplies item 001,Office Supplies,26,17.83,2023-04-15
+P0002,Packaging item 002,Packaging,17,12.28,2024-05-30
+P0003,Safety Equipment item 003,Safety Equipment,90,57.03,2024-04-16
+P0004,Electronics item 004,Electronics,49,23.95,2024-05-30
+P0005,Furniture item 005,Furniture,228,133.63,2022-08-09
+P0006,Cleaning item 006,Cleaning,6,3.60,2024-08-14
+P0007,Tools item 007,Tools,12,7.94,2023-01-10
+P0008,Training Courses item 008,Training Courses,836,497.79,2024-12-12
+P0009,Office Supplies item 009,Office Supplies,15,10.94,2024-12-04
+P0010,Packaging item 010,Packaging,23,11.41,2023-05-09
+P0011,Safety Equipment item 011,Safety Equipment,151,107.97,2024-04-22
+P0012,Electronics item 012,Electronics,763,435.43,2022-09-07
+P0013,Furniture item 013,Furniture,810,474.91,2024-04-19
+P0014,Cleaning item 014,Cleaning,24,16.46,2024-09-21
+P0015,Tools item 015,Tools,25,16.69,2023-10-01
+P0016,Training Courses item 016,Training Courses,791,566.22,2023-02-02
+P0017,Office Supplies item 017,Office Supplies,18,9.81,2024-01-14
+P0018,Packaging item 018,Packaging,24,11.89,2024-01-31
+P0019,Safety Equipment item 019,Safety Equipment,54,39.15,2023-02-28
+P0020,Electronics item 020,Electronics,806,479.89,2023-10-15
+P0021,Furniture item 021,Furniture,176,95.48,2024-04-24
+P0022,Cleaning item 022,Cleaning,17,8.64,2024-06-09
+P0023,Tools item 023,Tools,90,42.37,2024-10-27
+P0024,Training Courses item 024,Training Courses,1045,502.86,2023-02-25
+P0025,Office Supplies item 025,Office Supplies,37,18.64,2023-11-25
+P0026,Packaging item 026,Packaging,10,7.09,2022-10-30
+P0027,Safety Equipment item 027,Safety Equipment,161,90.98,2024-08-27
+P0028,Electronics item 028,Electronics,468,323.79,2023-03-09
+P0029,Furniture item 029,Furniture,119,56.59,2024-06-06
+P0030,Cleaning item 030,Cleaning,11,5.31,2023-12-13
+P0031,Tools item 031,Tools,25,17.38,2023-01-10
+P0032,Training Courses item 032,Training Courses,702,471.51,2022-10-20
+P0033,Office Supplies item 033,Office Supplies,4,2.60,2023-11-15
+P0034,Packaging item 034,Packaging,22,10.01,2024-10-13
+P0035,Safety Equipment item 035,Safety Equipment,83,48.91,2024-03-13
+P0036,Electronics item 036,Electronics,510,239.11,2023-10-16
+P0037,Furniture item 037,Furniture,1163,845.15,2022-07-26
+P0038,Cleaning item 038,Cleaning,29,17.62,2024-09-30
+P0039,Tools item 039,Tools,230,112.19,2023-02-18
+P0040,Training Courses item 040,Training Courses,613,329.83,2023-12-05
+P0041,Office Supplies item 041,Office Supplies,10,4.85,2023-09-11
+P0042,Packaging item 042,Packaging,7,3.69,2023-12-29
+P0043,Safety Equipment item 043,Safety Equipment,112,65.98,2023-08-27
+P0044,Electronics item 044,Electronics,713,509.85,2023-01-13
+P0045,Furniture item 045,Furniture,590,430.55,2024-05-02
+P0046,Cleaning item 046,Cleaning,8,4.39,2024-08-20
+P0047,Tools item 047,Tools,165,120.12,2023-05-14
+P0048,Training Courses item 048,Training Courses,614,460.12,2024-04-10
+P0049,Office Supplies item 049,Office Supplies,33,24.71,2024-08-04
+P0050,Packaging item 050,Packaging,2,1.03,2022-08-17
+P0051,Safety Equipment item 051,Safety Equipment,123,74.88,2024-11-20
+P0052,Electronics item 052,Electronics,545,333.39,2024-02-22
+P0053,Furniture item 053,Furniture,400,188.90,2023-12-17
+P0054,Cleaning item 054,Cleaning,24,17.86,2024-01-11
+P0055,Tools item 055,Tools,82,42.84,2023-10-21
+P0056,Training Courses item 056,Training Courses,1024,604.13,2024-03-05
+P0057,Office Supplies item 057,Office Supplies,17,7.89,2024-05-09
+P0058,Packaging item 058,Packaging,3,1.57,2024-06-10
+P0059,Safety Equipment item 059,Safety Equipment,35,18.51,2024-07-19
+P0060,Electronics item 060,Electronics,201,138.36,2024-08-05
+P0061,Furniture item 061,Furniture,271,182.49,2022-11-05
+P0062,Cleaning item 062,Cleaning,19,8.75,2022-12-19
+P0063,Tools item 063,Tools,96,57.82,2024-07-30
+P0064,Training Courses item 064,Training Courses,390,198.33,2023-04-02
+P0065,Office Supplies item 065,Office Supplies,38,24.38,2023-09-29
+P0066,Packaging item 066,Packaging,11,7.53,2024-09-08
+P0067,Safety Equipment item 067,Safety Equipment,39,26.02,2024-08-14
+P0068,Electronics item 068,Electronics,88,50.27,2023-11-30
+P0069,Furniture item 069,Furniture,482,267.24,2023-07-13
+P0070,Cleaning item 070,Cleaning,17,9.36,2024-02-12
+P0071,Tools item 071,Tools,242,131.10,2023-01-29
+P0072,Training Courses item 072,Training Courses,1156,688.11,2024-05-13
+P0073,Office Supplies item 073,Office Supplies,22,13.32,2023-05-21
+P0074,Packaging item 074,Packaging,7,5.06,2022-08-12
+P0075,Safety Equipment item 075,Safety Equipment,52,35.82,2022-12-10
+P0076,Electronics item 076,Electronics,537,311.04,2024-06-25
+P0077,Furniture item 077,Furniture,347,247.75,2023-12-13
+P0078,Cleaning item 078,Cleaning,19,13.08,2023-04-23
+P0079,Tools item 079,Tools,178,100.06,2022-07-21
+P0080,Training Courses item 080,Training Courses,1162,829.63,2023-02-14
+P0081,Office Supplies item 081,Office Supplies,8,5.39,2023-04-11
+P0082,Packaging item 082,Packaging,5,2.72,2024-03-20
+P0083,Safety Equipment item 083,Safety Equipment,92,48.84,2023-05-17
+P0084,Electronics item 084,Electronics,655,376.45,2022-11-20
+P0085,Furniture item 085,Furniture,192,137.21,2023-01-20
+P0086,Cleaning item 086,Cleaning,27,14.15,2023-11-21
+P0087,Tools item 087,Tools,237,151.07,2024-12-08
+P0088,Training Courses item 088,Training Courses,660,330.81,2023-09-02
+P0089,Office Supplies item 089,Office Supplies,13,7.81,2024-12-29
+P0090,Packaging item 090,Packaging,18,9.97,2024-03-28
+P0091,Safety Equipment item 091,Safety Equipment,26,13.21,2024-01-31
+P0092,Electronics item 092,Electronics,722,468.99,2022-10-17
+P0093,Furniture item 093,Furniture,800,439.57,2023-01-12
+P0094,Cleaning item 094,Cleaning,17,12.42,2023-01-12
+P0095,Tools item 095,Tools,148,85.99,2022-09-08
+P0096,Training Courses item 096,Training Courses,1129,601.01,2022-08-20
+P0097,Office Supplies item 097,Office Supplies,33,18.14,2024-07-30
+P0098,Packaging item 098,Packaging,7,4.45,2024-02-02
+P0099,Safety Equipment item 099,Safety Equipment,102,55.82,2023-08-28
+P0100,Electronics item 100,Electronics,176,94.76,2024-07-05
+P0101,Furniture item 101,Furniture,706,363.10,2026-06-25
+P0102,Cleaning item 102,Cleaning,5,3.65,2025-06-17
+P0103,Tools item 103,Tools,53,34.89,2026-02-20
+P0104,Training Courses item 104,Training Courses,305,184.51,2025-04-24
+P0105,Office Supplies item 105,Office Supplies,11,6.71,2026-05-05
+P0106,Packaging item 106,Packaging,11,7.13,2025-09-25
+P0107,Safety Equipment item 107,Safety Equipment,122,57.62,2025-10-01
+P0108,Electronics item 108,Electronics,185,138.61,2026-07-09
+P0109,Furniture item 109,Furniture,903,477.80,2026-03-27
+P0110,Cleaning item 110,Cleaning,27,12.78,2025-12-20
+P0111,Tools item 111,Tools,70,49.30,2025-06-08
+P0112,Training Courses item 112,Training Courses,316,207.85,2025-05-24
+P0113,Office Supplies item 113,Office Supplies,8,4.79,2025-12-31
+P0114,Packaging item 114,Packaging,6,3.32,2025-12-04
+P0115,Safety Equipment item 115,Safety Equipment,25,17.87,2026-04-13
+P0116,Electronics item 116,Electronics,851,553.76,2025-08-27
+P0117,Furniture item 117,Furniture,680,310.56,2025-08-23
+P0118,Cleaning item 118,Cleaning,20,12.57,2025-02-18
+P0119,Tools item 119,Tools,106,64.67,2025-08-11
+P0120,Training Courses item 120,Training Courses,1200,628.01,2025-08-12

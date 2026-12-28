@@ -1,0 +1,9 @@
+order_id,line_no,order_date,customer,member_id,drink,qty,amount,channel
+A01,1,2026-03-01,Ana,M01,Latte,1,8.00,Counter
+A01,2,2026-03-01,Ana,M01,Matcha,1,10.00,Counter
+A02,1,2026-03-01,Mei,,Matcha,1,10.00,Online
+A03,1,2026-03-02,Ravi,M07,Latte,2,16.00,Online
+A04,1,2026-03-02,Siti,,Matcha,3,30.00,Online
+A05,1,2026-03-03,Ana,M01,Matcha,2,20.00,Counter
+A06,1,2026-04-01,Ana,M01,Mocha,1,9.50,Counter
+A06,2,2026-04-01,Ana,M01,Matcha,1,10.00,Counter

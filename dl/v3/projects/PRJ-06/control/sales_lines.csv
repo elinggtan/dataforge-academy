@@ -1,0 +1,7 @@
+line_id,month,product_id,currency,quantity,net_amount_local
+L1,2026-10,P1,USD,2,50.00
+L2,2026-10,P1,EUR,3,80.00
+L3,2026-10,P2,GBP,1,25.00
+L4,2026-10,P2,USD,-1,-40.00
+L5,2026-10,P3,EUR,4,16.00
+L6,2026-10,P1,EUR,1,10.01

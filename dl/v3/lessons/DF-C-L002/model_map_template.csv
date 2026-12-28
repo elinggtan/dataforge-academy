@@ -1,0 +1,3 @@
+table_name,role,grain,key,connects_to,one_side_or_many_side,notes
+fact_orders,fact,one row per order line,line_id,"dim_branch, dim_drink, dim_member",many,branch_id / drink_id / member_id 指向维度表
+dim_branch,dimension,one row per branch,branch_id,fact_orders,one,branch_id 不能重复

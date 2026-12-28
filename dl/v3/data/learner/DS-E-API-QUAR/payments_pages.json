@@ -1,0 +1,70 @@
+{
+ "pages": {
+  "1": [
+   {
+    "payment_id": "P-0001",
+    "amount_usd": "40.00",
+    "status": "settled"
+   },
+   {
+    "payment_id": "P-0002",
+    "amount_usd": "55.50",
+    "status": "settled"
+   },
+   {
+    "payment_id": "P-0003",
+    "amount_usd": "12.00",
+    "status": "pending"
+   },
+   {
+    "payment_id": "P-0004",
+    "amount_usd": "80.00",
+    "status": "settled"
+   },
+   {
+    "payment_id": "P-0005",
+    "amount_usd": "20.00",
+    "status": "settled"
+   }
+  ],
+  "2": [
+   {
+    "payment_id": "P-0003",
+    "amount_usd": "12.00",
+    "status": "pending"
+   },
+   {
+    "payment_id": "P-0005",
+    "amount_usd": "25.00",
+    "status": "settled"
+   },
+   {
+    "payment_id": "P-0006",
+    "amount_usd": "99.90",
+    "status": "failed"
+   },
+   {
+    "payment_id": "P-0007",
+    "amount_usd": "15.00",
+    "status": "pending"
+   }
+  ],
+  "3": [
+   {
+    "payment_id": "P-0007",
+    "amount_usd": "15.00",
+    "status": "settled"
+   },
+   {
+    "payment_id": "P-0008",
+    "amount_usd": "60.00",
+    "status": "settled"
+   },
+   {
+    "payment_id": "P-0009",
+    "amount_usd": "33.30",
+    "status": "settled"
+   }
+  ]
+ }
+}

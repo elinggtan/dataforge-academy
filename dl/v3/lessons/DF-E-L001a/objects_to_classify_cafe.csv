@@ -1,0 +1,9 @@
+FragmentID,Code
+C1,"t.ListColumns(""Item"")"
+C2,"ThisWorkbook.Worksheets(""Lines"").Range(""F7"").Value2"
+C3,ThisWorkbook
+C4,"ws.Cells(7, 6)"
+C5,"ws.ListObjects(""CafeLines"")"
+C6,t.ListRows(2)
+C7,"ThisWorkbook.Worksheets(""Master"")"
+C8,"t.ListColumns(""Amount"").DataBodyRange"

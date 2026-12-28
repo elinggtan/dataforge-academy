@@ -1,0 +1,9 @@
+order_ref,supplier,sku,qty_ordered,unit_cost_rm
+R-101,S-TEA,Tea tin,12,18.50
+R-102,S-BOX,Gift box,50,2.40
+R-103,S-TEA,Tea bag 100s,8,32.00
+R-104,S-RIB,Ribbon roll,10,4.75
+R-105,S-BOX,Mailer box,40,1.90
+R-106,S-TEA,Tea tin,6,18.50
+R-107,S-CARD,Thank-you card,100,0.35
+R-108,S-RIB,Ribbon roll,20,4.75

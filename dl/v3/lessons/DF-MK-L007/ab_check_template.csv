@@ -1,0 +1,13 @@
+metric,excel_formula_to_complete,value
+visitors_a_clean,"=COUNTIFS(B:B,""A"",C:C,____)",
+visitors_b_clean,"=COUNTIFS(B:B,""B"",C:C,____)",
+orders_a_clean,"=COUNTIFS(B:B,""A"",C:C,""A"",E:E,____)",
+orders_b_clean,"=COUNTIFS(B:B,""B"",C:C,""B"",E:E,____)",
+cr_a_pct,"=ROUND(orders_a_clean/____*100,2)",
+cr_b_pct,"=ROUND(orders_b_clean/____*100,2)",
+diff_pp,=cr_b_pct-____,
+pooled_rate,=(orders_a_clean+orders_b_clean)/(____+____),
+se_pp,=SQRT(pooled_rate*(1-pooled_rate)*(1/visitors_a_clean+1/visitors_b_clean))*100,
+z,=diff_pp/____,
+split_check,"=(COUNTIF(B:B,""B"")-COUNTIF(B:B,""A""))/SQRT(____)",
+needed_per_version,=16*0.05*(1-0.05)/____^2,

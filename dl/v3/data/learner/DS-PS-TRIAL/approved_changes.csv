@@ -1,0 +1,5 @@
+EmpID,WageCode,ExpectedDelta,Note
+2201,OT,60,Late OT claim approved
+2205,RETRO,75,Back pay approved
+2206,ORD,1950,New starter
+2204,ALLOW,-45,Allowance stopped

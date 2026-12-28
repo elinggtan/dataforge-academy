@@ -1,0 +1,151 @@
+{
+ "invoices": [
+  {
+   "file": "INV-001.pdf",
+   "arrived": "2026-12-07T12:00:00",
+   "vendor": "Vendor 01 (fictional)",
+   "amount_usd": "1200.00"
+  },
+  {
+   "file": "INV-002.pdf",
+   "arrived": "2026-12-07T15:00:00",
+   "vendor": "Vendor 02 (fictional)",
+   "amount_usd": "4999.99"
+  },
+  {
+   "file": "INV-003.pdf",
+   "arrived": "2026-12-07T18:00:00",
+   "vendor": "Vendor 03 (fictional)",
+   "amount_usd": "5000.00"
+  },
+  {
+   "file": "INV-004.pdf",
+   "arrived": "2026-12-07T21:00:00",
+   "vendor": "Vendor 04 (fictional)",
+   "amount_usd": "7800.50"
+  },
+  {
+   "file": "INV-005.pdf",
+   "arrived": "2026-12-08T00:00:00",
+   "vendor": "Vendor 05 (fictional)",
+   "amount_usd": "12500.00"
+  },
+  {
+   "file": "INV-006.pdf",
+   "arrived": "2026-12-08T03:00:00",
+   "vendor": "Vendor 06 (fictional)",
+   "amount_usd": "19999.00"
+  },
+  {
+   "file": "INV-007.pdf",
+   "arrived": "2026-12-08T06:00:00",
+   "vendor": "Vendor 07 (fictional)",
+   "amount_usd": "20000.00"
+  },
+  {
+   "file": "INV-008.pdf",
+   "arrived": "2026-12-08T09:00:00",
+   "vendor": "Vendor 08 (fictional)",
+   "amount_usd": "26400.00"
+  },
+  {
+   "file": "INV-009.pdf",
+   "arrived": "2026-12-08T12:00:00",
+   "vendor": "Vendor 09 (fictional)",
+   "amount_usd": "3100.00"
+  },
+  {
+   "file": "INV-010.pdf",
+   "arrived": "2026-12-08T15:00:00",
+   "vendor": "Vendor 10 (fictional)",
+   "amount_usd": "8800.00"
+  },
+  {
+   "file": "INV-011.pdf",
+   "arrived": "2026-12-08T18:00:00",
+   "vendor": "Vendor 11 (fictional)",
+   "amount_usd": "45210.75"
+  },
+  {
+   "file": "INV-012.pdf",
+   "arrived": "2026-12-08T21:00:00",
+   "vendor": "Vendor 12 (fictional)",
+   "amount_usd": "950.00"
+  },
+  {
+   "file": "INV-013.pdf",
+   "arrived": "2026-12-09T00:00:00",
+   "vendor": "Vendor 13 (fictional)",
+   "amount_usd": "6400.00"
+  }
+ ],
+ "approval_responses": [
+  {
+   "file": "INV-003.pdf",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 5
+  },
+  {
+   "file": "INV-004.pdf",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 30
+  },
+  {
+   "file": "INV-005.pdf",
+   "approver": "manager",
+   "response": "Reject",
+   "after_hours": 2
+  },
+  {
+   "file": "INV-006.pdf",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 1
+  },
+  {
+   "file": "INV-007.pdf",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 4
+  },
+  {
+   "file": "INV-007.pdf",
+   "approver": "finance_director",
+   "response": "Approve",
+   "after_hours": 20
+  },
+  {
+   "file": "INV-008.pdf",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 3
+  },
+  {
+   "file": "INV-010.pdf",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 47
+  },
+  {
+   "file": "INV-011.pdf",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 6
+  },
+  {
+   "file": "INV-011.pdf",
+   "approver": "finance_director",
+   "response": "Reject",
+   "after_hours": 10
+  },
+  {
+   "file": "INV-008.pdf",
+   "approver": "backup_finance_director",
+   "response": "Approve",
+   "after_hours": 3
+  }
+ ],
+ "simulation_ends": "2026-12-13T09:00:00"
+}

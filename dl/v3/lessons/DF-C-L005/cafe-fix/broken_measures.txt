@@ -1,0 +1,8 @@
+-- Measures written by a colleague for cafe_sales (table from DF-C-L004/cafe-bi). Three of them give wrong numbers.
+Sales RM = SUM ( cafe_sales[net_rm] )
+Cost RM = SUM ( cafe_sales[cost_rm] )
+Orders = COUNT ( cafe_sales[order_id] )
+Avg Order RM = [Sales RM] / COUNTROWS ( cafe_sales )
+-- calculated column on cafe_sales:
+Line Margin % = DIVIDE ( cafe_sales[net_rm] - cafe_sales[cost_rm], cafe_sales[net_rm] )
+Margin % = AVERAGE ( cafe_sales[Line Margin %] )

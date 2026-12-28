@@ -1,0 +1,13 @@
+StepID,Description
+ACCUMULATE,第二轮：三个条件都相等的行，笔数加 1、金额加上这一行的金额
+CHECK_AMOUNT,第一轮：LineID 不是空的之后，看这一行的金额：空白或不是数值就记下问题（0 和负数是合法数值）
+CHECK_DUPLICATE,第一轮：键和金额都检查过后，把 LineID、EmpID、Period、WageType、Amount 规范化（去空格、统一大写、金额到分）拼成一串；同一 LineID 以前出现过：整串一样 → 记为完整重复；有任何一处不同 → 记为冲突，记下这一组所有行号
+CHECK_KEY,第一轮：每一行先看 LineID 是否空白、EmpID 是否空白或不是文字（会丢前导零）；有问题就记下行号
+FIND_COLUMNS,按表头名找到 LineID、EmpID、Period、WageType、Amount 五列，缺任何一列就停止
+LOOP_CHECK_ROWS,第一轮：For i = 1 To 表的数据行数（只检查，不加总）
+LOOP_SUM_ROWS,第二轮：再走一遍；同一个 LineID 只看它第一次出现的那一行（完整重复因此只算一次）
+MATCH_CRITERIA,第二轮：员工、期间、项目三项（规范化后）都相等才继续
+READ_CRITERIA,从 Practice 读员工、期间、项目，任何一个为空就停止
+REPORT,第二轮结束后显示员工、期间、项目、笔数、合计
+SET_TABLE,Set t = 工作表 Lines 的 PayLines 表
+STOP_IF_ISSUES,第一轮结束：只要记下了任何问题，就列出每个问题和行号并停止，不进入第二轮、不显示合计

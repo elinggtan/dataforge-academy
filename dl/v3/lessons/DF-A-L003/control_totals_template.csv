@@ -1,0 +1,10 @@
+measure,value,source_file,how_calculated,note
+previous_raw,,,SUM of previous export as received,
+previous_approved,,,"SUM of approved/control file, previous period only",
+current_raw,,,SUM of current export as received,
+current_cleaned,,,SUM after written rules only (identical duplicate line counted once),list removed lines
+current_approved,,,"SUM of approved/control file, current period only",
+raw_change,,,current_raw - previous_raw,
+cleaned_change,,,current_cleaned - previous_cleaned (= previous_raw when previous has no duplicates),
+approved_change,,,current_approved - previous_approved,
+cleaned_minus_approved,,,current_cleaned - current_approved,if not 0: which ID?

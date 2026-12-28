@@ -1,0 +1,9 @@
+step,question,how_to_check,decision
+1,Grain 是什么？一行 = 一条源行（Line ID）还是每人每代码一行？,看有没有 Line ID 栏；同一员工同一代码出现几行,有 Line ID → 明细表；没有 → 只能标「疑似」交业务确认
+2,同一个 Line ID 出现几次？,"=COUNTIFS([LineID],[@LineID])",1 次正常；2 次以上进入第 3 步
+3,重复的几行是否每一栏都一样？,把所有栏用 & 接成一个全行键，再 COUNTIFS 全行键,全一样 → EXACT_DUPLICATE 只算一次；有一栏不同 → CONFLICT 隔离
+4,负数行有没有 RefLineID 指向原行？,找 RefLineID 指向的那一行，两行金额相加 = 0,是 → REVERSAL 两行都保留；否 → 记下来问
+5,OriginPeriod 和 Period 一样吗？,=[@OriginPeriod]<>[@Period],不一样 → RETRO 追补，在本期付、计入本期
+6,小时、天数、份数、金额有没有混在一起加？,只把 UnitType = HRS 的 Units 加进 hours,不同单位分栏，金额单独一栏
+7,Gross 用了哪张映射表？,XLOOKUP 映射，找不到写 NOT MAPPED,只加 CountsInGross = Y；NOT MAPPED 停下来问
+8,总额互验,汇总表 amount 合计 = 原表有效行 Amount 合计（去掉多算的重复和隔离行）,对不上就回到第 2 步

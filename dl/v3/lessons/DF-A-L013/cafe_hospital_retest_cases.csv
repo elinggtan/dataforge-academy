@@ -1,0 +1,4 @@
+case_id,sheet_cells,formula_in_red_cell
+D1,A2=Bangsar (new); B2=0; C2=450,=(C2-B2)/B2
+D2,"A2:B4=Latte 8 / Matcha 10 / Mocha 12; D2=""Matcha "" (7 characters)","=INDEX(B2:B4,MATCH(D2,A2:A4,0))"
+D3,"B2:B5=120,120,0,108; C4=daily report not sent - 0 typed as placeholder",=AVERAGE(B2:B5)

@@ -1,0 +1,13 @@
+dept_id,dept_name,ot_eligible_department
+FIN,Finance,N
+HRP,People & Payroll,N
+SAL,Sales,N
+MKT,Marketing,N
+OPS,Operations,Y
+WHS,Warehouse,Y
+CSV,Customer Service,Y
+TEC,Technology,N
+PRC,Procurement,N
+LEG,Legal,N
+PMO,Projects,N
+EXE,Executive,N

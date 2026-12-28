@@ -1,0 +1,5 @@
+    Renamed  = Table.RenameColumns(Promoted,
+                   {{"member_id", "employee_id"}, {"item", "pay_code"},
+                    {"amount_rm", "gross_aud"}, {"approved_rm", "approved_gross_aud"},
+                    {"branch", "department"}, {"start_month", "active_from"}, {"end_month", "active_to"}},
+                   MissingField.Ignore),

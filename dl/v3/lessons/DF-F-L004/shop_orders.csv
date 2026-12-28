@@ -1,0 +1,36 @@
+order_no,buyer_id,paid_date,platform,status
+S001,B001,2026-03-02,Shopee,Paid
+S002,B002,2026-03-05,Lazada,Paid
+S003,B003,2026-03-09,Shopee,Paid
+S004,B001,2026-03-15,Shopee,Paid
+S005,B004,2026-03-20,TikTok Shop,Paid
+S006,B005,2026-03-28,Lazada,Paid
+S007,B013,2026-03-30,Shopee,Cancelled
+S008,B001,2026-04-03,Shopee,Paid
+S009,B006,2026-04-05,Lazada,Paid
+S010,B003,2026-04-10,Shopee,Paid
+S011,B007,2026-04-12,TikTok Shop,Paid
+S012,B008,2026-04-18,Shopee,Paid
+S013,B003,2026-04-22,Shopee,Paid
+S014,B009,2026-04-26,Lazada,Paid
+S015,B002,2026-04-30,Lazada,Cancelled
+S016,B006,2026-05-02,Lazada,Paid
+S017,B001,2026-05-06,Shopee,Paid
+S018,B010,2026-05-08,TikTok Shop,Paid
+S019,B004,2026-05-11,TikTok Shop,Paid
+S020,B002,2026-05-13,Lazada,Paid
+S021,B008,2026-05-14,Shopee,Paid
+S022,B011,2026-05-16,Shopee,Paid
+S023,B008,2026-05-20,Shopee,Paid
+S024,B012,2026-05-25,Lazada,Paid
+S025,B013,2026-05-27,Shopee,Paid
+S026,B007,2026-06-04,TikTok Shop,Paid
+S027,B006,2026-06-09,Lazada,Paid
+S028,B010,2026-06-11,TikTok Shop,Paid
+S029,B009,2026-06-15,Lazada,Paid
+S030,B013,2026-06-19,Shopee,Paid
+S031,B005,2026-06-21,Lazada,Paid
+S032,B012,2026-06-24,Lazada,Paid
+S033,B011,2026-07-03,Shopee,Paid
+S034,B010,2026-07-15,TikTok Shop,Paid
+S035,B010,2026-07-28,TikTok Shop,Paid

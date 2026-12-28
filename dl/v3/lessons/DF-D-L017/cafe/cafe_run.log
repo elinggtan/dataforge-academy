@@ -1,0 +1,9 @@
+2026-12-03 07:00:00 INFO    started run
+2026-12-03 07:00:01 INFO    processed file orders_2026-12-01.csv rows=3
+2026-12-03 07:00:02 INFO    processed file orders_2026-12-02.csv rows=4
+2026-12-03 07:00:02 INFO    skipped orders_2026-12-02 (1).csv (already processed or identical copy)
+2026-12-03 07:00:03 WARNING amount '1,200.00' in orders_2026-12-02.csv had a thousands separator
+2026-12-03 07:00:04 INFO    customer note on A04 says "ERROR on receipt, please reprint"
+2026-12-03 07:00:05 ERROR   could not read orders_2026-12-03.csv: file is open in another program
+2026-12-03 07:00:06 WARNING run finished with 1 error
+2026-12-03 07:00:06 INFO    finished run

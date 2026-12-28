@@ -1,0 +1,12 @@
+line_id,trip,friend_id,item,amount_rm
+K01,T1,F01,Hotel,300
+K02,T1,F02,Food,150
+K03,T1,F03,Fuel,100
+K04,T1,F04,Tickets,120
+K05,T1,F05,Food,90
+K06,T2,F01,Hotel,320
+K07,T2,F02,Food,110
+K08,T2,F03,Fuel,90
+K09,T2,F03,Toll,40
+K10,T2,F04,Tickets,150
+K11,T2,F04,Refund,-30

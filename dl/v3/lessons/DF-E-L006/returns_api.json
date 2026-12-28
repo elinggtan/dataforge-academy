@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "exported_at": "2026-12-27T18:00:00+08:00",
+  "shop": "Kedai Contoh (fictional)",
+  "currency": "MYR"
+ },
+ "returns": [
+  {
+   "rma_id": "R-101",
+   "order_ref": "S-5001",
+   "items": [
+    {
+     "item": "Tumbler",
+     "qty": 1,
+     "refund_rm": "35.00"
+    }
+   ],
+   "reason": "damaged",
+   "courier": {
+    "name": "PosKilat",
+    "tracking": "PK101"
+   }
+  },
+  {
+   "rma_id": "R-102",
+   "order_ref": "S-5004",
+   "items": [
+    {
+     "item": "Mug",
+     "qty": 2,
+     "refund_rm": "18.50"
+    },
+    {
+     "item": "Coaster",
+     "qty": 4,
+     "refund_rm": "4.00"
+    }
+   ],
+   "reason": "wrong item",
+   "courier": null
+  },
+  {
+   "rma_id": "R-103",
+   "order_ref": "S-5007",
+   "items": [
+    {
+     "item": "Tumbler",
+     "qty": 1,
+     "refund_rm": "35.00"
+    },
+    {
+     "item": "Straw set",
+     "qty": 1,
+     "refund_rm": "9.90"
+    }
+   ],
+   "reason": "changed mind"
+  },
+  {
+   "rma_id": "R-104",
+   "order_ref": "S-5010",
+   "items": [
+    {
+     "item": "Mug",
+     "qty": 1,
+     "refund_rm": "18.50"
+    }
+   ],
+   "reason": "damaged",
+   "courier": {
+    "name": "PosKilat",
+    "tracking": "PK104"
+   }
+  },
+  {
+   "rma_id": "R-105",
+   "order_ref": "S-5013",
+   "items": [
+    {
+     "item": "Coaster",
+     "qty": 6,
+     "refund_rm": "4.00"
+    }
+   ],
+   "reason": "wrong item",
+   "courier": {
+    "name": "LajuExpress",
+    "tracking": "LX105"
+   }
+  },
+  {
+   "rma_id": "R-106",
+   "order_ref": "S-5015",
+   "items": [
+    {
+     "item": "Straw set",
+     "qty": 2,
+     "refund_rm": "9.90"
+    },
+    {
+     "item": "Tumbler",
+     "qty": 1,
+     "refund_rm": "35.00"
+    },
+    {
+     "item": "Mug",
+     "qty": 1,
+     "refund_rm": "18.50"
+    }
+   ],
+   "reason": "damaged"
+  },
+  {
+   "rma_id": "R-107",
+   "order_ref": "S-5018",
+   "items": [
+    {
+     "item": "Mug",
+     "qty": 1,
+     "refund_rm": "18.50"
+    }
+   ],
+   "reason": "changed mind",
+   "courier": null
+  },
+  {
+   "rma_id": "R-108",
+   "order_ref": "S-5021",
+   "items": [
+    {
+     "item": "Tumbler",
+     "qty": 2,
+     "refund_rm": "35.00"
+    }
+   ],
+   "reason": "damaged",
+   "courier": {
+    "name": "LajuExpress",
+    "tracking": "LX108"
+   }
+  },
+  {
+   "rma_id": "R-109",
+   "order_ref": "S-5022",
+   "items": [
+    {
+     "item": "Coaster",
+     "qty": 2,
+     "refund_rm": "4.00"
+    },
+    {
+     "item": "Straw set",
+     "qty": 1,
+     "refund_rm": "9.90"
+    }
+   ],
+   "reason": "wrong item",
+   "courier": {
+    "name": "PosKilat",
+    "tracking": "PK109"
+   }
+  }
+ ]
+}

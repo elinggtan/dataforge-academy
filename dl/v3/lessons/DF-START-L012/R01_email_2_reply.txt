@@ -1,0 +1,12 @@
+From: Jun Tan <jun.tan@halamanbooks.example>
+Subject: RE: points numbers
+
+Hi,
+1. Last month = 1 to 30 November 2026, Malaysia time (MYT).
+2. Points earned and points redeemed. Do not include expired points.
+3. Only posted transactions. Leave out anything reversed.
+4. Both stores, Shah Alam and Ipoh, separately and in total.
+5. Show points, plus the RM value of redeemed points (100 points = RM1.00).
+6. An Excel table by 5:00 pm on Tuesday 1 Dec, saved in Reports with a backup.
+Thanks,
+Jun

@@ -1,0 +1,4 @@
+LineID,Day,OrderID,Customer,Item,Kind,Amount
+C901,D03,A17,Ana,Matcha,SALE,10
+C902,D03,A18,Ben,Latte,SALE,8
+C903,D03 ,A19,Lina,Matcha,SALE,10

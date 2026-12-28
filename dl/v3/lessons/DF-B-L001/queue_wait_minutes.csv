@@ -1,0 +1,10 @@
+ticket_no,counter,wait_min
+Q101,Counter 1,4
+Q102,Counter 2,2
+Q103,Counter 1,5
+Q104,Counter 2,3
+Q105,Counter 1,31
+Q106,Counter 2,5
+Q107,Counter 1,3
+Q108,Counter 2,6
+Q109,Counter 1,5

@@ -1,0 +1,9 @@
+SIMULATED TEAM RULES FOR PRACTICE ONLY - not a law, not a real company policy.
+1. Approved means the refund is allowed. It does NOT mean the money has been sent or received.
+2. Payment Status from Finance: Processing = sent to the payment provider, not finished; Settled = provider confirmed;
+   Failed = did not go through, Finance must check details and send again.
+3. Total approved for one order must not be more than the Order Total.
+4. One order may have more than one refund request (partial refunds). Same order + same reason + same amount
+   on two requests = treat the later one as a duplicate request until a lead confirms.
+5. Practice target: Finance sends approved refunds within 3 working days (Mon-Fri) after Approved Date.
+6. Never promise the customer a date for the money to reach their bank. We do not control bank timing.

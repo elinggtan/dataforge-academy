@@ -1,0 +1,8 @@
+check,how_zh,pass_if_zh
+1 Decimal from text,"每个金额写成 Decimal(""19.99"")，不写 Decimal(19.99)",代码里 Decimal( 后面紧跟引号
+2 rounding rule named,quantize 里写 rounding=ROUND_HALF_UP,"Decimal(""2.675"") 得到 2.68"
+3 round each step,subtotal 舍入后才算 discount；discount 舍入后才相减,"D2 (2 x 0.375, 50%) net = 0.37"
+4 currency places,"日元等没有小数的货币用整数位 Decimal(""1"")",JPY 7818.5 -> 7819
+5 parts add back,分摊后 share x 人数 与总额比较，记下 remainder,rounded_sum + remainder = total
+6 no float mixing,"Decimal 不和 float 直接相乘；0.10 写成 Decimal(""0.10"")",没有 TypeError: unsupported operand
+7 company rule first,公司或系统有自己的舍入规则（逐行或总额）时照规则,在说明里写清用的是哪条规则

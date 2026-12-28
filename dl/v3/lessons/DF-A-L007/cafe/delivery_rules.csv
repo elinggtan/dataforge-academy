@@ -1,0 +1,6 @@
+rule,value
+first_biweekly_delivery_date,2027-01-07
+year_start,2027-01-01
+year_end,2027-12-31
+twice_monthly_rule,1st and 15th of each month
+note,Teaching simulation only - fictional cafe

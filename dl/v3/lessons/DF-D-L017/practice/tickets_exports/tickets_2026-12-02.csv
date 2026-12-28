@@ -1,0 +1,4 @@
+ticket_id,opened_on,channel,status
+T1005,2026-12-02,Email,Open
+T1006,2026-12-02,Email,Closed
+T1002,2026-12-02,Chat,Closed

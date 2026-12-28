@@ -1,0 +1,17 @@
+order_id,drink,category,day,cups,status
+W01,Latte,Coffee,Mon,2,Paid
+W02,Matcha,Tea,Mon,1,Paid
+W03,Mocha,Coffee,Mon,1,Pending
+W04,Chai,Tea,Tue,2,Paid
+W05,Lemon Soda,Soda,Tue,1,Pending
+W06,Latte,Coffee,Tue,3,Paid
+W07,Hot Chocolate,Chocolate,Wed,2,Paid
+W08,Americano,Coffee,Wed,1,Refunded
+W09,Matcha,Tea,Wed,2,Paid
+W10,Latte,Coffee,Thu,1,Paid
+W11,Hojicha,Tea,Thu,1,Refunded
+W12,Hot Chocolate,Chocolate,Thu,1,Pending
+W13,Yuzu Soda,Soda,Fri,2,Pending
+W14,Mocha,Coffee,Fri,2,Paid
+W15,Chai,Tea,Fri,1,Paid
+W16,Hot Chocolate,Chocolate,Fri,1,Paid

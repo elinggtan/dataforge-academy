@@ -1,0 +1,9 @@
+need,pattern,check_before_sending
+complete key list from several files,"=SORT(UNIQUE(VSTACK(range1,range2,...)))",every source included? leading zeros / spaces cleaned?
+"total per key, follows the list","=SUMIFS(amount_col,key_col,A2#,...)",uses A2# not A2:A13
+rows to review (OR),"=FILTER(table,(cond1)+(cond2),""no rows to review"")",review is not delete
+rows that meet both (AND),"=FILTER(table,(cond1)*(cond2),""none"")",never AND() inside FILTER
+top N,"=TAKE(SORT(table,col,-1),N)",ties at position N?
+top N without TAKE (Excel 2021),"=INDEX(SORT(table,col,-1),SEQUENCE(N),{1,2})",
+#SPILL!,warning icon -> Select Obstructing Cells; not inside an Excel Table; no merged cells,
+send to Excel 2016/2019 users,Copy -> Paste Special -> Values,they see #NAME? otherwise

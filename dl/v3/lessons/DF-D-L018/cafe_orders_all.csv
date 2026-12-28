@@ -1,0 +1,10 @@
+order_id,line_no,order_date,drink,amount_rm
+A01,1,2026-12-01,Latte,8.00
+A01,2,2026-12-01,Matcha,10.00
+A02,1,2026-12-01,Matcha,10.00
+A03,1,2026-12-02,Latte,8.00
+A04,1,2026-12-02,Matcha,10.00
+A04,2,2026-12-02,Latte,8.00
+A05,1,2026-12-02,Catering box,1200.00
+A06,1,2026-12-03,Matcha,10.00
+A07,1,2026-12-03,Latte,8.00

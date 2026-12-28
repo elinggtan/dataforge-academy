@@ -1,0 +1,7 @@
+{
+ "generated_at": "2026-12-28T09:00:00+08:00",
+ "orders": [
+  {"order_id": "A01", "lines": [{"drink": "Latte", "qty": 1, "unit_price": "8.00"},],},
+  {'order_id': 'A02', "lines": [{"drink": "Matcha", "qty": 1, "unit_price": "10.00"}]}
+ ]
+}

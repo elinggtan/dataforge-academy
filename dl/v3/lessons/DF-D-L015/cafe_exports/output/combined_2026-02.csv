@@ -1,0 +1,8 @@
+order_id,order_date,drink,amount_rm,source_file
+A01,2026-01-05,Latte,8.00,orders_2026-01.csv
+A01,2026-01-05,Matcha,10.00,orders_2026-01.csv
+A02,2026-01-05,Matcha,10.00,orders_2026-01.csv
+A03,2026-01-12,Latte,8.00,orders_2026-01.csv
+B01,2026-02-02,Latte,8.00,orders_2026-02.csv
+B02,2026-02-09,Teh Tarik,5.00,orders_2026-02.csv
+B03,2026-02-16,Matcha,10.00,orders_2026-02.csv

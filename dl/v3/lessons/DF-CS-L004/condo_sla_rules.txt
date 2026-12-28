@@ -1,0 +1,7 @@
+Seri Damai Condo Management - maintenance target (FICTIONAL practice rules)
+Dates: day/month/year. The clock runs 24 hours a day, every day (calendar hours, not business hours).
+Target: Urgent = fix within 4 hours. Normal = fix within 48 hours. Exactly on target still counts as met.
+On Hold (waiting for the resident to give access) is subtracted.
+Remark says "not management scope" -> not applicable.
+Report cutoff: 31/12/2026 18:00. Open requests: already over target -> breached_open; otherwise not_yet_due (left out of the rate).
+Met rate = met / (met + breached + breached_open).

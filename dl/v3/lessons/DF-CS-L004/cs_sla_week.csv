@@ -1,0 +1,28 @@
+Ticket ID,Channel,Priority,Category,Status,Created At,Solved At,Gross Business Min
+TK-0098,Email,P3,Product question,Solved,2026-12-18 17:30,2026-12-21 09:40,70
+TK-0101,Email,P2,Late delivery,Solved,2026-12-21 08:10,2026-12-21 10:45,105
+TK-0102,Chat,P1,Wrong item,Solved,2026-12-21 09:05,2026-12-21 11:00,115
+TK-0103,Web Form,P3,Product question,Solved,2026-12-21 11:20,2026-12-21 15:30,250
+TK-0104,Chat,P2,Refund request,Solved,2026-12-21 14:00,2026-12-22 10:30,330
+TK-0105,Email,P2,Late delivery,Solved,2026-12-21 17:40,2026-12-22 11:40,180
+TK-0106,Email,P1,Payment failed,Solved,2026-12-22 09:00,2026-12-22 12:10,190
+TK-0107,Web Form,P3,Spam,Solved,2026-12-22 10:15,2026-12-22 10:40,25
+TK-0108,Email,P2,Wrong item,Merged,2026-12-22 13:30,2026-12-22 13:50,20
+TK-0109,Chat,P2,Refund request,Solved,2026-12-23 16:50,2026-12-23 17:58,68
+TK-0110,Email,P3,Product question,Solved,2026-12-23 17:59,2026-12-24 09:10,11
+TK-0111,Email,P2,Late delivery,Solved,2026-12-24 16:30,2026-12-28 10:05,155
+TK-0112,Web Form,P3,Product question,Open,2026-12-26 10:00,,180
+TK-0113,Chat,P1,Payment failed,Solved,2026-12-24 10:00,2026-12-24 10:30,30
+TK-0114,Email,P2,Damaged item,Solved,2026-12-22 08:45,2026-12-22 14:30,330
+TK-0115,Web Form,P2,Address change,Solved,2026-12-22 09:40,2026-12-22 10:45,65
+TK-0116,Email,P3,Product question,Solved,2026-12-21 16:00,2026-12-22 11:05,245
+TK-0117,Chat,P2,Late delivery,Solved,2026-12-23 11:00,2026-12-23 11:25,25
+TK-0118,Email,P1,Payment failed,Open,2026-12-24 17:50,,190
+TK-0119,Chat,P2,Late delivery,Solved,2026-12-22 09:50,2026-12-22 10:20,30
+TK-0120,Email,P2,Damaged item,Solved,2026-12-22 09:10,2026-12-22 13:00,230
+TK-0121,Email,P1,Payment failed,Solved,2026-12-21 17:00,2026-12-22 10:20,140
+TK-0122,Web Form,P2,Damaged item,Solved,2026-12-22 09:10,2026-12-22 11:30,140
+TK-0123,Email,P1,Payment failed,Solved,2026-12-22 09:55,2026-12-22 10:40,45
+TK-0124,Chat,P3,Product question,Solved,2026-12-22 09:58,2026-12-22 10:15,17
+TK-0125,Email,P3,Product question,Solved,2026-12-21 15:00,2026-12-22 11:50,350
+TK-0126,Email,P3,Address change,Solved,2026-12-21 11:00,2026-12-22 10:55,535

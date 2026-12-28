@@ -1,0 +1,3 @@
+table_name,notepad_last_ln,source_rows,loaded_rows,id_column,id_still_text,control_total_column,control_total,match
+fact_orders,4,3,3,member_id,yes (007),amount_rm,28.00,yes
+dim_member,3,2,2,member_id,"yes (007, 012)",,,yes

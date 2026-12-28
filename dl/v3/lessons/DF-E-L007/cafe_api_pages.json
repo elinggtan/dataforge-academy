@@ -1,0 +1,92 @@
+{
+ "about": "Fictional cafe orders API saved as a script. For each page, 'responses' lists what the mock server answers on the 1st, 2nd, ... call of that page. Only the last response (200) carries data. No network, no key.",
+ "pages": {
+  "1": {
+   "responses": [
+    {
+     "status": 200
+    }
+   ],
+   "data": [
+    {
+     "line_id": "L1",
+     "order_id": "A01",
+     "customer": "Ana",
+     "drink": "Latte",
+     "amount_rm": "8.00",
+     "status": "paid"
+    },
+    {
+     "line_id": "L2",
+     "order_id": "A01",
+     "customer": "Ana",
+     "drink": "Matcha",
+     "amount_rm": "10.00",
+     "status": "paid"
+    }
+   ],
+   "next_page": 2
+  },
+  "2": {
+   "responses": [
+    {
+     "status": 429,
+     "headers": {
+      "Retry-After": "3"
+     }
+    },
+    {
+     "status": 200
+    }
+   ],
+   "data": [
+    {
+     "line_id": "L2",
+     "order_id": "A01",
+     "customer": "Ana",
+     "drink": "Matcha",
+     "amount_rm": "10.00",
+     "status": "paid"
+    },
+    {
+     "line_id": "L3",
+     "order_id": "A02",
+     "customer": "Mei",
+     "drink": "Matcha",
+     "amount_rm": "10.00",
+     "status": "unpaid"
+    }
+   ],
+   "next_page": 3
+  },
+  "3": {
+   "responses": [
+    {
+     "status": 500
+    },
+    {
+     "status": 200
+    }
+   ],
+   "data": [
+    {
+     "line_id": "L3",
+     "order_id": "A02",
+     "customer": "Mei",
+     "drink": "Matcha",
+     "amount_rm": "10.00",
+     "status": "paid"
+    },
+    {
+     "line_id": "L4",
+     "order_id": "A03",
+     "customer": "Ana",
+     "drink": "Latte",
+     "amount_rm": "8.00",
+     "status": "paid"
+    }
+   ],
+   "next_page": null
+  }
+ }
+}

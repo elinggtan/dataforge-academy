@@ -1,0 +1,122 @@
+Case ID,Opened On,Tags
+TM-0001,2026-09-01,Late delivery
+TM-0002,2026-09-01,damaged 
+TM-0003,2026-09-02,Refund delay
+TM-0004,2026-09-03,Late delivery
+TM-0005,2026-09-04,Damaged
+TM-0006,2026-09-05,refund delay
+TM-0007,2026-09-06,Wrong item
+TM-0008,2026-09-07,late delivery
+TM-0009,2026-09-08,Late Delivery 
+TM-0010,2026-09-08,refund delay
+TM-0011,2026-09-09,late delivery
+TM-0012,2026-09-10,wrong item
+TM-0013,2026-09-11,Late delivery
+TM-0014,2026-09-12,late delivery
+TM-0015,2026-09-13,Late Delivery 
+TM-0016,2026-09-14,Late delivery
+TM-0017,2026-09-15,Refund delay
+TM-0018,2026-09-15,Late Delivery  ; Damaged
+TM-0019,2026-09-16,Damaged
+TM-0020,2026-09-17,damaged 
+TM-0021,2026-09-18,Late Delivery 
+TM-0022,2026-09-19,Late delivery
+TM-0023,2026-09-20,late delivery
+TM-0024,2026-09-21,wrong item
+TM-0025,2026-09-22,Damaged; wrong item
+TM-0026,2026-09-22,wrong item
+TM-0027,2026-09-23,Late Delivery 
+TM-0028,2026-09-24,wrong item
+TM-0029,2026-09-25,Damaged
+TM-0030,2026-09-26,damaged 
+TM-0031,2026-09-27,Refund delay
+TM-0032,2026-09-28,refund delay
+TM-0033,2026-10-01,Wrong item
+TM-0034,2026-10-01,damaged ;Refund delay
+TM-0035,2026-10-02,Damaged
+TM-0036,2026-10-03,wrong item
+TM-0037,2026-10-04,Damaged
+TM-0038,2026-10-05,Late Delivery 
+TM-0039,2026-10-05,Refund delay
+TM-0040,2026-10-06,damaged 
+TM-0041,2026-10-07,Late Delivery 
+TM-0042,2026-10-08,wrong item
+TM-0043,2026-10-09,Wrong item
+TM-0044,2026-10-09,Late Delivery 
+TM-0045,2026-10-10,Wrong item
+TM-0046,2026-10-11,wrong item
+TM-0047,2026-10-12,Damaged ; refund delay
+TM-0048,2026-10-13,Late delivery
+TM-0049,2026-10-13,late delivery
+TM-0050,2026-10-14,damaged 
+TM-0051,2026-10-15,Refund delay
+TM-0052,2026-10-16,wrong item
+TM-0053,2026-10-17,Late Delivery 
+TM-0054,2026-10-17,Late delivery
+TM-0055,2026-10-18,Refund delay
+TM-0056,2026-10-19,Late Delivery 
+TM-0057,2026-10-20,Refund delay
+TM-0058,2026-10-21,late delivery
+TM-0059,2026-10-21,Damaged ; Late delivery
+TM-0060,2026-10-22,Late delivery
+TM-0061,2026-10-23,late delivery
+TM-0062,2026-10-24,damaged 
+TM-0063,2026-10-25,Late delivery
+TM-0064,2026-10-25,damaged 
+TM-0065,2026-10-26,Refund delay
+TM-0066,2026-10-27,Late delivery
+TM-0067,2026-10-28,late delivery
+TM-0068,2026-11-01,Wrong item
+TM-0069,2026-11-01,refund delay
+TM-0070,2026-11-02,Late Delivery 
+TM-0071,2026-11-02,damaged 
+TM-0072,2026-11-03,Damaged
+TM-0073,2026-11-03,Late Delivery 
+TM-0074,2026-11-04,Late delivery
+TM-0075,2026-11-04,wrong item
+TM-0076,2026-11-05,Refund delay
+TM-0077,2026-11-05,wrong item
+TM-0078,2026-11-06,late delivery
+TM-0079,2026-11-06,damaged 
+TM-0080,2026-11-07,Refund delay
+TM-0081,2026-11-07,damaged 
+TM-0082,2026-11-08,Late Delivery  ; wrong item
+TM-0083,2026-11-08,Late delivery
+TM-0084,2026-11-09,late delivery
+TM-0085,2026-11-09,refund delay
+TM-0086,2026-11-10,Wrong item
+TM-0087,2026-11-10,late delivery
+TM-0088,2026-11-11,Wrong item
+TM-0089,2026-11-11,Late delivery
+TM-0090,2026-11-12,Damaged
+TM-0091,2026-11-12,Late Delivery 
+TM-0092,2026-11-13,Late delivery
+TM-0093,2026-11-13,late delivery
+TM-0094,2026-11-14,Late Delivery 
+TM-0095,2026-11-15,Late delivery
+TM-0096,2026-11-15,Damaged
+TM-0097,2026-11-16,Late Delivery 
+TM-0098,2026-11-16,Refund delay
+TM-0099,2026-11-17,late delivery
+TM-0100,2026-11-17,Late Delivery 
+TM-0101,2026-11-18,damaged 
+TM-0102,2026-11-18,Refund delay
+TM-0103,2026-11-19,Late Delivery 
+TM-0104,2026-11-19,Late delivery
+TM-0105,2026-11-20,late delivery
+TM-0106,2026-11-20,Late Delivery  ; refund delay
+TM-0107,2026-11-21,Late delivery
+TM-0108,2026-11-21,late delivery;wrong item
+TM-0109,2026-11-22,Late Delivery 
+TM-0110,2026-11-22,Late delivery
+TM-0111,2026-11-23,late delivery
+TM-0112,2026-11-23,Damaged
+TM-0113,2026-11-24,damaged 
+TM-0114,2026-11-24,late delivery
+TM-0115,2026-11-25,Late Delivery 
+TM-0116,2026-11-25,Refund delay
+TM-0117,2026-11-26,late delivery
+TM-0118,2026-11-26,Late Delivery 
+TM-0119,2026-11-27,refund delay
+TM-0120,2026-11-27,Wrong item
+TM-0121,2026-11-28,damaged 

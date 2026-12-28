@@ -1,0 +1,9 @@
+Complaint tag guide (fictional team guide, version 2)
+Use exactly one of these standard tags in reports:
+- Late Delivery  : parcel arrived after the promised delivery window, or courier delay.
+- Wrong Item     : customer received a different product, size or flavour.
+- Damaged Item   : product arrived broken, cracked or leaking.
+- Refund Delay   : approved refund not received / taking too long.
+- Agent Attitude : customer complains about how an agent spoke or behaved.
+If the tag cell is empty, report it as Untagged and send it back to the team lead. Do not drop it.
+Practice service target (simulated): first response within 60 minutes.

@@ -1,0 +1,4 @@
+batch_id,batch_type,employee_count,gross_rm
+B1,REGULAR,8,26290
+B2,OFFCYCLE,2,570
+B3,LATE_OT,3,515

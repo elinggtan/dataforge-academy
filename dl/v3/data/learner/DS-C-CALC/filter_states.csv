@@ -1,0 +1,7 @@
+state_id,country_filter,channel_filter
+S1,(none),(none)
+S2,MY,(none)
+S3,AU,(none)
+S4,MY,Online
+S5,(none),Online
+S6,AU|MY,Direct

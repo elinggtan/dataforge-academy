@@ -1,0 +1,7 @@
+Member No,Outlet,Day,Order Line,Item,Amount (RM)
+41,OUT1,D09,P1,latte,"1,180.00"
+42,OUT1,D09,P2,Matcha,10.50
+42,OUT1,D09,P3,matcha ,"1,050.00"
+43,OUT2,D09,P4,MOCHA,12.00
+43,OUT2,D09,P5,refund,-12.00
+42,OUT1,D09,P3,matcha ,"1,050.00"

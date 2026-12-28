@@ -1,0 +1,119 @@
+order_id,line_no,item,qty,unit_price_rm
+O1001,1,Mug,1,12.50
+O1001,2,Matcha powder,1,15.90
+O1002,1,Matcha powder,2,8.00
+O1002,2,Drip bags,2,10.00
+O1003,1,Mug,2,8.00
+O1003,2,Latte beans,1,12.50
+O1003,3,Matcha powder,1,15.90
+O1004,1,Drip bags,1,8.00
+O1004,2,Latte beans,1,8.00
+O1005,1,Mug,2,12.50
+O1005,2,Matcha powder,1,10.00
+O1006,1,Matcha powder,1,15.90
+O1007,1,Drip bags,1,10.00
+O1007,2,Matcha powder,1,12.50
+O1008,1,Drip bags,2,15.90
+O1008,2,Mug,1,10.00
+O1008,3,Drip bags,2,15.90
+O1009,1,Latte beans,1,10.00
+O1010,1,Latte beans,1,10.00
+O1011,1,Matcha powder,1,15.90
+O1011,1,Matcha powder,1,15.90
+O1011,2,Matcha powder,1,8.00
+O1012,1,Drip bags,1,12.50
+O1012,2,Drip bags,1,15.90
+O1013,1,Matcha powder,1,15.90
+O1013,2,Matcha powder,1,10.00
+O1014,1,Latte beans,1,15.90
+O1014,2,Mug,2,12.50
+O1015,1,Mug,1,15.90
+O1016,1,Latte beans,1,12.50
+O1017,1,Latte beans,2,8.00
+O1018,1,Drip bags,2,8.00
+O1018,2,Drip bags,2,15.90
+O1018,3,Matcha powder,2,8.00
+O1019,1,Latte beans,1,8.00
+O1019,2,Matcha powder,1,8.00
+O1020,1,Latte beans,1,8.00
+O1020,2,Mug,2,8.00
+O1021,1,Matcha powder,1,15.90
+O1021,2,Matcha powder,1,15.90
+O1022,1,Drip bags,1,12.50
+O1022,2,Matcha powder,1,15.90
+O1022,3,Drip bags,2,10.00
+O1023,1,Drip bags,1,15.90
+O1023,2,Drip bags,1,8.00
+O1024,1,Drip bags,1,8.00
+O1024,2,Matcha powder,1,12.50
+O1025,1,Latte beans,1,15.90
+O1025,2,Latte beans,1,10.00
+O1026,1,Matcha powder,1,8.00
+O1026,2,Latte beans,1,15.90
+O1027,1,Latte beans,1,15.90
+O1028,1,Mug,1,8.00
+O1028,2,Mug,1,12.50
+O1029,1,Latte beans,1,10.00
+O1030,1,Drip bags,2,8.00
+O1030,2,Mug,2,8.00
+O1031,1,Matcha powder,2,8.00
+O1031,2,Latte beans,2,15.90
+O1031,3,Matcha powder,1,8.00
+O1032,1,Latte beans,1,10.00
+O1033,1,Drip bags,2,8.00
+O1033,2,Matcha powder,1,8.00
+O1034,1,Mug,1,8.00
+O1034,2,Drip bags,1,15.90
+O1035,1,Latte beans,1,8.00
+O1036,1,Drip bags,1,8.00
+O1036,2,Matcha powder,2,10.00
+O1036,3,Matcha powder,1,10.00
+O1037,1,Matcha powder,1,12.50
+O1037,2,Latte beans,1,8.00
+O1038,1,Matcha powder,1,10.00
+O1038,2,Mug,1,10.00
+O1039,1,Matcha powder,1,8.00
+O1039,2,Latte beans,1,15.90
+O1040,1,Mug,2,15.90
+O1040,2,Latte beans,2,12.50
+O1040,3,Mug,2,8.00
+O1041,1,Matcha powder,1,15.90
+O1041,2,Mug,1,10.00
+O1042,1,Matcha powder,1,12.50
+O1043,1,Matcha powder,2,8.00
+O1043,2,Matcha powder,2,15.90
+O1043,3,Latte beans,2,15.90
+O1044,1,Mug,1,8.00
+O1045,1,Latte beans,1,12.50
+O1045,2,Matcha powder,1,12.50
+O1046,1,Drip bags,2,8.00
+O1046,2,Latte beans,2,8.00
+O1046,3,Drip bags,1,12.50
+O1047,1,Drip bags,1,12.50
+O1048,1,Mug,2,12.50
+O1048,2,Drip bags,1,15.90
+O1048,3,Matcha powder,1,12.50
+O1049,1,Matcha powder,2,8.00
+O1050,1,Drip bags,2,12.50
+O1050,2,Matcha powder,1,12.50
+O1051,1,Matcha powder,1,15.90
+O1052,1,Matcha powder,2,15.90
+O1052,2,Drip bags,2,12.50
+O1053,1,Matcha powder,1,15.90
+O1053,2,Latte beans,1,12.50
+O1054,1,Drip bags,1,10.00
+O1054,2,Drip bags,2,10.00
+O1055,1,Latte beans,2,15.90
+O1055,2,Latte beans,2,12.50
+O1055,3,Mug,2,12.50
+O1056,1,Mug,1,12.50
+O1056,2,Matcha powder,1,15.90
+O1056,3,Drip bags,1,15.90
+O1057,1,Matcha powder,2,12.50
+O1057,2,Mug,2,15.90
+O1057,3,Latte beans,2,8.00
+O1058,1,Drip bags,1,10.00
+O1058,2,Drip bags,2,15.90
+O1059,1,Mug,1,10.00
+O1059,2,Latte beans,1,8.00
+O1060,1,Latte beans,1,15.90

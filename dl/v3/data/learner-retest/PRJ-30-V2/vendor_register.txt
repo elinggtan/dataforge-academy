@@ -1,0 +1,214 @@
+MAPLE ORBIT SERVICES (FICTIONAL)        PAYROLL REGISTER  SEP 2026        PAGE 1
+EMP NO   ELEMENT        EARNINGS     DEDUCTIONS
+----------------------------------------------------
+700101
+         BASIC           3797.00
+         OT               450.51
+         TAX                             509.70
+         PENSION                         212.38
+         NET PAY         3525.43
+
+700102
+         BASIC           3487.00
+         TAX                             418.44
+         PENSION                         174.35
+         NET PAY         2894.21
+
+700103
+         BASIC           6008.00
+         TAX                             720.96
+         PENSION                         300.40
+         NET PAY         4986.64
+
+700104
+         BASIC           3155.00
+         TAX                             378.60
+         PENSION                         157.75
+         NET PAY         2618.65
+
+700105
+         BASIC           3300.00
+         TAX                             396.00
+         PENSION                         165.00
+         NET PAY         2739.00
+
+----------------------------------------------------
+PAGE TOTAL EARNINGS    20197.51
+
+MAPLE ORBIT SERVICES (FICTIONAL)        PAYROLL REGISTER  SEP 2026        PAGE 2
+EMP NO   ELEMENT        EARNINGS     DEDUCTIONS
+----------------------------------------------------
+700106
+         BASIC           4863.00
+         OT               347.05
+         ALLOW            200.00
+         TAX                             649.21
+         PENSION                         270.50
+         NET PAY         4490.34
+
+700107
+         BASIC           3722.00
+         ALLOW            200.00
+         TAX                             470.64
+         PENSION                         196.10
+         NET PAY         3255.26
+
+700108
+         BASIC           3344.00
+         ALLOW            250.00
+         TAX                             431.28
+         PENSION                         179.70
+         NET PAY         2983.02
+
+700109
+         BASIC           7638.00
+         OT               183.84
+         ALLOW            200.00
+         TAX                             962.62
+         PENSION                         401.09
+         NET PAY         6658.13
+
+----------------------------------------------------
+PAGE TOTAL EARNINGS    20947.89
+
+MAPLE ORBIT SERVICES (FICTIONAL)        PAYROLL REGISTER  SEP 2026        PAGE 3
+EMP NO   ELEMENT        EARNINGS     DEDUCTIONS
+----------------------------------------------------
+700110
+         BASIC           4241.00
+         TAX                             508.92
+         PENSION                         212.05
+         NET PAY         3520.03
+
+700111
+         BASIC           7046.00
+         TAX                             845.52
+         PENSION                         352.30
+         NET PAY         5848.18
+
+700112
+         BASIC           7964.00
+         OT               384.85
+         TAX                            1001.86
+         PENSION                         417.44
+         NET PAY         6929.55
+
+700113
+         BASIC           3563.00
+         OT                72.55
+         TAX                             436.27
+         PENSION                         181.78
+         NET PAY         3017.50
+
+700114
+         BASIC           4829.00
+         ALLOW            250.00
+         TAX                             609.48
+----------------------------------------------------
+PAGE TOTAL EARNINGS    28450.40
+
+MAPLE ORBIT SERVICES (FICTIONAL)        PAYROLL REGISTER  SEP 2026        PAGE 4
+EMP NO   ELEMENT        EARNINGS     DEDUCTIONS
+----------------------------------------------------
+700114 (CONT.)
+         PENSION                         253.95
+         NET PAY         4215.57
+
+700115
+         BASIC           4707.00
+         TAX                             564.84
+         PENSION                         235.35
+         NET PAY         3906.81
+
+700116
+         BASIC           6112.00
+         TAX                             733.44
+         PENSION                         305.60
+         NET PAY         5072.96
+
+700117
+         BASIC           3546.00
+         TAX                             425.52
+         PENSION                         177.30
+         NET PAY         2943.18
+
+700118
+         BASIC           7162.00
+         OT                88.49
+         TAX                             870.06
+         PENSION                         362.52
+         LOAN                           7400.49
+         NET PAY        -1382.58
+
+700119
+----------------------------------------------------
+PAGE TOTAL EARNINGS    21615.49
+
+MAPLE ORBIT SERVICES (FICTIONAL)        PAYROLL REGISTER  SEP 2026        PAGE 5
+EMP NO   ELEMENT        EARNINGS     DEDUCTIONS
+----------------------------------------------------
+700119 (CONT.)
+         BASIC           5232.00
+         OT               409.43
+         TAX                             676.97
+         PENSION                         282.07
+         NET PAY         4682.39
+
+700120
+         BASIC           3082.00
+         OT               470.46
+         TAX                             426.30
+         PENSION                         177.62
+         NET PAY         2948.54
+
+700121
+         BASIC           6085.00
+         OT               331.35
+         TAX                             769.96
+         PENSION                         320.82
+         NET PAY         5325.57
+
+700122
+         BASIC           6839.00
+         TAX                             820.68
+         PENSION                         341.95
+         NET PAY         5676.37
+
+700123
+         BASIC           6816.00
+         ALLOW            300.00
+         TAX                             853.92
+----------------------------------------------------
+PAGE TOTAL EARNINGS    29565.24
+
+MAPLE ORBIT SERVICES (FICTIONAL)        PAYROLL REGISTER  SEP 2026        PAGE 6
+EMP NO   ELEMENT        EARNINGS     DEDUCTIONS
+----------------------------------------------------
+700123 (CONT.)
+         PENSION                         355.80
+         NET PAY         5906.28
+
+700124
+         BASIC           4234.00
+         OT               318.26
+         TAX                             546.27
+         PENSION                         227.61
+         NET PAY         3778.38
+
+700125
+         BASIC           4218.00
+         OT               374.60
+         TAX                             551.11
+         PENSION                         229.63
+         NET PAY         3811.86
+
+700126
+         BASIC           6926.00
+         TAX                             831.12
+         PENSION                         346.30
+         NET PAY         5748.58
+
+----------------------------------------------------
+PAGE TOTAL EARNINGS    16070.86
+
+GRAND TOTAL   EMPLOYEES 26   EARNINGS 136747.39   DEDUCTIONS 30647.54

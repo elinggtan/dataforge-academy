@@ -1,0 +1,5 @@
+OrderLineID,Order ID,Customer,Day,Drink,Amount (RM)
+A01-1,A01,Ana,D05,Latte,8
+A01-2,A01,Ana,D05,Matcha,10
+A02-1,A02,Mei,D05,Matcha,10
+A03-1,A03,Siti,D05,Latte,8

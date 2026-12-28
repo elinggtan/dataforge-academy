@@ -1,0 +1,22 @@
+' DF-E-L003-T04 practice text - DO NOT IMPORT OR RUN. It has 5 planted problems. Line numbers are on the left.
+' DF-E-L003-T04 练习文字 —— 不要导入、不要运行。里面故意放了 5 个问题，左边是行号。
+ 1  Sub CheckOnce()
+ 2      Dim wb As Workbook, key As String, oldCalc As XlCalculation, oldScreen As Boolean
+ 3      On Error Resume Next
+ 4      Set wb = PickDataWorkbook(): If wb Is Nothing Then Exit Sub
+ 5      key = "claims_batch|" & Format(Now, "yyyymmdd_hhnn")
+ 6      If LogHasKey(wb, key) Then Exit Sub
+ 7      wb.SaveCopyAs "C:\Users\Amy\Desktop\backup.xlsx"
+ 8      oldScreen = Application.ScreenUpdating
+ 9      oldCalc = Application.Calculation
+10      Application.ScreenUpdating = False
+11      Application.Calculation = xlCalculationManual
+12      ValidateClaimsIn wb
+13      WriteLog wb, key, "DONE"
+14  Cleanup:
+15      Application.ScreenUpdating = oldScreen
+16      Application.Calculation = xlCalculationAutomatic
+17  Fail:
+18      MsgBox "Stopped: " & Err.Description
+19      Resume Cleanup
+20  End Sub

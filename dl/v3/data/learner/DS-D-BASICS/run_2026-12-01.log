@@ -1,0 +1,18 @@
+2026-12-01 06:00:00 INFO    processed file sales_2026-01.csv rows=3000
+2026-12-01 06:00:07 INFO    processed file sales_2026-02.csv rows=3017
+2026-12-01 06:00:14 INFO    processed file sales_2026-03.csv rows=3034
+2026-12-01 06:00:21 WARNING column renamed in sales_2026-04.csv: 'Net Amount (USD)' -> net_amount_usd
+2026-12-01 06:00:28 INFO    processed file sales_2026-05.csv rows=3068
+2026-12-01 06:00:35 INFO    processed file sales_2026-06.csv rows=3085
+2026-12-01 06:00:42 INFO    processed file sales_2026-07.csv rows=3102
+2026-12-01 06:00:49 INFO    processed file sales_2026-08.csv rows=3119
+2026-12-01 06:00:56 INFO    processed file sales_2026-09.csv rows=3136
+2026-12-01 06:01:03 ERROR   could not parse amount '1,2,3' in sales_2026-10.csv line 3153
+2026-12-01 06:01:10 INFO    processed file sales_2026-11.csv rows=3170
+2026-12-01 06:01:17 INFO    processed file sales_2026-01.csv rows=3187
+2026-12-01 06:01:24 INFO    processed file sales_2026-02.csv rows=3204
+2026-12-01 06:01:31 INFO    processed file sales_2026-03.csv rows=3221
+2026-12-01 06:01:38 WARNING column renamed in sales_2026-04.csv: 'Net Amount (USD)' -> net_amount_usd
+2026-12-01 06:01:45 WARNING column renamed in sales_2026-05.csv: 'Net Amount (USD)' -> net_amount_usd
+2026-12-01 06:01:52 INFO    processed file sales_2026-06.csv rows=3272
+2026-12-01 06:01:59 INFO    processed file sales_2026-07.csv rows=3289

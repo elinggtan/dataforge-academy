@@ -1,0 +1,17 @@
+{
+ "previous": "previous.csv",
+ "current": "current.csv",
+ "approved": "approved.csv",
+ "employees": "employees.csv",
+ "columns": {
+  "line_id": "Source Line",
+  "period": "Pay Period",
+  "employee_id": "Emp No",
+  "pay_code": "Element",
+  "amount": "Amount (AUD)",
+  "approved_amount": "Approved Amount (AUD)"
+ },
+ "id_width": 4,
+ "prev_period": "P07",
+ "curr_period": "P08"
+}

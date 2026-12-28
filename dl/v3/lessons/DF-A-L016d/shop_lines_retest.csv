@@ -1,0 +1,16 @@
+LineNo,OrderNo,Buyer,Category,Week,Amount (RM)
+S2001,N101,Aisha,Bags,W04,59
+S2002,N101,Aisha,Shipping,W04,6
+S2003,N102,Ken,Shoes,W04,120
+S2004,N103,Priya,Bags,W04,45
+S2005,N104,Ken,Bags,W05,59
+S2006,N105,Wei,Shoes,W05,99
+S2007,N105,Wei,Shipping,W05,6
+S2008,N106,Aisha,Shoes,W05,120
+S2009,N106,Aisha,Return,W05,-120
+S2010,N107,Priya,Bags,W06,45
+S2011,N107,Priya,Shipping,W06,6
+S2012,N108,Ken,Shoes,W06,99
+S2013,N109,Wei,Bags,W06,59
+S2014,N110,Aisha,Hats,W06,35
+S2015,N110,Aisha,Shipping,W06,6

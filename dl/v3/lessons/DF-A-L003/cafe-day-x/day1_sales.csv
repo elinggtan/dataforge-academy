@@ -1,0 +1,5 @@
+line_id,day,till,order_id,item,amount_rm
+Y01,D01,T1,A01,Latte,8
+Y02,D01,T1,A01,Matcha,10
+Y03,D01,T2,A02,Matcha,10
+Y04,D01,T2,A03,Cake,12

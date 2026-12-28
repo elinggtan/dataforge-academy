@@ -1,0 +1,7 @@
+EmpID,WageCode,ChangeType,ExpectedDelta,NewCostCentre,Note
+2701,OT,AMOUNT,50,,Late OT claim approved
+2702,ORD,TRANSFER,0,CC40,Transfer to CC40 approved
+2704,ALLOW,AMOUNT,-60,,Allowance stopped
+2705,ORD,AMOUNT,1800,,New starter
+2706,ORD,AMOUNT,80,,Rate increase approved
+2707,RETRO,AMOUNT,120,,Back pay approved

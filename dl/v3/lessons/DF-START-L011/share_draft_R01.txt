@@ -1,0 +1,16 @@
+=== SHARE SIMULATOR (practice only - nothing is sent) ===
+Task: show Jun Hao Lim (Finance - refunds payout) the refund error.
+
+L01  From:        you@petitpack.example
+L02  To:          Jun Hao Lim <junhao.lim@petitpack.example>
+L03  Bcc:         Jun Hao <junhao@fastparcel.example>
+L04  Subject:     Refund check - Water Bottle returns paid twice?
+L05  Folder:      Working\  refund_example_draft.csv   (30 Nov 2026 10:12, has Buyer Email)
+                  Working\  refund_example_final.csv   (30 Nov 2026 10:31, mock IDs, no email)
+L06  Attachment:  refund_example_final.csv
+L07  Attachment:  refunds_nov_master.xlsx   (sheets: Refunds; 1 hidden sheet)
+L08  Link:        refunds_nov_master.xlsx - People in PetitPack with the link - Can edit
+L09  Body:        Hi Jun Hao,
+L10  Body:        Two Water Bottle refunds look like they were paid twice the item price.
+L11  Body:        The buyer is Kelvin Goh, kelvin.g@mail.example, 21 Lorong Kenari.
+L12  Body:        Could you check the payout records? Thanks.

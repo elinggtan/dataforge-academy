@@ -1,0 +1,11 @@
+Expense No,Date,Paid By,Item,Amount (RM),Note
+E01,2026-12-12,Ana,Bus tickets,120.00,
+E02,2026-12-12,Mei,Lunch,68.40,
+E03,2026-12-12,Ken,Hotel deposit,300.00,
+E04,2026-12-13,Ana,Breakfast,RM 45,
+E05,2026-12-13,Mei,Entrance tickets,160.00,
+E06,2026-12-13,Ken,Dinner,150.50,
+E08,2026-12-14,Mei,Snacks,19.90,
+E08,2026-12-14,Mei,Snacks,19.90,
+E09,2026-12-14,,Hotel refund,-50.00,early checkout refund
+E10,2026-12-14,Ana,Grab,28.00,

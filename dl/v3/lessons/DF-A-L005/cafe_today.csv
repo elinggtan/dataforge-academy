@@ -1,0 +1,9 @@
+Order ID,Customer,Drink,Amount,Status
+A01,Ana,Latte,8,Paid
+A01,Ana,Matcha,10,Paid
+A02,Mei,Matcha,10,Paid
+A03,Ana,Latte,8,Refunded
+A04,Ken,Mocha,12,Pending
+A05,Mei,Latte,8,Paid
+A06,Ken,Matcha,10,Refunded
+A07,Siti,Matcha,10,Paid

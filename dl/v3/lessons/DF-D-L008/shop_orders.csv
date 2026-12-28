@@ -1,0 +1,9 @@
+order_no,buyer,item,qty,unit_price_rm,voucher_pct,paid_rm,platform,paid_ts_utc
+S101,Farah,Phone case,2,19.90,10,35.82,Shopee,2026-04-30T16:45:00Z
+S102,Farah,Charging cable,1,25.00,20,20.00,Lazada,2026-05-01T01:15:00Z
+S103,Kumar,Water bottle,3,32.50,15,82.88,Shopee,2026-05-02T09:00:00Z
+S104,Kumar,Notebook,5,6.30,0,31.50,Shopee,2026-05-03T03:20:00Z
+S105,Lily,Desk lamp,1,89.00,15,75.65,Shopee,2026-05-31T18:30:00Z
+S106,Lily,Phone case,1,19.90,25,14.93,Shopee,2026-05-10T05:05:00Z
+S107,Farah,Mouse pad,2,12.40,15,21.08,TikTok Shop,2026-05-12T11:40:00Z
+S108,Kumar,Desk lamp,1,89.00,30,62.30,Shopee,2026-05-20T13:10:00Z

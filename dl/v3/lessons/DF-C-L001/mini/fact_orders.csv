@@ -1,0 +1,4 @@
+line_id,order_id,order_date,branch_id,member_id,tier_at_order,drink_id,qty,amount_rm
+L1,A01,2026-01-05,KL1,007,Silver,D01,1,8.00
+L2,A01,2026-01-05,KL1,007,Silver,D02,1,10.00
+L3,A02,2026-01-05,PJ1,012,Silver,D02,1,10.00

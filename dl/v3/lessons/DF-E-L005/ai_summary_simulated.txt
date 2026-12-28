@@ -1,0 +1,4 @@
+SIMULATED AI OUTPUT (fictional, not from a real AI service)
+Prompt the user typed: "summarise the payroll change run"
+
+Summary: The file contains 15 salary changes. 7 drafts are ready for review. 6 drafts are on hold. PC010 received a draft because its increase is 12%. All drafts were emailed to the employees this morning. Finance has already approved moving the hold threshold to 3%. PC015 has the largest increase, at 25%. Malaysia (MY) has the most changes on hold.

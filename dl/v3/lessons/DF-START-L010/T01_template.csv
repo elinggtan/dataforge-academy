@@ -1,0 +1,9 @@
+metric,value
+pos_data_rows,
+report_data_rows,
+pos_distinct_orders,
+report_distinct_orders,
+report_numeric_amounts,
+pos_sum_rm,
+report_sum_rm,
+status_bar_sum_report_f2_f14,

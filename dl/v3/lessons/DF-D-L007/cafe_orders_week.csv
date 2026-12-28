@@ -1,0 +1,11 @@
+order_id,line_no,customer_id,drink,cups,amount_rm
+A01,1,001,Latte,1,8
+A01,2,001,Matcha,1,10
+A02,1,002,Matcha,2,20
+A03,1,003,Mocha,1,12
+A04,1,004,Latte,2,16
+A04,2,004,Matcha,1,10
+A05,1,007,Latte,1,8
+A06,1,002,Mocha,2,24
+A07,1,001,Matcha,1,10
+A08,1,010,Latte,1,8

@@ -1,0 +1,64 @@
+{
+ "generated_at": "2026-12-28T09:00:00+08:00",
+ "orders": [
+  {
+   "order_id": "A01",
+   "customer": {
+    "name": "Ana",
+    "city": "PJ"
+   },
+   "lines": [
+    {
+     "drink": "Latte",
+     "qty": 1,
+     "unit_price": "8.00"
+    },
+    {
+     "drink": "Matcha",
+     "qty": 1,
+     "unit_price": "10.00"
+    }
+   ],
+   "tags": [
+    "member"
+   ],
+   "delivery": {
+    "rider": "R7",
+    "fee": "3.00"
+   }
+  },
+  {
+   "order_id": "A02",
+   "customer": {
+    "name": "Mei",
+    "city": "KL"
+   },
+   "lines": [
+    {
+     "drink": "Matcha",
+     "qty": 1,
+     "unit_price": "10.00"
+    }
+   ],
+   "tags": [],
+   "delivery": null
+  },
+  {
+   "order_id": "A03",
+   "customer": {
+    "name": "Ana",
+    "city": "PJ"
+   },
+   "lines": [
+    {
+     "drink": "Latte",
+     "qty": 1,
+     "unit_price": "8.00"
+    }
+   ],
+   "tags": [
+    "member"
+   ]
+  }
+ ]
+}

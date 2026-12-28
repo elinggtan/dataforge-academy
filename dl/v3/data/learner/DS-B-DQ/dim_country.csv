@@ -1,0 +1,11 @@
+country,entity_name,currency,currency_decimals,pay_frequency,periods_per_year,time_zone,standard_weekly_hours,pay_date_rule,bonus_month
+AU,Maple Orbit AU (fictional),AUD,2,fortnightly,26,Australia/Sydney,38,END+4,9
+MY,Maple Orbit MY (fictional),MYR,2,monthly,12,Asia/Kuala_Lumpur,40,D25,3
+SG,Maple Orbit SG (fictional),SGD,2,monthly,12,Asia/Singapore,40,LBD,12
+HK,Maple Orbit HK (fictional),HKD,2,monthly,12,Asia/Hong_Kong,40,LBD,12
+PH,Maple Orbit PH (fictional),PHP,2,semi-monthly,24,Asia/Manila,40,SEMI,12
+IN,Maple Orbit IN (fictional),INR,2,monthly,12,Asia/Kolkata,40,LBD,3
+JP,Maple Orbit JP (fictional),JPY,0,monthly,12,Asia/Tokyo,40,D25,6
+GB,Maple Orbit GB (fictional),GBP,2,monthly,12,Europe/London,37,LBD,3
+DE,Maple Orbit DE (fictional),EUR,2,monthly,12,Europe/Berlin,40,LBD,3
+US,Maple Orbit US (fictional),USD,2,biweekly,26,America/New_York,40,END+6,3

@@ -1,0 +1,8 @@
+order_id,item_no,drink,qty,price_rm,status
+A01,1,Latte,1,8,Paid
+A01,2,Matcha,1,10,Paid
+A02,1,Matcha,1,10,Paid
+A03,1,Mocha,2,12,Cancelled
+A04,1,Latte,2,8,paid
+A05,1,Matcha,3,10,Unpaid
+A06,1,Latte,1,8,PAID

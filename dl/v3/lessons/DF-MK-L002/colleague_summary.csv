@@ -1,0 +1,9 @@
+line,metric,value,how_colleague_got_it
+1,pixa_impressions,10,count of Pixa rows in impression_log
+2,pixa_reach,8,Pixa reach 2026-12-01 + Pixa reach 2026-12-02 from platform_daily_report
+3,vidi_impressions,9,count of Vidi rows in impression_log
+4,vidi_reach,6,distinct viewer_id on Vidi
+5,total_reach,14,pixa_reach + vidi_reach
+6,total_clicks,6,count of clicked = Y
+7,unique_clickers,6,same as total_clicks
+8,total_frequency,1.36,total impressions / total_reach

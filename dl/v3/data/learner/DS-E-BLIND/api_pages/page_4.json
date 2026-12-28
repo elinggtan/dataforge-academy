@@ -1,0 +1,239 @@
+{
+ "page": 4,
+ "next_page": 5,
+ "data": [
+  {
+   "ticket": {
+    "id": "TK-202611-061",
+    "priority": "Medium"
+   },
+   "opened_at": "2026-11-15T21:46:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-16T19:07:10Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-062",
+    "priority": "Low"
+   },
+   "opened_at": "2026-11-13T17:25:00Z",
+   "status": "open",
+   "assignee": {
+    "team": "L1"
+   }
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-063",
+    "priority": "High"
+   },
+   "opened_at": "2026-11-26T11:10:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-27T00:17:37Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-064",
+    "priority": "Medium"
+   },
+   "opened_at": "2026-11-05T20:57:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L1"
+   },
+   "closed_at": "2026-11-07T00:57:42Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-065",
+    "priority": "High"
+   },
+   "opened_at": "2026-11-01T03:27:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L1"
+   },
+   "closed_at": "2026-11-01T15:14:20Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-066",
+    "priority": "Low"
+   },
+   "opened_at": "2026-11-27T16:11:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L1"
+   },
+   "closed_at": "2026-11-30T11:47:06Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-067",
+    "priority": "Medium"
+   },
+   "opened_at": "2026-11-11T15:13:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-13T01:01:59Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-068",
+    "priority": "MEDIUM"
+   },
+   "opened_at": "2026-11-10T21:54:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-11T09:57:56Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-069",
+    "priority": "High"
+   },
+   "opened_at": "2026-11-08T19:21:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-09T06:53:29Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-070",
+    "priority": "High"
+   },
+   "opened_at": "2026-11-19T00:30:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L1"
+   },
+   "closed_at": "2026-11-19T06:58:53Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-071",
+    "priority": "Low"
+   },
+   "opened_at": "2026-11-24T23:34:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L1"
+   },
+   "closed_at": "2026-11-25T11:25:51Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-072",
+    "priority": "High"
+   },
+   "opened_at": "2026-11-17T07:15:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-17T19:43:37Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-073",
+    "priority": "Medium"
+   },
+   "opened_at": "2026-11-23T12:40:00Z",
+   "status": "open",
+   "assignee": {
+    "team": "L1"
+   }
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-074",
+    "priority": "Medium"
+   },
+   "opened_at": "2026-11-27T14:57:00Z",
+   "status": "open",
+   "assignee": {
+    "team": "L2"
+   }
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-075",
+    "priority": "Low"
+   },
+   "opened_at": "2026-11-22T13:35:00Z",
+   "status": "open",
+   "assignee": {
+    "team": "L2"
+   }
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-076",
+    "priority": "Low"
+   },
+   "opened_at": "2026-11-26T06:05:00Z",
+   "status": "open",
+   "assignee": {
+    "team": "L2"
+   }
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-077",
+    "priority": "Low"
+   },
+   "opened_at": "2026-11-01T00:29:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-02T07:53:05Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-078",
+    "priority": "Medium"
+   },
+   "opened_at": "2026-11-03T18:32:00Z",
+   "status": "closed",
+   "assignee": {
+    "team": "L2"
+   },
+   "closed_at": "2026-11-04T17:04:40Z"
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-079",
+    "priority": "Medium"
+   },
+   "opened_at": "2026-11-26T08:11:00Z",
+   "status": "open",
+   "assignee": {
+    "team": "L2"
+   }
+  },
+  {
+   "ticket": {
+    "id": "TK-202611-080",
+    "priority": "Low"
+   },
+   "opened_at": "2026-11-15T23:07:00Z",
+   "status": "open",
+   "assignee": {
+    "team": "L1"
+   }
+  }
+ ]
+}

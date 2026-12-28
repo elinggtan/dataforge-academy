@@ -1,0 +1,9 @@
+account,name,type
+1100,Cash,BS
+1500,Intercompany receivable,BS
+2000,Trade payables,BS
+2500,Intercompany payable,BS
+3000,Share capital,EQ
+3900,Translation difference (CTA),EQ-CTA
+4000,Revenue,PL
+5000,Costs,PL

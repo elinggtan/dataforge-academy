@@ -1,0 +1,6 @@
+line_id,order_id,customer,drink,amount_rm,tip_rm
+1,A01,Ana,Latte,8,
+2,A01,Ana,Matcha,10,
+3,A02,Mei,Matcha,10,2.00
+4,A03,Mei,Latte,8.10,1.00
+5,A04,Ana,Matcha,10.20,

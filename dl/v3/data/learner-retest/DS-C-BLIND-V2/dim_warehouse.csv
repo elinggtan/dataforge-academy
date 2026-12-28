@@ -1,0 +1,8 @@
+warehouse_id,warehouse_name,region
+W01,Warehouse 01 (fictional),North
+W02,Warehouse 02 (fictional),North
+W03,Warehouse 03 (fictional),South
+W04,Warehouse 04 (fictional),South
+W05,Warehouse 05 (fictional),East
+W06,Warehouse 06 (fictional),West
+W03,Warehouse 03 South annex (fictional),South

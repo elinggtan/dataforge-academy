@@ -1,0 +1,15 @@
+source_file,source_row,platform,campaign_id,campaign_name,date,impressions,clicks,spend_rm
+pixa_dec.csv,2,Pixa,C-0425,Matcha Week,2026-12-01,4000,80,120.00
+pixa_dec.csv,3,pixa,c-0425,matcha week,2026-12-02,3500,70,112.00
+seekr_dec.csv,2,SEEKR,"C-0425 ","Matcha Week ",2026-12-01,1200,66,118.80
+seekr_dec.csv,3,Seekr,C0425,Matcha Week,2026-12-02,1000,59,106.20
+vidi_dec.csv,2,Vidi,C-425,MATCHA WEEK,2026-12-01,8000,40,48.00
+pixa_dec.csv,4,"Pixa ",C-0426,Latte Lovers,2026-12-01,5000,60,84.00
+seekr_dec.csv,4,Seekr,C-0426,Latte  Lovers,2026-12-02,900,45,76.50
+email_dec.csv,2,E-mail,C-0426,Latte Lovers,2026-12-03,2000,100,0.00
+vidi_dec.csv,3,vidi,C-0427,Year-End Bundle,2026-12-08,6000,30,39.00
+pixa_dec.csv,5,Pixa Ads,C-0427,Year-End Bundle,2026-12-08,4500,54,91.80
+seekr_dec.csv,5,Seekr,,Year End Bundle,2026-12-08,1500,75,135.00
+vidi_dec.csv,4,Vidi,C-0429,Xmas Special,2026-12-09,2000,10,14.00
+pixa_dec.csv,6,PIXA,C-0430,Weekday Breakfast,2026-12-15,3000,0,15.00
+seekr_dec.csv,6,Seekr,C-0430,Weekday Breakfast,2026-12-15,0,0,0.00

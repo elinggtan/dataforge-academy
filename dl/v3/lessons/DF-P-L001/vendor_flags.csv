@@ -1,0 +1,7 @@
+FlagID,LineIDs,VendorNote
+F1,W002|W003,"Same employee, code, units and amount"
+F2,W005,LineID appears twice
+F3,W007|W008,Negative line
+F4,W010,LineID appears twice
+F5,W004,OriginPeriod differs from Period
+F6,W012,Zero amount

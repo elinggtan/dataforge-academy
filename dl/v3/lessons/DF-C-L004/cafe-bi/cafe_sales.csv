@@ -1,0 +1,10 @@
+order_id,line_no,order_date,branch,customer,drink,qty,unit_price_rm,discount_pct,net_rm,cost_rm
+A01,1,2025-06-30,Bangsar,Ana,Latte,1,8.00,0,8.00,3.00
+A01,2,2025-06-30,Bangsar,Ana,Matcha,1,10.00,0,10.00,4.00
+A02,1,2025-07-01,Bangsar,Mei,Matcha,1,10.00,0,10.00,4.00
+A03,1,2025-07-01,Subang,Ana,Latte,2,8.00,0,16.00,6.00
+A04,1,2025-12-20,Subang,Kai,Mocha,1,8.90,15,7.57,3.20
+A04,2,2025-12-20,Subang,Kai,Matcha,3,10.50,5,29.93,12.00
+A05,1,2026-01-05,Bangsar,Mei,Latte,1,8.00,0,8.00,3.00
+A06,1,2026-06-30,Subang,Ana,Matcha,6,10.00,10,54.00,24.00
+A07,1,2026-07-01,Bangsar,Kai,Latte,1,8.00,0,8.00,3.00

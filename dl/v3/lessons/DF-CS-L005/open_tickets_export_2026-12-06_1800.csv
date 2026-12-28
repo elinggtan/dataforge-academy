@@ -1,0 +1,22 @@
+Ticket ID,Customer ID,Channel,Category,Priority,Created Date,Status
+TK0133,C103,Email,Delivery,High,2026-11-18,Escalated
+TK0137,C107,Email,Account,Low,2026-11-28,Pending Customer
+TK0142,C112,Chat,Account,High,2026-11-25,Open
+TK0146,C116,Phone,Product,Low,2026-11-20,Open
+TK0150,C120,Email,Delivery,High,2026-11-23,Reopened
+TK0172,C142,Chat,Account,Normal,2026-11-25,Reopened
+TK0205,C245,Chat,Delivery,High,2026-11-30,Reopened
+TK0214,C224,Email,Refund,Normal,2026-12-02,Open
+TK0216,C225,Email,Refund,High,2026-12-03,Open
+TK0217,C226,Chat,Account,Normal,2026-12-03,Open
+TK0218,C258,Chat,Delivery,High,2026-12-03,Open
+TK0220,C228,Chat,Refund,Normal,2026-12-03,Open
+TK0221,C261,Phone,Product,High,2026-12-03,Escalated
+TK0222,C230,Email,Refund,Normal,2026-12-03,Open
+TK0223,C263,Phone,Delivery,Normal,2026-12-04,Open
+TK0224,C231,Email,Refund,High,2026-12-04,Open
+TK0225,C265,Chat,Delivery,Normal,2026-12-05,Pending Customer
+TK0218,C258,Chat,Delivery,High,2026-12-03,Open
+TK0227,C267,Chat,Account,Low,2026-12-05,Open
+TK0228,C268,Phone,Delivery,High,2026-12-06,Open
+TK0229,C269,Chat,Product,Low,2026-12-06,Open

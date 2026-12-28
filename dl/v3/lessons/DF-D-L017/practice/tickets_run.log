@@ -1,0 +1,11 @@
+2026-12-03 08:00:00 INFO    started run
+2026-12-03 08:00:01 INFO    processed file tickets_2026-12-01.csv rows=4
+2026-12-03 08:00:02 INFO    processed file tickets_2026-12-02 - Copy.csv rows=3
+2026-12-03 08:00:02 INFO    skipped tickets_2026-12-02.csv (already processed or identical copy)
+2026-12-03 08:00:03 WARNING tickets_2026-12-02_v2.csv looks like a corrected version of 2026-12-02
+2026-12-03 08:00:03 INFO    processed file tickets_2026-12-02_v2.csv rows=4
+2026-12-03 08:00:04 INFO    agent comment on T1002: "customer saw ERROR 500 on the app"
+2026-12-03 08:00:05 DEBUG   memory used 41 MB
+2026-12-03 08:00:06 ERROR   could not write tickets_all.csv: permission denied
+2026-12-03 08:00:06 WARNING output left unchanged because of the error above
+2026-12-03 08:00:07 INFO    finished run

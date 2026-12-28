@@ -1,0 +1,9 @@
+﻿line_id,order_id,customer,drink,amount_rm
+T01,B01,Ana,Latte,8
+T02,B02,Mei,Matcha,10
+T03,B02,Mei,Matcha,10
+T04,B03,Raj,Mocha,12
+T05,B04,Siti,Latte,8
+T06,B04,Siti,Matcha,10
+T04,B03,Raj,Mocha,12
+T07,B05,Kumar,Latte,-8

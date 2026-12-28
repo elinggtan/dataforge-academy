@@ -1,0 +1,10 @@
+item_code,meaning
+LATTE,Latte
+AMERICANO,Americano
+COFFEE_REFUND,Refund of a coffee drink (negative amount)
+MATCHA,Matcha latte
+CAKE,Slice of cake
+COOKIE,Cookie
+OATMILK,Oat milk add-on
+EXTRA_SHOT,Extra espresso shot add-on
+TUMBLER,Reusable tumbler (merchandise)

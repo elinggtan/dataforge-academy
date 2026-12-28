@@ -1,0 +1,7 @@
+move_no,copy_from,paste_to,paste_type,formula_after,value_after
+1,Sales!F2,Sales!F3,normal,,
+2,Sales!F2,Sales!H2,normal,,
+3,Sales!F8,Sales!H8,normal,,
+4,Sales!F2,Report!D2,normal,,
+5,Sales!F2,Report!D2,values,,
+6,Sales!F2,Fill!E2,normal,,

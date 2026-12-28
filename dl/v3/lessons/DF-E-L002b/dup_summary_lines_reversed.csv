@@ -1,0 +1,25 @@
+LineID,Period,EmpID,Division,Dept,WageType,Amount,amount_kind
+L3018,P07,0708,Retail,Store,BASIC,2350,number
+L3017,P07,0708,Retail,Store,OT,90,number
+L3016,P07,0708,Retail,Store,OT,90,number
+L3015,P07,0707,Retail,Store,BASIC,2200,number
+L3014,P07,0707,Retail,Store,OT,85,number
+L3014,P07,0707,Retail,Store,OT,80,number
+l3006 ,P07,0703,retail,cafe,ot,75,number
+L3013,P07,0706,Ops,Warehouse,BASIC,2550,number
+L3012,P07,0706,Ops,Warehouse,ALLOW,90,number
+L3012,P07,0706,Ops,Warehouse,OT,90,number
+L3011,P07,0705,Ops,Warehouse,BASIC,2500,number
+L3010,P07,0705,Ops,Warehouse,OT,60,number
+L3010,P06,0705,Ops,Warehouse,OT,60,number
+L3009,P07,0704,Ops,Warehouse,RETRO,-120,number
+L3008,P07,0704,Ops,Warehouse,ALLOW,0,number
+L3007,P07,0704,Ops,Warehouse,BASIC,2600,number
+L3006,P07,0703,Retail,Cafe,OT,75,number
+L3006,P07,0703,Retail,Cafe,OT,75,number
+L3005,P07,0703,Retail,Cafe,BASIC,2400,number
+L3004,P07,0702,Retail,Store,BASIC,2250,number
+L3002,P07,0702,Retail,Store,OT,100,number
+L3003,P07,0701,Retail,Store,OT,50,number
+L3002,P07,0701,Retail,Store,OT,100,number
+L3001,P07,0701,Retail,Store,BASIC,2300,number

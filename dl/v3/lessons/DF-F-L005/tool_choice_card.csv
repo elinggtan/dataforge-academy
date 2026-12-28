@@ -1,0 +1,9 @@
+order,question,if_yes,site_mode,common_misuse
+1,要审批、通知，或在 Microsoft 365 服务之间传东西吗？,POWER_AUTOMATE,simulation,用 VBA 做提醒：电脑关机就停，没有审计记录
+2,全部动作都在 Excel 桌面版工作簿里（复制、套格式、标记）吗？,VBA（先 Record Macro，先问 Template / Conditional Formatting 够不够）,desktop-lab,一上来就写宏；没在副本上试
+3,很多人要自己筛选的仪表板吗？,POWER_BI,desktop-lab,寄 40 份 Excel 给 40 个经理
+4,资料在数据库 / 数据仓库，千万行以上？,SQL,browser-live,"把 3,000 万行导出到 Excel（最多 1,048,576 行）"
+5,要调用 API、逻辑复杂、需要自动测试吗？,PYTHON,browser-live,交给只会 Excel 的同事维护
+6,每月 / 每周导入同结构文件，结果放 Excel？,POWER_QUERY,desktop-lab,每月手动复制贴上 8 个文件
+7,以上都不是（一次性、小量、快速看）,EXCEL,desktop-lab,为一次性的 300 行写程序
++,含个人资料而且会重复运行？,先取得 Data Protection Approval，再动手,,上线后才问信息安全部门

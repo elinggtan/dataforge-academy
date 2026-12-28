@@ -1,0 +1,9 @@
+Case No,Order No,Order Value (RM),Decision,Approved (RM),Refund 1 (RM),Refund 1 Status,Refund 2 (RM),Refund 2 Status,Agent Promised Date
+G-301,O-7781,59.90,Approved,59.90,59.90,Completed,,,
+G-302,O-7790,120.00,Approved,80.00,50.00,Completed,30.00,Pending,
+G-303,O-7802,45.00,Approved,45.00,,,,,2026-12-10
+G-304,O-7815,210.00,Approved,210.00,210.00,Failed,,,2026-12-08
+G-305,O-7820,35.00,Approved,40.00,35.00,Completed,,,
+G-306,O-7833,18.50,Approved,18.50,18.50,Completed,18.50,Completed,
+G-307,O-7840,99.00,Rejected,,,,,,
+G-308,O-7851,75.00,Pending,,,,,,

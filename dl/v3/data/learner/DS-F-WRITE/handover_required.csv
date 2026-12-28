@@ -1,0 +1,9 @@
+item_code,required_item
+H1,Purpose and audience of the report
+H2,Where the input files are and who sends them
+H3,Step-by-step refresh procedure
+H4,Control totals to check after each refresh
+H5,Known data issues and how they are handled
+H6,Deadlines and recipients
+H7,Who to ask when something breaks (with backup)
+H8,Access the next person needs

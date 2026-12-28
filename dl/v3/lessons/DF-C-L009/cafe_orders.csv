@@ -1,0 +1,7 @@
+order_id,line_no,order_date,customer,outlet,channel,drink,amount_rm
+A01,1,2026-01-05,Ana,PJ,Walk-in,Latte,8
+A01,2,2026-01-05,Ana,PJ,Walk-in,Matcha,10
+A02,1,2026-01-05,Mei,PJ,Delivery,Matcha,10
+A03,1,2026-01-06,Ben,KL,Walk-in,Mocha,12
+A04,1,2026-01-06,Ana,KL,Delivery,Matcha,10
+A05,1,2026-01-07,Mei,KL,Delivery,Latte,8

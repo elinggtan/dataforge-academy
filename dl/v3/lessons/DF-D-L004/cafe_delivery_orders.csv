@@ -1,0 +1,11 @@
+order_id,subtotal_rm,zone,member
+D01,30.00,Near,N
+D02,29.99,Near,N
+D03,50.00,Far,N
+D04,49.99,Far,N
+D05,12.00,Far,Y
+D06,18.00,Near,Y
+D07,45.00,Near,N
+D08,45.00,Far,N
+D09,8.00,Near,N
+D10,120.00,Far,N

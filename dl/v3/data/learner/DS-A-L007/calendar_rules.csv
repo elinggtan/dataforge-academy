@@ -1,0 +1,6 @@
+rule,value
+first_fortnightly_pay_date,2026-07-02
+teaching_year_start,2026-07-01
+teaching_year_end,2027-06-30
+semi_monthly_rule,15th and last calendar day
+note,Teaching simulation only - not a statutory calendar

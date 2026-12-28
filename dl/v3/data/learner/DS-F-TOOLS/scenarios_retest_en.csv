@@ -1,0 +1,7 @@
+scenario_id,description_en,frequency,rows_approx,personal_data
+R1,One-off: check which of 150 purchase orders have no goods receipt yet.,once,150,N
+R2,Every month: append 6 identical CSV exports from the bank into one Excel workbook and refresh a pivot.,monthly,20000,N
+R3,Join 80 million card transactions in the data warehouse with the merchant table.,daily,80000000,N
+R4,Leave requests submitted in a Microsoft Form go to the line manager for approval.,per_event,50,Y
+R5,"Format a quarterly workbook and save a backup copy before each run, on the desktop.",quarterly,2000,N
+R6,"Pull 3 years of ticket data from an API, clean it, and run the same checks every week with tests.",weekly,300000,N

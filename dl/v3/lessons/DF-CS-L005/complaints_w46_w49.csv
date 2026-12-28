@@ -1,0 +1,130 @@
+Ticket ID,Created Date,Channel,Complaint Tag,First Response (min),Escalated
+TK5001,2026-11-09,Email,damaged,54,N
+TK5002,2026-11-09,Chat,Item broken,49,N
+TK5003,2026-11-09,Phone,Wrong item,8,N
+TK5004,2026-11-09,Chat,late-delivery,18,N
+TK5005,2026-11-10,Email,late delivery ,27,N
+TK5006,2026-11-10,Chat,Wrong item,51,N
+TK5007,2026-11-10,Phone,Wrong Item ,53,N
+TK5008,2026-11-11,Chat,wrong item sent,255,N
+TK5009,2026-11-11,Email,Refund slow,30,N
+TK5010,2026-11-11,Chat,Rude agent,15,Y
+TK5011,2026-11-11,Phone,DAMAGED ITEM,47,N
+TK5012,2026-11-12,Chat,refund not received,48,N
+TK5013,2026-11-12,Email,Delivery late,26,N
+TK5014,2026-11-12,Chat,LATE DELIVERY,57,N
+TK5015,2026-11-13,Phone,Delivery late,271,N
+TK5016,2026-11-13,Chat,WRONG ITEM,33,N
+TK5017,2026-11-13,Email,Late delivery,196,N
+TK5018,2026-11-13,Chat,Refund delay,39,N
+TK5019,2026-11-14,Phone,wrong item sent,26,N
+TK5020,2026-11-14,Chat,Damaged item,9,N
+TK5021,2026-11-14,Email,Courier delay,15,N
+TK5022,2026-11-15,Chat,LATE DELIVERY,17,N
+TK5023,2026-11-15,Phone,Late delivery,20,N
+TK5024,2026-11-15,Chat,late delivery ,37,N
+TK5025,2026-11-16,Email,Courier delay,12,N
+TK5026,2026-11-16,Chat,Delivery late,56,N
+TK5027,2026-11-16,Phone,Courier delay,48,N
+TK5028,2026-11-16,Chat,late delivery ,44,N
+TK5029,2026-11-17,Email,DAMAGED ITEM,275,N
+TK5030,2026-11-17,Chat,LATE DELIVERY,230,N
+TK5031,2026-11-17,Phone,Damaged item,35,N
+TK5032,2026-11-17,Chat,WRONG ITEM,18,N
+TK5033,2026-11-18,Email,late-delivery,37,N
+TK5034,2026-11-18,Chat,LATE DELIVERY,23,N
+TK5035,2026-11-18,Phone,late-delivery,56,N
+TK5036,2026-11-18,Chat,agent attitude,151,Y
+TK5037,2026-11-19,Email,refund not received,39,N
+TK5038,2026-11-19,Chat,wrong item sent,23,N
+TK5039,2026-11-19,Phone,Wrong Item ,39,N
+TK5040,2026-11-20,Chat,late delivery ,13,N
+TK5041,2026-11-20,Email,WRONG ITEM,8,N
+TK5042,2026-11-20,Chat,Wrong Item ,8,N
+TK5043,2026-11-20,Phone,Damaged item,8,N
+TK5044,2026-11-21,Chat,Refund delay,28,N
+TK5045,2026-11-21,Email,Wrong item,16,N
+TK5046,2026-11-21,Chat,Late delivery,21,N
+TK5047,2026-11-21,Phone,REFUND DELAY,11,N
+TK5048,2026-11-22,Chat,Item broken,99,N
+TK5049,2026-11-22,Email,Late delivery,48,N
+TK5050,2026-11-22,Chat,damaged,42,N
+TK5051,2026-11-23,Email,WRONG ITEM,37,N
+TK5052,2026-11-23,Chat,late delivery ,57,N
+TK5053,2026-11-23,Phone,Item broken,37,N
+TK5054,2026-11-23,Chat,DAMAGED ITEM,48,N
+TK5055,2026-11-23,Email,Delivery late,97,N
+TK5056,2026-11-24,Chat,Refund delay,24,N
+TK5057,2026-11-24,Phone,Refund slow,54,N
+TK5058,2026-11-24,Chat,Damaged item,24,N
+TK5059,2026-11-24,Email,refund not received,280,N
+TK5060,2026-11-24,Chat,wrong item sent,112,N
+TK5061,2026-11-25,Phone,Refund slow,48,N
+TK5062,2026-11-25,Chat,late-delivery,32,N
+TK5063,2026-11-25,Email,late-delivery,20,N
+TK5064,2026-11-25,Chat,Wrong item,23,N
+TK5065,2026-11-25,Phone,Wrong item,189,N
+TK5066,2026-11-26,Chat,WRONG ITEM,36,N
+TK5067,2026-11-26,Email,late-delivery,174,N
+TK5068,2026-11-26,Chat,,47,N
+TK5069,2026-11-26,Phone,Late delivery,49,N
+TK5070,2026-11-27,Chat,Courier delay,45,N
+TK5071,2026-11-27,Email,LATE DELIVERY,32,N
+TK5072,2026-11-27,Chat,wrong item sent,173,N
+TK5073,2026-11-27,Phone,damaged,36,N
+TK5074,2026-11-27,Chat,Delivery late,40,N
+TK5075,2026-11-28,Email,Wrong Item ,46,N
+TK5076,2026-11-28,Chat,damaged,45,N
+TK5077,2026-11-28,Phone,LATE DELIVERY,42,N
+TK5078,2026-11-28,Chat,Late delivery,23,N
+TK5079,2026-11-28,Email,REFUND DELAY,28,N
+TK5080,2026-11-29,Chat,Delivery late,47,N
+TK5081,2026-11-29,Phone,Courier delay,23,N
+TK5082,2026-11-29,Chat,late delivery ,38,N
+TK5083,2026-11-29,Email,Item broken,9,N
+TK5084,2026-11-30,Email,wrong item sent,135,N
+TK5085,2026-11-30,Chat,refund not received,28,N
+TK5086,2026-11-30,Phone,Damaged item,32,N
+TK5087,2026-11-30,Chat,Delivery late,101,N
+TK5088,2026-11-30,Email,late-delivery,57,N
+TK5089,2026-11-30,Chat,Refund slow,10,N
+TK5090,2026-11-30,Phone,Refund delay,14,Y
+TK5091,2026-12-01,Chat,Late delivery,14,N
+TK5092,2026-12-01,Email,REFUND DELAY,135,Y
+TK5093,2026-12-01,Chat,damaged,56,N
+TK5094,2026-12-01,Phone,late delivery ,50,N
+TK5095,2026-12-01,Chat,DAMAGED ITEM,148,N
+TK5096,2026-12-01,Email,WRONG ITEM,46,N
+TK5097,2026-12-01,Chat,DAMAGED ITEM,51,N
+TK5098,2026-12-02,Phone,Wrong item,9,N
+TK5099,2026-12-02,Chat,late-delivery,148,N
+TK5100,2026-12-02,Email,,28,N
+TK5101,2026-12-02,Chat,refund not received,12,N
+TK5102,2026-12-02,Phone,REFUND DELAY,20,Y
+TK5103,2026-12-02,Chat,Courier delay,47,N
+TK5104,2026-12-03,Email,Courier delay,190,N
+TK5105,2026-12-03,Chat,Refund delay,167,N
+TK5106,2026-12-03,Phone,REFUND DELAY,12,Y
+TK5107,2026-12-03,Chat,Wrong Item ,9,N
+TK5108,2026-12-03,Email,Courier delay,58,N
+TK5109,2026-12-03,Chat,WRONG ITEM,22,N
+TK5110,2026-12-03,Phone,Refund delay,17,Y
+TK5111,2026-12-04,Chat,agent attitude,53,Y
+TK5112,2026-12-04,Email,Late delivery,134,N
+TK5113,2026-12-04,Chat,wrong item sent,9,N
+TK5114,2026-12-04,Phone,late delivery ,133,N
+TK5115,2026-12-04,Chat,Refund slow,19,N
+TK5116,2026-12-04,Email,late delivery ,31,N
+TK5117,2026-12-05,Chat,Item broken,35,N
+TK5118,2026-12-05,Phone,refund not received,13,Y
+TK5119,2026-12-05,Chat,LATE DELIVERY,32,N
+TK5120,2026-12-05,Email,Wrong item,135,N
+TK5121,2026-12-05,Chat,LATE DELIVERY,20,N
+TK5122,2026-12-05,Phone,Late delivery,30,N
+TK5123,2026-12-05,Chat,Delivery late,236,N
+TK5124,2026-12-06,Email,Wrong Item ,179,N
+TK5125,2026-12-06,Chat,LATE DELIVERY,33,N
+TK5126,2026-12-06,Phone,,22,N
+TK5127,2026-12-06,Chat,Rude agent,109,Y
+TK5128,2026-12-06,Email,Damaged item,131,N
+TK5129,2026-12-06,Chat,Refund slow,58,N

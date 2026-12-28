@@ -1,0 +1,5 @@
+line_id,day,order_id,member_id,item,amount_rm
+Y01,D01,A01,001,Latte,8
+Y02,D01,A02,002,Matcha,10
+Y03,D01,A03,003,Latte,8
+Y04,D01,A04,004,Matcha,10

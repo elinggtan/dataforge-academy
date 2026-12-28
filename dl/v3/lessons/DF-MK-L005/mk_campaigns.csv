@@ -1,0 +1,6 @@
+Campaign ID,Campaign Name,Channel,Start Date,End Date,Budget (RM),Budget Type
+C-201,Xmas Latte Promo,Meta Ads,2026-12-01,2026-12-31,1050,Daily
+C-202,Matcha Search,Google Search,2026-12-01,2026-12-31,775,Daily
+C-203,Bean Bundle Video,TikTok Ads,2026-12-08,2026-12-31,600,Daily
+C-204,Year-End Flash,Meta Ads,2026-12-01,2026-12-20,300,Daily
+C-205,Newsletter Boost,Email,2026-12-01,2026-12-31,120,Flat fee

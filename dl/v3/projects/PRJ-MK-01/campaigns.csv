@@ -1,0 +1,13 @@
+campaign_id,campaign_name,channel,flight_start,flight_end,owner
+MK-1201,Search Brand Always-on,Search Ads,2026-12-01,2026-12-31,Aina
+MK-1202,Search Generic Year-end,Search Ads,2026-12-01,2026-12-31,Ben
+MK-1203,Social Prospecting Gift Season,Social Ads,2026-12-01,2026-12-31,Chloe
+MK-1204,Social Retargeting Cart,Social Ads,2026-12-05,2026-12-24,Dev
+MK-1205,Video Awareness Winter,Video Ads,2026-12-01,2026-12-31,Aina
+MK-1206,Video Flash Sale,Video Ads,2026-12-01,2026-12-12,Ben
+MK-1207,Marketplace Sponsored Listings,Marketplace Ads,2026-12-01,2026-12-31,Chloe
+MK-1208,Marketplace 12.12 Mega Sale,Marketplace Ads,2026-12-10,2026-12-14,Dev
+MK-1209,Affiliate Partners December,Affiliate,2026-12-01,2026-12-31,Aina
+MK-1210,Social Gift Guide (cancelled),Social Ads,2026-12-01,2026-12-02,Ben
+MK-1211,Search Black Friday Extension,Search Ads,2026-11-20,2026-12-10,Chloe
+MK-1212,Social New Year Lookalike,Social Ads,2026-12-20,2026-12-31,Dev

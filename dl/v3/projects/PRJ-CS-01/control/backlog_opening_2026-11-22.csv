@@ -1,0 +1,4 @@
+ticket_id,customer_id,channel,priority,created_at,status
+CS-90001,C-90001,Email,Normal,2026-11-10 09:00,Open
+CS-90002,C-90002,Chat,High,2026-11-20 14:00,Pending
+CS-90003,C-90003,WhatsApp,Low,2026-11-21 10:00,On Hold

@@ -1,0 +1,4 @@
+Hi, please send me our online shop net sales in RM by fiscal quarter for FY2026 (July to June).
+Refund lines are negative and must stay in the total.
+Label the quarters FY2026-Q1 to FY2026-Q4.
+Do not use the calendar year.

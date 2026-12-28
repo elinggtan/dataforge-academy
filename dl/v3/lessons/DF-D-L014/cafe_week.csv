@@ -1,0 +1,20 @@
+order_id,line_no,order_date,customer,drink,cups,amount_rm
+A01,1,2026-12-07,Ana,Latte,1,8
+A01,2,2026-12-07,Ana,Matcha,1,10
+A02,1,2026-12-07,Mei,Matcha,1,10
+A03,1,2026-12-08,Raj,Teh Tarik,2,10
+A04,1,2026-12-08,Siti,Latte,1,8
+A05,1,2026-12-09,Ana,Americano,1,7
+A06,1,2026-12-09,Ken,Teh Tarik,3,15
+A06,2,2026-12-09,Ken,Latte,1,8
+A07,1,2026-12-10,Mei,Matcha,2,20
+A08,1,2026-12-10,Raj,Teh Tarik,2,10
+A09,1,2026-12-11,Siti,Latte,2,16
+A10,1,2026-12-11,Ana,Americano,2,14
+A10,2,2026-12-11,Ana,Teh Tarik,1,5
+A11,1,2026-12-12,Ken,Matcha,3,30
+A12,1,2026-12-12,Mei,Latte,1,8
+A13,1,2026-12-12,Raj,Teh Tarik,4,20
+A14,1,2026-12-13,Siti,Matcha,2,20
+A15,1,2026-12-13,Ana,Latte,2,16
+A16,1,2026-12-13,Ken,Teh Tarik,3,15

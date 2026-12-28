@@ -1,0 +1,4 @@
+campaign_id,channel,budget_rm,spend_to_date_rm,remaining_budget_rm,pct_used,days_elapsed,days_remaining,forecast_a_rm,forecast_b_rm,flag_a,flag_b
+CTL-01,Search Ads,3100.00,1500.00,1600.00,48.39,15,16,3100.00,3100.00,ON_TRACK,ON_TRACK
+CTL-02,Social Ads,1100.00,720.00,380.00,65.45,6,5,1320.00,1320.00,AT_RISK,AT_RISK
+CTL-03,Video Ads,1400.00,0.00,1400.00,0.00,0,14,0.00,0.00,NOT_STARTED,NOT_STARTED

@@ -1,0 +1,6 @@
+order_id,line_no,customer_id,branch,drink,qty
+A01,1,C01,PJ,Latte,1
+A01,2,C01,PJ,Matcha,1
+A02,1,C02,KL,Matcha,1
+A03,1,C03,KL,Latte,2
+A04,1,C09,PJ,Matcha,3

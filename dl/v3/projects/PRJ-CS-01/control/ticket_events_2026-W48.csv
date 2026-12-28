@@ -1,0 +1,10 @@
+event_id,ticket_id,customer_id,event_type,event_time,channel,agent_id,note
+EV-900001,CS-90001,C-90001,closed,2026-11-23 10:00,Email,A02,
+EV-900002,CS-90101,C-90101,created,2026-11-24 09:00,Chat,system,
+EV-900003,CS-90102,C-90102,created,2026-11-25 11:00,Email,system,
+EV-900004,CS-90101,C-90101,closed,2026-11-25 15:00,Chat,A03,
+EV-900005,CS-90103,C-90102,created,2026-11-26 08:00,Email,system,
+EV-900006,CS-90103,C-90102,merged,2026-11-26 09:00,Email,A03,merged into CS-90102
+EV-900007,CS-90101,C-90101,reopened,2026-11-27 12:00,Chat,system,customer replied
+EV-900008,CS-90002,C-90002,closed,2026-11-28 16:00,Chat,A01,
+EV-900009,CS-90104,C-90104,created,2026-11-29 18:00,Web Form,system,

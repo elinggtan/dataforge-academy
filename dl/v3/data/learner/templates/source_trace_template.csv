@@ -1,0 +1,2 @@
+claim_id,claimed_value,source_file,source_rows,column,operation
+C1,,,,,SUM

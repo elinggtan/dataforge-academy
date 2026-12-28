@@ -1,0 +1,9 @@
+line_id,gl_account,cost_centre,debit_aud,credit_aud,description
+E1,6100,CC10,2600,0,March ORD CC10
+E2,6100,CC20,2400,0,March ORD CC20
+E3,6110,CC10,150,0,March OT employee 3001 (CC10)
+E4,2100,BS,0,1030,March TAX
+E5,2000,BS,0,4120,March NET
+E6,2300,BS,1800,0,Reverse Feb accrual
+E7,6100,CC10,0,1000,Reverse Feb accrual CC10
+E8,6100,CC20,0,800,Reverse Feb accrual CC20

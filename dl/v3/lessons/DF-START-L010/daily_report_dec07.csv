@@ -1,0 +1,14 @@
+Order ID,Time (MYT),Customer,Drink,Qty,Amount (RM),Note
+A01,08:05,Ana,Latte,1,8,
+A01,08:05,Ana,Matcha,1,10,
+A02,08:20,Mei,Matcha,1,10,
+A03,09:10,Ken,Mocha,1,9,
+A04,09:45,Siti,Latte,1,18,
+A05,10:30,Raj,Matcha,2,20,
+A06,11:15,,Americano,1,7,
+A07,12:40,Ana,Latte,1,8,
+A07,12:40,Ana,Latte,1,8,
+A08,13:05,Mei,Latte,1,RM8,
+A10,15:00,Lily,Americano,-1,-7,refund A06 (wrong order)
+A11,16:30,Raj,Mocha,1,9,
+Total,,,,,100,

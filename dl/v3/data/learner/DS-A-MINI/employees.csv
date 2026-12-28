@@ -1,0 +1,6 @@
+employee_id,department,active_from,active_to
+001,Retail,P01,
+002,Finance,P01,
+003,Support,P01,
+004,Retail,P01,P01
+005,Finance,P02,

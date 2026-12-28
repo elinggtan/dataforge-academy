@@ -1,0 +1,10 @@
+step,check,formula_pattern,my_result
+1,Cut-off cell is a real date,=ISNUMBER(cutoff_cell) -> TRUE,
+2,Latest effective date not after cut-off,"=MAXIFS(from_col,key_col,key,from_col,""<=""&cutoff_cell)",
+3,Result 0 = no valid row yet,status NO RATE / NO PRICE (never 0 money),
+4,Rows with key + that date,"=COUNTIFS(key_col,key,from_col,max_from)",
+5,Only if rows = 1: take the rate,"=SUMIFS(rate_col,key_col,key,from_col,max_from)",
+6,Rows > 1,"status CONFLICT, ask the owner",
+7,History: blank end date filled,"=IF(to="""",DATE(9999,12,31),to)",
+8,History: overlap / gap,COUNTIFS earlier segment ending on/after this start; previous end + 1 < this start,
+9,Rate changed inside the period?,"per-day helper: MAXIFS with that day's date, then rate x hours, SUMIFS by key",

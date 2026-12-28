@@ -1,0 +1,11 @@
+item,fill_in,example
+population,,"2026 年澳洲订单 au_orders_2026.csv，3,639 张"
+sort_field,,order_id，由小到大
+method,,系统抽样 / 分层抽样（按 channel）/ 随机抽样（random_state=…）
+start_and_interval,,从第 7 张起，每 20 张一张
+sample_n,,182
+sample_mean_vs_population,,"2,106.37 vs 2,174.53，差 −68.16"
+weighting,,分层时按层总数加权：Σ(层总数 × 层样本平均) ÷ 总数
+convenience_risk,,只看 12 月会低 172.17；只看线上会低 74.76
+conclusion_wording,,「在抽查的 182 张中发现……」，不写「全年无误」
+full_check_instead,,工资多付等高风险项目改用全量规则检查

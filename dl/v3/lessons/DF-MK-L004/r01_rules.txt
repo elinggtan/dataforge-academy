@@ -1,0 +1,5 @@
+Holiday Reads (BK-07) app funnel rules (fictional):
+1. Count people (distinct user_id), not event rows, at every step.
+2. Window: a step counts only if it happens within 3 days (72 hours) after the user's first view_page.
+3. One order_ref = one order; repeated pay rows are duplicates.
+4. Steps in order: view_page -> add_to_cart -> checkout -> pay.

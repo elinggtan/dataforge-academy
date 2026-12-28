@@ -1,0 +1,9 @@
+line_id,week,order_id,reason,refund_rm
+R01,W06,B201,Damaged,25
+R02,W06,B202,Late,40
+R03,W06,B202,Shipping fee,5
+R04,W06,B203,Wrong size,18
+R05,W06,B204,Damaged,32
+R05,W06,B204,Damaged,23
+R06,W06,B205,Late,15
+R06,W06,B205,Late,15

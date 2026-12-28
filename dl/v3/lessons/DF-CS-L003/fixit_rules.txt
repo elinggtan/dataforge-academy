@@ -1,0 +1,7 @@
+FixIt Appliance Repair Hotline - practice rules (FICTIONAL)
+Dates are written day/month/year (29/12/2026 = 29 December 2026).
+Opening hours: Monday to Saturday 10:00-13:00 and 14:00-19:00 (closed for lunch 13:00-14:00).
+Closed all day: every Sunday, and Friday 01/01/2027 (store calendar).
+First Response = first reply where "By" = Staff. Bot replies do not count.
+Target: first staff reply within 60 business minutes (60 or less = within target).
+Report cutoff: Monday 04/01/2027 12:00. No staff reply by then = "no reply yet".

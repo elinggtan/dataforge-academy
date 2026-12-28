@@ -1,0 +1,6 @@
+payout_id,request_id,order_id,payout_date,amount_rm,payout_status,method
+PO-99001,RR-9001,LB-900001,2026-11-08,200.00,Settled,Card
+PO-99002,RR-9002,LB-900002,2026-11-09,90.00,Settled,Online banking
+PO-99004,RR-9003,LB-900003,2026-11-10,20.00,Settled,E-wallet
+PO-99003,RR-9002,LB-900002,2026-11-12,60.00,Settled,Online banking
+PO-99005,RR-9005,LB-900004,2026-11-23,100.00,Settled,Card

@@ -1,0 +1,12 @@
+Order No,Line,Order Date,Book,Qty,Unit Price (RM),Order Voucher (RM),Status,Returned Qty,Ad Source
+H-801,1,2027-02-01,Kopi & Kata,1,45.00,5.00,Completed,0,Shopee Ads
+H-801,2,2027-02-01,Resepi Nenek,1,38.00,5.00,Completed,0,Shopee Ads
+H-802,1,2027-02-02,Peta Rasa,2,30.00,0.00,Completed,0,Shopee Ads
+H-803,1,2027-02-03,Kopi & Kata,1,45.00,0.00,Cancelled,0,Shopee Ads
+H-804,1,2027-02-03,Resepi Nenek,3,38.00,10.00,Completed,1,Shopee Ads
+H-804,2,2027-02-03,Peta Rasa,1,30.00,10.00,Completed,0,Shopee Ads
+H-805,1,2027-02-04,Kopi & Kata,2,45.00,0.00,Completed,0,Organic
+H-806,1,2027-02-05,Buku Teh,1,52.00,6.00,Completed,0,Shopee Ads
+H-806,2,2027-02-05,Peta Rasa,1,30.00,6.00,Completed,0,Shopee Ads
+H-806,3,2027-02-05,Resepi Nenek,1,38.00,6.00,Completed,0,Shopee Ads
+H-807,1,2027-02-06,Buku Teh,2,52.00,0.00,Returned,2,Shopee Ads

@@ -1,0 +1,15 @@
+Receipt No,Date,Promo Code,Paid (RM),State
+R-501,2027-02-01,FB10,42.0,Completed
+R-502,2027-02-01,,28.0,Completed
+R-503,2027-02-02,IG5,35.0,Completed
+R-504,2027-02-02,FB10,55.0,Completed
+R-505,2027-02-03,GRAB,60.0,Voided
+R-506,2027-02-03,fb10,38.0,Completed
+R-507,2027-02-04,IG5,47.0,Completed
+R-508,2027-02-04,GRAB,72.0,Completed
+R-509,2027-02-05,WELCOME,30.0,Completed
+R-510,2027-02-05,FB10,66.0,Completed
+R-511,2027-02-06,GRAB,58.0,Completed
+R-512,2027-02-06,,44.0,Completed
+R-513,2027-02-07,IG5,39.0,Completed
+R-514,2027-02-07,GRAB,81.0,Completed

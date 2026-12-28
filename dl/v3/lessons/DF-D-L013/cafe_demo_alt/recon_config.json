@@ -1,0 +1,18 @@
+{
+ "previous": "previous.csv",
+ "current": "current.csv",
+ "approved": "confirmed.csv",
+ "employees": "",
+ "columns": {
+  "line_id": "Txn Ref",
+  "period": "Week",
+  "employee_id": "Outlet no",
+  "pay_code": "Type",
+  "amount": "Amount (RM)",
+  "approved_amount": "Confirmed (RM)"
+ },
+ "id_width": 3,
+ "prev_period": "W01",
+ "curr_period": "W02",
+ "output": {"id_column": "outlet_id", "approved_word": "confirmed", "status": {"retained": "continuing", "new_hire": "new_outlet", "leaver": "closed"}}
+}

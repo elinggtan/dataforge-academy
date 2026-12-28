@@ -1,0 +1,8 @@
+store,expense_type,jan_rm,feb_rm,mar_rm
+KL,Rent,3000,3000,3000
+KL,Utilities,400,400,400
+KL,Ads,600,600,600
+PJ,Rent,2500,2500,2500
+PJ,Utilities,350,350,350
+PJ,Ads,500,500,500
+PJ,Packaging,0,0,0

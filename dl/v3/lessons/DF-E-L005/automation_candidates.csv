@@ -1,0 +1,7 @@
+scenario_id,description,area,items_per_month,minutes_saved_per_item,build_minutes,maintenance_minutes_per_month,sends_sensitive_data_automatically
+S1,Cafe: supplier price-change notices,Cafe,4,6,360,20,no
+S2,Customer Service: refund confirmation drafts,Customer Service,120,3,600,60,no
+S3,Payroll: salary change notice drafts,Payroll,15,5,480,15,no
+S4,Marketing: weekly campaign report reminders,Marketing,40,5,300,30,no
+S5,Payroll: email payslips straight to staff,Payroll,50,4,360,20,yes
+S6,Daily life: monthly rent-split message to housemates,Daily life,10,2,120,30,no

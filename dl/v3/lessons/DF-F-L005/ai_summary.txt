@@ -1,0 +1,8 @@
+AI draft summary (fictional) - based on cafe_week.csv
+C1: Total cups sold this week: 295.
+C2: Matcha brought in RM1,330, more than Latte.
+C3: Saturday was the best day, with revenue of RM520.
+C4: Latte sold 25 cups per day on average.
+C5: Matcha grew because of the weekend social media promotion.
+C6: Next week revenue is expected to rise by 10%.
+C7: On Monday, 15 cups of Matcha were sold.

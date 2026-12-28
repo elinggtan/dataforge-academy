@@ -1,0 +1,6 @@
+item_code,required_item
+C1,Closing time and who receives the day-end report
+C2,Where and how to print the POS day-end report
+C3,Control total to check: cash drawer must equal the POS cash total
+C4,Known issue and how it is handled
+C5,Who to call when something breaks (with backup)

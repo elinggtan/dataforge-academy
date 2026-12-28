@@ -1,0 +1,10 @@
+From: Farah (Marketing Lead)
+Subject: December ad export
+
+Hi,
+Our December pivot shows Matcha Week split into four lines.
+Please clean the campaign IDs and platform names, but do not delete any row.
+If a row cannot be matched to the campaign master, list it separately and tell me what you need from the agency.
+I need a short note by 4pm today.
+Thanks,
+Farah

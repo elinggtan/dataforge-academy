@@ -1,0 +1,9 @@
+return_id,items_returned,refund_rm,refund_approved
+R001,2,0.00,
+R002,1,45.90,"Y "
+R003,3,120.00,N
+R004,3,260.00,Y
+R005,0,0.00,
+R006,2,50.00,
+R007,5,200.00,y
+R008,3,89.70,n

@@ -1,0 +1,8 @@
+RowNo,RawMemberID,RawCode,RawAmount
+1,0701,LATTE-HOT,"RM 1,250.00"
+2,0702	,latte-iced,12.50
+3, 0703,CAKE,8
+4,703,REFUND,(10.00)
+5, 0704,MATCHA - large,RM 15.00
+6,0705,MATCHA-REG,"1,080"
+7,0701 , cookie,RM (6.50)

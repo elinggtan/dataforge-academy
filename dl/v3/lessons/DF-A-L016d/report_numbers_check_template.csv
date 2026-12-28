@@ -1,0 +1,3 @@
+metric,source_pivot,getpivotdata_formula,second_path_formula,pivot_value,check_value,match_yes_no,note
+p03_gross,"Pivot1 (Rows Dept, Columns Period)","=GETPIVOTDATA(""Sum of Amount"",$J$3,""Period"",B2)","=SUMIFS(PayLines[Amount],PayLines[Period],B2)",,,,
+(your metric),(which pivot),"(click-generated, then constants -> cells)",(SUMIFS / COUNTIFS / UNIQUE),,,,"#REF! = not in pivot, do not write 0"

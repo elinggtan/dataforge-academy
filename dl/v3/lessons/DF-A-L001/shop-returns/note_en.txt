@@ -1,0 +1,1 @@
+Warehouse note: the courier re-sent the week 2 returns file twice. Some return IDs may appear more than once. Do not assume repeated lines are identical. Refunds are in RM; a 0 refund is a returned free gift and is valid.

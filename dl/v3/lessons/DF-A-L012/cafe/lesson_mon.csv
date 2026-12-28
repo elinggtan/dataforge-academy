@@ -1,0 +1,5 @@
+OrderID,Customer,Drink,Amount,Status
+A01,Ana,Latte,8,KEEP
+A01,Ana,Matcha,10,KEEP
+A02,Mei,Matcha,10,KEEP
+A03,Ben,Mocha,9,KEEP

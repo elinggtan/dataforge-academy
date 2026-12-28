@@ -1,0 +1,3 @@
+question,rows_field,columns_field,values_field_and_summary,filters_field_and_item,check_cell,sumifs_check,match
+"W03 each customer by item type",Customer,ItemType,Sum of AmountRM,Week = W03,Ana x Drink,"=SUMIFS(AmountRM col,Customer col,""Ana"",ItemType col,""Drink"",Week col,""W03"")",yes/no
+,,,,,,,

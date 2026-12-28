@@ -1,0 +1,5 @@
+control_item,value,source_note
+opening_backlog_signed_off,60,W47 backlog list signed off by the team lead (rows in backlog_opening file)
+intake_report_new_tickets,140,Ticketing tool intake report for 23-29 Nov 2026; internal test tickets excluded
+event_file_rows,309,Data rows in ticket_events_2026-W48.csv (header not counted)
+export_file_rows,70,Data rows in open_view_export_2026-11-29.csv (header not counted)

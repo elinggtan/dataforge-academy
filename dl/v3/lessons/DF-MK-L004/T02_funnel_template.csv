@@ -1,0 +1,5 @@
+step,count,rate_from_previous_pct,rate_from_visits_pct
+visits,,,
+add_to_cart,,,
+orders_placed,,,
+orders_paid,,,

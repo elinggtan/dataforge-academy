@@ -1,0 +1,17 @@
+expense_id,trip,pay_date,payer,currency,amount
+E01,Penang,2025-12-20,Ana,MYR,45.10
+E02,Penang,2026-01-03,Mei,MYR,120.20
+E03,Penang,2026-01-03,Siti,MYR,0.10
+E04,Penang,2026-01-04,Ana,MYR,0.20
+E05,Bangkok,2026-02-14,Ana,THB,1250.00
+E06,Bangkok,2026-02-14,Mei,THB,380.50
+E07,Bangkok,2026-02-15,Siti,THB,99.90
+E08,Bangkok,2026-02-15,Ana,MYR,210.00
+E09,Tokyo,2026-04-02,Mei,JPY,15800
+E10,Tokyo,2026-04-02,Ana,JPY,3240
+E11,Tokyo,2026-04-03,Siti,JPY,980
+E12,Tokyo,2026-04-03,Ana,JPY,-1200
+E13,Singapore,2026-08-08,Siti,SGD,32.65
+E14,Singapore,2026-08-08,Mei,SGD,18.35
+E15,Singapore,2026-08-09,Ana,MYR,66.60
+E16,Penang,2027-01-02,Mei,MYR,12.00

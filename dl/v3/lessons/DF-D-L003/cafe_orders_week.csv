@@ -1,0 +1,14 @@
+order_id,line_no,customer,drink,qty,unit_price_rm
+A01,1,Ana,Latte,1,8.00
+A01,2,Ana,Matcha,1,10.00
+A02,1,Mei,Matcha,1,10.00
+A03,1,Raj,Americano,2,7.00
+A04,1,Ana,Latte,2,8.00
+A04,2,Ana,Croissant,1,6.50
+A05,1,Siti,Matcha,2,10.00
+A06,1,Mei,Mocha,1,11.00
+A06,2,Mei,Croissant,2,6.50
+A07,1,Raj,Latte,1,8.00
+A08,1,Siti,Americano,1,7.00
+A08,2,Siti,Matcha,1,10.00
+A09,1,Lim,Matcha,6,10.00

@@ -1,0 +1,9 @@
+Send Date,Version,Audience,Sent,Opened,Clicked,Orders
+2027-01-11,A,Random half,1500,330,45,6
+2027-01-11,B,Random half,1500,345,48,7
+2027-01-12,A,Random half,1500,318,42,5
+2027-01-12,B,Random half,1500,336,44,5
+2027-01-13,A,Random half,1500,325,40,6
+2027-01-13,B,VIP list only,900,405,81,19
+2027-01-14,A,Random half,1500,322,43,6
+2027-01-14,B,Random half,1500,331,45,6

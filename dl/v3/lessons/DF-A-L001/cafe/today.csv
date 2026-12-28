@@ -1,0 +1,10 @@
+line_id,day,order_id,member_id,item,amount_rm
+T01,D02,B01,001,Latte,8
+T02,D02,B01,001,Matcha,10
+T03,D02,B02, 002 ,Matcha,10
+T04,D02,B02,002,Cake,7
+T05,D02,B03,002,Cake refund,-7
+T06,D02,B04,003,Latte,8
+T06,D02,B04,003,Latte,8
+T07,D02,B05,005,Matcha,10
+T08,D02,B05,005,Extra shot (free),0

@@ -1,0 +1,7 @@
+vendor_id,vendor_name_raw,pay_code_raw,contact_raw
+V01,  maple   ORBIT pty ltd ,ot-150,a.tan@mapleorbit.example
+V02,Northwind Supplies,BASIC ,Billing <billing@northwind.example>
+V03,BLUE harbour   catering,allow-meal,ops@blueharbour.example
+V04,Cedar & Co.	,ot-200,cedar.accounts@cedar.example
+V05,  kestrel logistics,REV-basic,ap@kestrel.example 
+V06,Lumen Print ,bonus,Lumen AR <ar@lumen.example>

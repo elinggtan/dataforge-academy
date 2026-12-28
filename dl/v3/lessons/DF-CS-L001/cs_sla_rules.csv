@@ -1,0 +1,10 @@
+Channel,Priority,First Response Target (business min),Resolution Target (business min)
+Chat,P1,15,60
+Chat,P2,30,120
+Chat,P3,60,240
+Email,P1,60,120
+Email,P2,120,300
+Email,P3,480,960
+Web Form,P1,60,120
+Web Form,P2,120,300
+Web Form,P3,240,960

@@ -1,0 +1,20 @@
+DataForge DF-C-L009 - "Why doesn't the total add up?" card (fictional practice)
+------------------------------------------------------------------------------
+Step 1. Which kind of number is it?
+  Additive       rows add up to the total          sales, cost, quantity
+  Semi-additive  adds across shops/countries,      month-end headcount, account balance
+                 NOT across months (take period-end)
+  Non-additive   rows never add up                 distinct count, average, ratio, %, max/min
+
+Step 2. If it is additive and the total still differs, look for hidden or filtered rows.
+
+Step 3. Say it in one sentence:
+  Distinct count: "The total counts each customer once; customers who bought in two channels appear in both rows."
+  Average:        "The total average = total sales / total orders, so bigger groups weigh more."
+  Largest order:  "The total shows the single largest order overall, not the sum of each row's largest."
+
+DAX patterns
+  Customers         = DISTINCTCOUNT ( TABLE[customer_id] )
+  Avg Order         = DIVIDE ( [Sales], DISTINCTCOUNT ( TABLE[order_id] ) )
+  Largest Order     = MAXX ( VALUES ( TABLE[order_id] ), CALCULATE ( SUM ( TABLE[amount] ) ) )
+  Sum of Rows (label it clearly!) = SUMX ( VALUES ( TABLE[channel] ), [Customers] )

@@ -1,0 +1,18 @@
+Demo Payroll Services (fictional) - Pay Register,,,,,,,,
+Client: Demo Co (fictional),Period: P03,,,,,,,
+Emp No,Employee Name,Cost Centre,Pay Date,Ordinary,Overtime,Allowance,Tax,Net Pay
+00412,Aisyah,CC10,06/03/2026,2400,120,0,-575,1945
+00415,Ben,CC10,06/03/2026,2300,0,45,-520,1825
+Subtotal CC10,,,,4700,120,45,-1095,3770
+00508,Chong,CC20,06/03/2026,2150,90,0,-480,1760
+Page 1 of 2,,,,,,,,
+,,,,,,,,
+Emp No,Employee Name,Cost Centre,Pay Date,Ordinary,Overtime,Allowance,Tax,Net Pay
+00511,Devi,CC20,06/03/2026,2500,75,30,-630,1975
+00508,Chong,CC20,06/03/2026,0,30,0,-7,23
+Subtotal CC20,,,,4650,195,30,-1117,3758
+00620,Farid,CC30,06/03/2026,2600,0,0,-610,1990
+00623,Grace,CC30,06/03/2026,2200,60,50,-500,1810
+Subtotal CC30,,,,4800,60,50,-1110,3800
+Grand Total,,,,14150,375,125,-3322,11328
+Page 2 of 2,,,,,,,,

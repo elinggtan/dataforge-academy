@@ -1,0 +1,141 @@
+{
+ "open_month": "2026-12",
+ "note": "Fictional cafe membership plans. old_monthly_rm / new_monthly_rm are the monthly plan fee in RM. member_name is here only so you can practise leaving it OUT of drafts.",
+ "changes": [
+  {
+   "change_id": "MC01",
+   "member_ref": "M-1042",
+   "member_name": "Ana",
+   "effective_date": "2026-12-01",
+   "old_monthly_rm": "40.00",
+   "new_monthly_rm": "44.00",
+   "approved": true
+  },
+  {
+   "change_id": "MC02",
+   "member_ref": "M-1077",
+   "member_name": "Mei",
+   "effective_date": "2027-01-01",
+   "old_monthly_rm": "50.00",
+   "new_monthly_rm": "51.50",
+   "approved": true
+  },
+  {
+   "change_id": "MC03",
+   "member_ref": "M-1103",
+   "member_name": "Kumar",
+   "effective_date": "2026-12-01",
+   "old_monthly_rm": "30.00",
+   "new_monthly_rm": "36.00",
+   "approved": true
+  },
+  {
+   "change_id": "MC04",
+   "member_ref": "M-1120",
+   "member_name": "Siti",
+   "effective_date": "2026-11-01",
+   "old_monthly_rm": "60.00",
+   "new_monthly_rm": "61.20",
+   "approved": true
+  },
+  {
+   "change_id": "MC05",
+   "member_ref": "M-1131",
+   "member_name": "Daniel",
+   "effective_date": "2026-12-01",
+   "old_monthly_rm": "45.00",
+   "new_monthly_rm": "47.25",
+   "approved": true
+  },
+  {
+   "change_id": "MC06",
+   "member_ref": "M-1158",
+   "member_name": "Priya",
+   "effective_date": "2026-12-15",
+   "old_monthly_rm": "80.00",
+   "new_monthly_rm": "72.00",
+   "approved": true
+  },
+  {
+   "change_id": "MC07",
+   "member_ref": "M-1166",
+   "member_name": "Hafiz",
+   "effective_date": "2026-10-01",
+   "old_monthly_rm": "35.00",
+   "new_monthly_rm": "38.50",
+   "approved": true
+  },
+  {
+   "change_id": "MC08",
+   "member_ref": "M-1172",
+   "member_name": "Grace",
+   "effective_date": "2027-01-01",
+   "old_monthly_rm": "55.00",
+   "new_monthly_rm": "56.10",
+   "approved": true
+  },
+  {
+   "change_id": "MC09",
+   "member_ref": "M-1189",
+   "member_name": "Wei Jie",
+   "effective_date": "2026-12-01",
+   "old_monthly_rm": "25.00",
+   "new_monthly_rm": "30.00",
+   "approved": false
+  },
+  {
+   "change_id": "MC10",
+   "member_ref": "M-1194",
+   "member_name": "Nur",
+   "effective_date": "2026-12-01",
+   "old_monthly_rm": "40.00",
+   "new_monthly_rm": "41.60",
+   "approved": true
+  },
+  {
+   "change_id": "MC11",
+   "member_ref": "M-1203",
+   "member_name": "Arjun",
+   "effective_date": "2026-12-01",
+   "old_monthly_rm": "70.00",
+   "new_monthly_rm": "77.70",
+   "approved": true
+  },
+  {
+   "change_id": "MC12",
+   "member_ref": "M-1215",
+   "member_name": "Chloe",
+   "effective_date": "2026-11-15",
+   "old_monthly_rm": "90.00",
+   "new_monthly_rm": "94.50",
+   "approved": false
+  },
+  {
+   "change_id": "MC13",
+   "member_ref": "M-1228",
+   "member_name": "Farah",
+   "effective_date": "2026-12-01",
+   "old_monthly_rm": "20.00",
+   "new_monthly_rm": "20.60",
+   "approved": true
+  },
+  {
+   "change_id": "MC14",
+   "member_ref": "M-1236",
+   "member_name": "Jason",
+   "effective_date": "2027-02-01",
+   "old_monthly_rm": "65.00",
+   "new_monthly_rm": "71.50",
+   "approved": false
+  },
+  {
+   "change_id": "MC15",
+   "member_ref": "M-1241",
+   "member_name": "Lina",
+   "effective_date": "2026-11-30",
+   "old_monthly_rm": "48.00",
+   "new_monthly_rm": "52.80",
+   "approved": true
+  }
+ ]
+}

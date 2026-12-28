@@ -38,10 +38,9 @@
 
   function mountSql(el, ctx) {
     el.innerHTML =
-      '<h2 style="margin-top:0">SQL 练习台</h2>' +
-      '<p class="small mute">在浏览器里跑 SQLite（sql.js 1.17），不用装软件。<span class="tag ok">已核对：B 批 44 条参考 SQL 在这个 sql.js（SQLite 3.54.1）里跑出的结果都与答案一致</span></p>' +
-      '<div class="row"><select id="sqlsrc" aria-label="选择数据"></select><button class="ghost" id="sqlload">载入数据</button></div>' +
-      '<p class="small mute" id="sqlinfo">还没载入数据。CSV 会按课文的做法全部以 TEXT 列导入，表名就是文件名。</p>' +
+      '<p>先载入资料，再写 SQL。这里用的是 SQLite，不用安装东西。</p>' +
+      '<div class="row"><select id="sqlsrc" aria-label="选择数据"></select><button class="ghost" id="sqlload">载入资料</button></div>' +
+      '<p class="small mute" id="sqlinfo">还没有资料。CSV 的每一栏都会先当成文字，文件名就是 Table（表）的名字。</p>' +
       (ctx.lessonId === "DF-B-L013" ? '<div class="row"><button class="ghost" id="sqlrecon">运行 recon.sql（课文用的 8 个视图）</button><span class="small mute">四个 CSV 载入为 prev_raw、curr_raw、approved、employees</span></div>' : "") +
       '<label for="sqltext">SQL</label><textarea id="sqltext" spellcheck="false" placeholder="SELECT name FROM sqlite_master WHERE type=\'table\';"></textarea>' +
       '<div class="row"><button class="primary" id="sqlrun">运行</button><select id="sqlto" aria-label="放进哪一题"></select><button class="ghost" id="sqluse" disabled>把结果放进这一题</button></div>' +
@@ -49,7 +48,7 @@
     var sources = ctx.sqlSources(); // [{label, kind:'sqlite'|'zip', url}]
     var srcSel = el.querySelector("#sqlsrc"), toSel = el.querySelector("#sqlto");
     srcSel.innerHTML = sources.map(function (s, i) { return '<option value="' + i + '">' + esc(s.label) + "</option>"; }).join("");
-    toSel.innerHTML = ctx.csvTasks().map(function (t) { return '<option value="' + esc(t.id) + '">' + esc(t.id) + "</option>"; }).join("");
+    toSel.innerHTML = ctx.csvTasks().map(function (t) { return '<option value="' + esc(t.id) + '">' + esc(t.label || t.id) + "</option>"; }).join("");
     var db = null, last = null;
     var draftKey = "sql:" + ctx.lessonId;
     var ta = el.querySelector("#sqltext");
@@ -91,7 +90,7 @@
     var rb = el.querySelector("#sqlrecon");
     if (rb) rb.onclick = function () {
       var out = el.querySelector("#sqlout");
-      if (!db) { out.innerHTML = "<pre>先点「载入数据」。</pre>"; return; }
+      if (!db) { out.innerHTML = "<pre>先按「载入资料」。</pre>"; return; }
       fetch("data/recon.sql").then(function (r) { return r.text(); }).then(function (q) {
         try { db.exec(q); var v = db.exec("SELECT name FROM sqlite_master WHERE type='view' ORDER BY name"); out.innerHTML = "<pre>已建立视图：" + esc(v.length ? v[0].values.map(function (x) { return x[0]; }).join("、") : "") + "</pre>"; }
         catch (e) { out.innerHTML = "<pre>错误：" + esc(e.message) + "</pre>"; }
@@ -99,7 +98,7 @@
     };
     el.querySelector("#sqlrun").onclick = function () {
       var out = el.querySelector("#sqlout");
-      if (!db) { out.innerHTML = '<pre>先点「载入数据」。</pre>'; return; }
+      if (!db) { out.innerHTML = '<pre>先按「载入资料」。</pre>'; return; }
       try {
         var res = db.exec(ta.value);
         if (!res.length) { out.innerHTML = "<pre>运行完成，没有返回行。</pre>"; last = null; }
@@ -118,7 +117,7 @@
   var EXPORT_PY = null;
   function getPy(onMsg) {
     if (!pyPromise) {
-      onMsg("正在载入 Python（约 12 MB，第一次较慢）…");
+      onMsg("正在准备 Python，第一次要等一下…");
       pyPromise = (window.loadPyodide ? Promise.resolve() : loadScript("vendor/pyodide/pyodide.js")).then(function () {
         return window.loadPyodide({ indexURL: new URL("vendor/pyodide/", location.href).href, packageBaseUrl: "https://cdn.jsdelivr.net/pyodide/v0.29.5/full/" });
       });
@@ -129,15 +128,13 @@
 
   function mountPy(el, ctx) {
     el.innerHTML =
-      '<h2 style="margin-top:0">Python 练习台</h2>' +
-      '<p class="small mute">在浏览器里跑 Python（Pyodide 0.29）。本课数据会放在 <code>/data/</code> 下；<code>from df_export import export_result</code> 可以一键把结果表放进提交框。用 pandas 时会另外下载约 20 MB。' +
-      '<span class="tag warn">未实测：课文代码只在桌面 CPython 3.13 跑过；pandas 要从网上下载，没有测试过</span></p>' +
-      '<div class="row"><button class="ghost" id="pyload">载入本课数据</button><span class="small mute" id="pyinfo"></span></div>' +
+      '<p>第一次打开要下载约 12 MB，之后会快很多。这一课的文件会放在 <code>/data/</code>。用到 <code>pandas</code> 时会再从网上下载，用不到就不需要。</p><p class="small">写 <code>from df_export import export_result</code>，就能把结果直接放进要交的题目。</p>' +
+      '<div class="row"><button class="ghost" id="pyload">载入这一课的资料</button><span class="small mute" id="pyinfo"></span></div>' +
       '<label for="pytext">代码</label><textarea id="pytext" spellcheck="false" placeholder="print(\'hello\')"></textarea>' +
       '<div class="row"><button class="primary" id="pyrun">运行</button><label class="small" for="pyto">export_result 放进</label><select id="pyto"></select></div>' +
       '<div class="out"><pre id="pyout"></pre></div>';
     var toSel = el.querySelector("#pyto"), out = el.querySelector("#pyout"), info = el.querySelector("#pyinfo");
-    toSel.innerHTML = ctx.csvTasks().map(function (t) { return '<option value="' + esc(t.id) + '">' + esc(t.id) + "</option>"; }).join("");
+    toSel.innerHTML = ctx.csvTasks().map(function (t) { return '<option value="' + esc(t.id) + '">' + esc(t.label || t.id) + "</option>"; }).join("");
     var ta = el.querySelector("#pytext"), draftKey = "py:" + ctx.lessonId;
     ta.value = ctx.getDraft(draftKey) || "";
     ta.addEventListener("input", function () { ctx.setDraft(draftKey, ta.value); });
@@ -180,6 +177,7 @@
         py.setStdout({ batched: function (s) { buf.push(s); } });
         py.setStderr({ batched: function (s) { buf.push(s); } });
         return py.loadPackagesFromImports(ta.value).then(function () {
+          if (/^\s*(import|from)\s+(pandas|numpy)/m.test(ta.value)) { try { py.runPython('import importlib.util as _u\nassert _u.find_spec("numpy")'); } catch (e) { throw new Error('pandas 没有下载成功'); } }
           try {
             py.runPython("import os, sys\nos.chdir('/home/pyodide')\nsys.path.insert(0,'/home/pyodide') if '/home/pyodide' not in sys.path else None");
             var r = py.runPython(ta.value);
@@ -188,9 +186,9 @@
           out.textContent = buf.join("\n");
           say("完成");
         });
-      }).catch(function (e) { say("出错：" + e.message); });
+      }).catch(function (e) { say("没有跑成功：" + e.message + (/pandas|numpy|fetch|network|load/i.test(e.message) ? "。可能是网络断了，再按一次「运行」。不用 pandas 的话，改用 csv 也能做。" : "")); });
     };
   }
 
-  window.DFRunners = { mountSql: mountSql, mountPy: mountPy, toCsv: toCsv, tableHtml: tableHtml };
+  window.DFRunners = { mountSql: mountSql, mountPy: mountPy, toCsv: toCsv, tableHtml: tableHtml, getSql: getSql, getPy: getPy };
 })();

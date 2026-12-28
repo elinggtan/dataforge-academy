@@ -1,0 +1,4 @@
+Emp No,Cost Centre,Pay Period,Source Line,Element,Amount (AUD)
+301,CC10,P07,S1,BASIC,1250.50
+302,CC10,P07,S2,BASIC,1300.00
+303,CC20,P07,S3,BASIC,1400.25

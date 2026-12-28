@@ -1,0 +1,123 @@
+{
+ "about": "Fictional customer-service queue API saved as a script. Pagination uses a cursor: start with cursor 'start'; each 200 response gives next_cursor (null = last page). 'responses' lists the mock answer on the 1st, 2nd, ... call of that cursor. No network, no key.",
+ "cursors": {
+  "start": {
+   "responses": [
+    {
+     "status": 200
+    }
+   ],
+   "items": [
+    {
+     "ticket_id": "TK-01",
+     "channel": "chat",
+     "priority": "high",
+     "state": "open"
+    },
+    {
+     "ticket_id": "TK-02",
+     "channel": "email",
+     "priority": "low",
+     "state": "open"
+    },
+    {
+     "ticket_id": "TK-03",
+     "channel": "chat",
+     "priority": "medium",
+     "state": "open"
+    }
+   ],
+   "next_cursor": "c7f2"
+  },
+  "c7f2": {
+   "responses": [
+    {
+     "status": 503
+    },
+    {
+     "status": 503
+    },
+    {
+     "status": 200
+    }
+   ],
+   "items": [
+    {
+     "ticket_id": "TK-03",
+     "channel": "chat",
+     "priority": "medium",
+     "state": "open"
+    },
+    {
+     "ticket_id": "TK-04",
+     "channel": "phone",
+     "priority": "high",
+     "state": "open"
+    },
+    {
+     "ticket_id": "TK-05",
+     "channel": "email",
+     "priority": "medium",
+     "state": "open"
+    }
+   ],
+   "next_cursor": "c9a1"
+  },
+  "c9a1": {
+   "responses": [
+    {
+     "status": 429,
+     "headers": {
+      "Retry-After": "5"
+     }
+    },
+    {
+     "status": 200
+    }
+   ],
+   "items": [
+    {
+     "ticket_id": "TK-05",
+     "channel": "email",
+     "priority": "high",
+     "state": "open"
+    },
+    {
+     "ticket_id": "TK-06",
+     "channel": "chat",
+     "priority": "low",
+     "state": "open"
+    },
+    {
+     "ticket_id": "TK-07",
+     "channel": "phone",
+     "priority": "medium",
+     "state": "open"
+    }
+   ],
+   "next_cursor": "d001"
+  },
+  "d001": {
+   "responses": [
+    {
+     "status": 200
+    }
+   ],
+   "items": [
+    {
+     "ticket_id": "TK-08",
+     "channel": "email",
+     "priority": "low",
+     "state": "open"
+    },
+    {
+     "ticket_id": "TK-07",
+     "channel": "phone",
+     "priority": "medium",
+     "state": "open"
+    }
+   ],
+   "next_cursor": null
+  }
+ }
+}

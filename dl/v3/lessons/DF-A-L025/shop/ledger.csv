@@ -1,0 +1,24 @@
+entry_no,post_date,store,expense_type,amount_rm,memo
+L001,2026-01-01,KL,Rent,3000.00,Jan rent
+L002,2026-02-01,KL,Rent,3000.00,Feb rent
+L003,2026-03-01,KL,Rent,3000.00,Mar rent
+L004,2026-01-28,KL,Utilities,380.00,Jan bill
+L005,2026-02-27,KL,Utilities,455.00,Feb bill
+L006,2026-03-28,KL,Utilities,410.00,Mar bill
+L007,2026-01-10,KL,Ads,700.00,Social ads
+L008,2026-02-10,KL,Ads,640.00,Social ads
+L009,2026-03-10,KL,Ads,650.00,Social ads
+L010,2026-03-15,KL,Ads,-150.00,Ad credit refund
+L011,2026-01-01,PJ,Rent,2500.00,Jan rent
+L012,2026-02-01,PJ,Rent,2500.00,Feb rent
+L013,2026-03-01,PJ,Rent,2500.00,Mar rent
+L014,2026-01-29,PJ,Utilities,330.00,Jan bill
+L015,2026-02-26,PJ,Utilities,360.00,Feb bill
+L016,2026-03-27,PJ,Utilities,340.00,Mar bill
+L017,2026-01-12,PJ,Ads,480.00,Social ads
+L018,2026-02-12,PJ,Ads,520.00,Social ads
+L019,2026-03-12,PJ,Ads,300.00,Social ads
+L020,2026-03-18,KL,Ads,420.00,PJ roadshow banner - should be PJ
+L021,2026-02-20,PJ,Packaging,85.00,Gift wrap for promo
+L022,2025-12-30,KL,Utilities,390.00,Dec 2025 bill
+L023,2026-04-02,PJ,Utilities,345.00,Mar bill posted in April

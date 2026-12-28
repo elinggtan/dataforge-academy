@@ -1,0 +1,7 @@
+row,member_id,customer,top_up_text
+1,0015,Ana,8.00
+2,15,Ana,10
+3,  0015  ,Ana,8
+4,0015 ,Ana,10
+5,0203,Mei,(10.00)
+6,0203,Mei,n/a

@@ -1,0 +1,10 @@
+expense_id,day,payer,category,amount_rm
+E01,Day1,Aina,Transport,120.00
+E02,Day1,Ben,Food,86.40
+E03,Day1,Chloe,Hotel,360.00
+E04,Day2,Aina,Food,54.90
+E05,Day2,Ben,Food,42.30
+E06,Day2,Aina,Tickets,75.00
+E07,Day3,Chloe,Food,63.15
+E08,Day3,Ben,Transport,38.50
+E09,Day3,Aina,Food,27.80

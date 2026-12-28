@@ -1,0 +1,11 @@
+id,amount_text,product_code_text
+R01,"1,234.50", sku-7 
+R02, 89.9 ,SKU_012
+R03,USD 12,sku-003
+R04,(45.00),Sku 45
+R05,,sku-100
+R06,N/A,SKU-0008
+R07,0.10,sku_9
+R08,1e3, SKU-21
+R09,-7.25,sku-21 
+R10,2 500,SKU 3

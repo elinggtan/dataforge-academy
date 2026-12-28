@@ -1,0 +1,9 @@
+Day,LineID,Item,MemberID,Amount
+D06,B01-1,Latte,M001,8
+D06,B02-1,Matcha,M006,10
+D06,B03-1,Mocha,M002,RM11
+D06,B04-1,Matcha,M003,10
+D06,B05-1,Latte,M004,-8
+D06,B05-1,Latte,M004,-8
+D06,B06-1,Pandan Cake,M004,7
+D06,B07-1,Cookie,M005,0

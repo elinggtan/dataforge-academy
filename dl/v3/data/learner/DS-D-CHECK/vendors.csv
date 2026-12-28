@@ -1,0 +1,301 @@
+vendor_id,vendor_name,country,category,payment_terms_days
+V0001,Supplier 0001 (fictional),AU,Facilities,30
+V0002,Supplier 0002 (fictional),AU,IT Services,60
+V0003,Supplier 0003 (fictional),US,Marketing Services,14
+V0004,Supplier 0004 (fictional),AU,Professional Services,30
+V0005,Supplier 0005 (fictional),AU,Facilities,14
+V0006,Supplier 0006 (fictional),IN,Professional Services,30
+V0007,Supplier 0007 (fictional),MY,Professional Services,30
+V0008,Supplier 0008 (fictional),MY,Marketing Services,14
+V0009,Supplier 0009 (fictional),AU,IT Services,30
+V0010,Supplier 0010 (fictional),PH,IT Services,45
+V0011,Supplier 0011 (fictional),MY,Facilities,30
+V0012,Supplier 0012 (fictional),AU,Logistics,30
+V0013,Supplier 0013 (fictional),IN,IT Services,14
+V0014,Supplier 0014 (fictional),MY,Facilities,30
+V0015,Supplier 0015 (fictional),MY,IT Services,30
+V0016,Supplier 0016 (fictional),MY,IT Services,30
+V0017,Supplier 0017 (fictional),SG,IT Services,45
+V0018,Supplier 0018 (fictional),GB,IT Services,30
+V0019,Supplier 0019 (fictional),US,IT Services,14
+V0020,Supplier 0020 (fictional),SG,Facilities,30
+V0021,Supplier 0021 (fictional),AU,Marketing Services,30
+V0022,Supplier 0022 (fictional),HK,Logistics,60
+V0023,Supplier 0023 (fictional),AU,Office Supplies,60
+V0024,Supplier 0024 (fictional),PH,Office Supplies,45
+V0025,Supplier 0025 (fictional),HK,Marketing Services,30
+V0026,Supplier 0026 (fictional),AU,Logistics,45
+V0027,Supplier 0027 (fictional),PH,Professional Services,30
+V0028,Supplier 0028 (fictional),PH,Facilities,14
+V0029,Supplier 0029 (fictional),GB,Marketing Services,45
+V0030,Supplier 0030 (fictional),MY,Logistics,45
+V0031,Supplier 0031 (fictional),US,Logistics,30
+V0032,Supplier 0032 (fictional),AU,Professional Services,14
+V0033,Supplier 0033 (fictional),SG,Facilities,14
+V0034,Supplier 0034 (fictional),US,Logistics,60
+V0035,Supplier 0035 (fictional),IN,Professional Services,30
+V0036,Supplier 0036 (fictional),DE,Logistics,30
+V0037,Supplier 0037 (fictional),AU,Facilities,30
+V0038,Supplier 0038 (fictional),US,Marketing Services,45
+V0039,Supplier 0039 (fictional),SG,Facilities,30
+V0040,Supplier 0040 (fictional),PH,IT Services,14
+V0041,Supplier 0041 (fictional),AU,IT Services,30
+V0042,Supplier 0042 (fictional),GB,Office Supplies,30
+V0043,Supplier 0043 (fictional),DE,Marketing Services,60
+V0044,Supplier 0044 (fictional),SG,IT Services,14
+V0045,Supplier 0045 (fictional),PH,Office Supplies,30
+V0046,Supplier 0046 (fictional),HK,Facilities,30
+V0047,Supplier 0047 (fictional),DE,Office Supplies,30
+V0048,Supplier 0048 (fictional),HK,Professional Services,60
+V0049,Supplier 0049 (fictional),IN,Marketing Services,45
+V0050,Supplier 0050 (fictional),JP,Marketing Services,60
+V0051,Supplier 0051 (fictional),AU,Logistics,60
+V0052,Supplier 0052 (fictional),PH,Logistics,45
+V0053,Supplier 0053 (fictional),AU,Professional Services,30
+V0054,Supplier 0054 (fictional),US,Office Supplies,30
+V0055,Supplier 0055 (fictional),AU,IT Services,30
+V0056,Supplier 0056 (fictional),IN,Office Supplies,30
+V0057,Supplier 0057 (fictional),PH,Facilities,45
+V0058,Supplier 0058 (fictional),IN,IT Services,60
+V0059,Supplier 0059 (fictional),PH,Logistics,14
+V0060,Supplier 0060 (fictional),AU,Office Supplies,14
+V0061,Supplier 0061 (fictional),IN,Professional Services,30
+V0062,Supplier 0062 (fictional),US,Facilities,60
+V0063,Supplier 0063 (fictional),SG,Logistics,45
+V0064,Supplier 0064 (fictional),SG,IT Services,30
+V0065,Supplier 0065 (fictional),AU,Marketing Services,14
+V0066,Supplier 0066 (fictional),IN,Professional Services,60
+V0067,Supplier 0067 (fictional),GB,Logistics,14
+V0068,Supplier 0068 (fictional),GB,Professional Services,45
+V0069,Supplier 0069 (fictional),AU,Office Supplies,45
+V0070,Supplier 0070 (fictional),JP,Logistics,30
+V0071,Supplier 0071 (fictional),GB,IT Services,30
+V0072,Supplier 0072 (fictional),HK,Marketing Services,30
+V0073,Supplier 0073 (fictional),PH,IT Services,30
+V0074,Supplier 0074 (fictional),AU,Logistics,60
+V0075,Supplier 0075 (fictional),AU,Office Supplies,45
+V0076,Supplier 0076 (fictional),PH,Marketing Services,30
+V0077,Supplier 0077 (fictional),DE,Professional Services,45
+V0078,Supplier 0078 (fictional),IN,Professional Services,30
+V0079,Supplier 0079 (fictional),HK,IT Services,14
+V0080,Supplier 0080 (fictional),IN,Office Supplies,45
+V0081,Supplier 0081 (fictional),JP,IT Services,30
+V0082,Supplier 0082 (fictional),AU,IT Services,14
+V0083,Supplier 0083 (fictional),AU,Professional Services,30
+V0084,Supplier 0084 (fictional),PH,Logistics,45
+V0085,Supplier 0085 (fictional),AU,IT Services,30
+V0086,Supplier 0086 (fictional),AU,Marketing Services,45
+V0087,Supplier 0087 (fictional),PH,Logistics,30
+V0088,Supplier 0088 (fictional),MY,IT Services,30
+V0089,Supplier 0089 (fictional),SG,Professional Services,45
+V0090,Supplier 0090 (fictional),AU,Facilities,30
+V0091,Supplier 0091 (fictional),IN,Office Supplies,60
+V0092,Supplier 0092 (fictional),DE,Marketing Services,60
+V0093,Supplier 0093 (fictional),DE,Marketing Services,30
+V0094,Supplier 0094 (fictional),US,IT Services,60
+V0095,Supplier 0095 (fictional),IN,Professional Services,60
+V0096,Supplier 0096 (fictional),SG,Marketing Services,30
+V0097,Supplier 0097 (fictional),AU,Professional Services,60
+V0098,Supplier 0098 (fictional),IN,Facilities,45
+V0099,Supplier 0099 (fictional),IN,IT Services,30
+V0100,Supplier 0100 (fictional),HK,Facilities,30
+V0101,Supplier 0101 (fictional),SG,Professional Services,30
+V0102,Supplier 0102 (fictional),MY,Office Supplies,60
+V0103,Supplier 0103 (fictional),IN,Professional Services,14
+V0104,Supplier 0104 (fictional),DE,IT Services,60
+V0105,Supplier 0105 (fictional),MY,IT Services,14
+V0106,Supplier 0106 (fictional),JP,Office Supplies,30
+V0107,Supplier 0107 (fictional),AU,Facilities,14
+V0108,Supplier 0108 (fictional),AU,IT Services,60
+V0109,Supplier 0109 (fictional),IN,Facilities,14
+V0110,Supplier 0110 (fictional),AU,Logistics,60
+V0111,Supplier 0111 (fictional),MY,IT Services,30
+V0112,Supplier 0112 (fictional),AU,IT Services,14
+V0113,Supplier 0113 (fictional),IN,Professional Services,60
+V0114,Supplier 0114 (fictional),SG,Marketing Services,60
+V0115,Supplier 0115 (fictional),AU,Professional Services,45
+V0116,Supplier 0116 (fictional),DE,Office Supplies,60
+V0117,Supplier 0117 (fictional),US,IT Services,60
+V0118,Supplier 0118 (fictional),MY,IT Services,30
+V0119,Supplier 0119 (fictional),IN,Office Supplies,30
+V0120,Supplier 0120 (fictional),SG,Marketing Services,14
+V0121,Supplier 0121 (fictional),PH,Professional Services,30
+V0122,Supplier 0122 (fictional),MY,IT Services,45
+V0123,Supplier 0123 (fictional),IN,Professional Services,30
+V0124,Supplier 0124 (fictional),HK,Office Supplies,30
+V0125,Supplier 0125 (fictional),AU,Professional Services,14
+V0126,Supplier 0126 (fictional),MY,IT Services,14
+V0127,Supplier 0127 (fictional),PH,Logistics,30
+V0128,Supplier 0128 (fictional),SG,IT Services,60
+V0129,Supplier 0129 (fictional),JP,Marketing Services,45
+V0130,Supplier 0130 (fictional),PH,Logistics,30
+V0131,Supplier 0131 (fictional),IN,IT Services,14
+V0132,Supplier 0132 (fictional),PH,Office Supplies,60
+V0133,Supplier 0133 (fictional),AU,Professional Services,30
+V0134,Supplier 0134 (fictional),AU,Professional Services,45
+V0135,Supplier 0135 (fictional),AU,Marketing Services,60
+V0136,Supplier 0136 (fictional),AU,Professional Services,45
+V0137,Supplier 0137 (fictional),IN,IT Services,14
+V0138,Supplier 0138 (fictional),US,Office Supplies,30
+V0139,Supplier 0139 (fictional),DE,Facilities,30
+V0140,Supplier 0140 (fictional),AU,Marketing Services,45
+V0141,Supplier 0141 (fictional),JP,Facilities,30
+V0142,Supplier 0142 (fictional),HK,Office Supplies,45
+V0143,Supplier 0143 (fictional),US,IT Services,14
+V0144,Supplier 0144 (fictional),MY,Facilities,30
+V0145,Supplier 0145 (fictional),HK,Office Supplies,30
+V0146,Supplier 0146 (fictional),IN,Logistics,45
+V0147,Supplier 0147 (fictional),DE,Facilities,60
+V0148,Supplier 0148 (fictional),JP,IT Services,30
+V0149,Supplier 0149 (fictional),MY,IT Services,45
+V0150,Supplier 0150 (fictional),JP,Logistics,30
+V0151,Supplier 0151 (fictional),AU,IT Services,30
+V0152,Supplier 0152 (fictional),JP,Office Supplies,30
+V0153,Supplier 0153 (fictional),JP,Marketing Services,45
+V0154,Supplier 0154 (fictional),GB,Professional Services,30
+V0155,Supplier 0155 (fictional),AU,IT Services,30
+V0156,Supplier 0156 (fictional),JP,Logistics,45
+V0157,Supplier 0157 (fictional),AU,Logistics,30
+V0158,Supplier 0158 (fictional),DE,Logistics,30
+V0159,Supplier 0159 (fictional),AU,Office Supplies,45
+V0160,Supplier 0160 (fictional),AU,Logistics,45
+V0161,Supplier 0161 (fictional),PH,Office Supplies,30
+V0162,Supplier 0162 (fictional),JP,Marketing Services,45
+V0163,Supplier 0163 (fictional),MY,Facilities,60
+V0164,Supplier 0164 (fictional),GB,Professional Services,14
+V0165,Supplier 0165 (fictional),MY,Facilities,30
+V0166,Supplier 0166 (fictional),US,Professional Services,60
+V0167,Supplier 0167 (fictional),DE,Logistics,45
+V0168,Supplier 0168 (fictional),JP,IT Services,30
+V0169,Supplier 0169 (fictional),HK,Office Supplies,45
+V0170,Supplier 0170 (fictional),US,Marketing Services,14
+V0171,Supplier 0171 (fictional),PH,Marketing Services,30
+V0172,Supplier 0172 (fictional),PH,IT Services,45
+V0173,Supplier 0173 (fictional),AU,Professional Services,45
+V0174,Supplier 0174 (fictional),DE,Logistics,60
+V0175,Supplier 0175 (fictional),AU,Marketing Services,45
+V0176,Supplier 0176 (fictional),AU,Facilities,45
+V0177,Supplier 0177 (fictional),HK,Logistics,30
+V0178,Supplier 0178 (fictional),GB,Marketing Services,14
+V0179,Supplier 0179 (fictional),GB,Logistics,30
+V0180,Supplier 0180 (fictional),HK,Office Supplies,30
+V0181,Supplier 0181 (fictional),GB,Professional Services,45
+V0182,Supplier 0182 (fictional),MY,Professional Services,30
+V0183,Supplier 0183 (fictional),MY,Logistics,30
+V0184,Supplier 0184 (fictional),GB,Marketing Services,45
+V0185,Supplier 0185 (fictional),MY,Marketing Services,45
+V0186,Supplier 0186 (fictional),MY,Professional Services,45
+V0187,Supplier 0187 (fictional),MY,Facilities,14
+V0188,Supplier 0188 (fictional),AU,Office Supplies,30
+V0189,Supplier 0189 (fictional),US,Marketing Services,30
+V0190,Supplier 0190 (fictional),US,Professional Services,30
+V0191,Supplier 0191 (fictional),JP,IT Services,45
+V0192,Supplier 0192 (fictional),SG,Facilities,45
+V0193,Supplier 0193 (fictional),MY,Facilities,14
+V0194,Supplier 0194 (fictional),US,Marketing Services,30
+V0195,Supplier 0195 (fictional),GB,Logistics,60
+V0196,Supplier 0196 (fictional),GB,IT Services,30
+V0197,Supplier 0197 (fictional),AU,Office Supplies,30
+V0198,Supplier 0198 (fictional),US,Office Supplies,60
+V0199,Supplier 0199 (fictional),PH,Facilities,30
+V0200,Supplier 0200 (fictional),SG,Logistics,14
+V0201,Supplier 0201 (fictional),AU,Marketing Services,14
+V0202,Supplier 0202 (fictional),DE,Logistics,30
+V0203,Supplier 0203 (fictional),AU,Marketing Services,14
+V0204,Supplier 0204 (fictional),IN,Logistics,45
+V0205,Supplier 0205 (fictional),IN,IT Services,60
+V0206,Supplier 0206 (fictional),SG,Marketing Services,45
+V0207,Supplier 0207 (fictional),IN,Office Supplies,30
+V0208,Supplier 0208 (fictional),PH,Professional Services,45
+V0209,Supplier 0209 (fictional),AU,Logistics,30
+V0210,Supplier 0210 (fictional),US,Facilities,60
+V0211,Supplier 0211 (fictional),PH,Facilities,60
+V0212,Supplier 0212 (fictional),AU,Facilities,45
+V0213,Supplier 0213 (fictional),US,Facilities,30
+V0214,Supplier 0214 (fictional),IN,Facilities,30
+V0215,Supplier 0215 (fictional),SG,IT Services,30
+V0216,Supplier 0216 (fictional),IN,Marketing Services,14
+V0217,Supplier 0217 (fictional),US,Marketing Services,30
+V0218,Supplier 0218 (fictional),MY,IT Services,14
+V0219,Supplier 0219 (fictional),PH,Logistics,14
+V0220,Supplier 0220 (fictional),PH,Logistics,14
+V0221,Supplier 0221 (fictional),SG,Professional Services,60
+V0222,Supplier 0222 (fictional),AU,Office Supplies,14
+V0223,Supplier 0223 (fictional),JP,IT Services,60
+V0224,Supplier 0224 (fictional),SG,IT Services,60
+V0225,Supplier 0225 (fictional),JP,Marketing Services,14
+V0226,Supplier 0226 (fictional),IN,Logistics,45
+V0227,Supplier 0227 (fictional),IN,Facilities,30
+V0228,Supplier 0228 (fictional),PH,Marketing Services,14
+V0229,Supplier 0229 (fictional),AU,Professional Services,14
+V0230,Supplier 0230 (fictional),AU,IT Services,30
+V0231,Supplier 0231 (fictional),DE,Office Supplies,30
+V0232,Supplier 0232 (fictional),US,IT Services,60
+V0233,Supplier 0233 (fictional),AU,Office Supplies,45
+V0234,Supplier 0234 (fictional),JP,Office Supplies,60
+V0235,Supplier 0235 (fictional),SG,Professional Services,60
+V0236,Supplier 0236 (fictional),SG,Logistics,30
+V0237,Supplier 0237 (fictional),AU,IT Services,30
+V0238,Supplier 0238 (fictional),JP,Professional Services,14
+V0239,Supplier 0239 (fictional),HK,Professional Services,30
+V0240,Supplier 0240 (fictional),SG,Logistics,30
+V0241,Supplier 0241 (fictional),US,Professional Services,45
+V0242,Supplier 0242 (fictional),AU,Professional Services,30
+V0243,Supplier 0243 (fictional),MY,IT Services,60
+V0244,Supplier 0244 (fictional),AU,Marketing Services,14
+V0245,Supplier 0245 (fictional),MY,Facilities,60
+V0246,Supplier 0246 (fictional),SG,Office Supplies,30
+V0247,Supplier 0247 (fictional),HK,Facilities,30
+V0248,Supplier 0248 (fictional),HK,Facilities,30
+V0249,Supplier 0249 (fictional),IN,IT Services,30
+V0250,Supplier 0250 (fictional),IN,Marketing Services,30
+V0251,Supplier 0251 (fictional),IN,Facilities,30
+V0252,Supplier 0252 (fictional),AU,Office Supplies,45
+V0253,Supplier 0253 (fictional),PH,IT Services,30
+V0254,Supplier 0254 (fictional),IN,Office Supplies,30
+V0255,Supplier 0255 (fictional),AU,Marketing Services,30
+V0256,Supplier 0256 (fictional),HK,IT Services,60
+V0257,Supplier 0257 (fictional),JP,Professional Services,45
+V0258,Supplier 0258 (fictional),MY,Office Supplies,45
+V0259,Supplier 0259 (fictional),GB,Logistics,30
+V0260,Supplier 0260 (fictional),US,Logistics,30
+V0261,Supplier 0261 (fictional),SG,Facilities,30
+V0262,Supplier 0262 (fictional),DE,Logistics,30
+V0263,Supplier 0263 (fictional),GB,IT Services,14
+V0264,Supplier 0264 (fictional),DE,Logistics,30
+V0265,Supplier 0265 (fictional),DE,Facilities,45
+V0266,Supplier 0266 (fictional),MY,IT Services,30
+V0267,Supplier 0267 (fictional),PH,Marketing Services,30
+V0268,Supplier 0268 (fictional),JP,Professional Services,30
+V0269,Supplier 0269 (fictional),SG,Office Supplies,60
+V0270,Supplier 0270 (fictional),IN,Facilities,30
+V0271,Supplier 0271 (fictional),PH,Office Supplies,30
+V0272,Supplier 0272 (fictional),PH,Office Supplies,14
+V0273,Supplier 0273 (fictional),PH,IT Services,30
+V0274,Supplier 0274 (fictional),GB,Logistics,14
+V0275,Supplier 0275 (fictional),IN,Marketing Services,14
+V0276,Supplier 0276 (fictional),GB,IT Services,14
+V0277,Supplier 0277 (fictional),JP,Logistics,60
+V0278,Supplier 0278 (fictional),IN,Office Supplies,14
+V0279,Supplier 0279 (fictional),MY,Professional Services,30
+V0280,Supplier 0280 (fictional),GB,Office Supplies,14
+V0281,Supplier 0281 (fictional),AU,Marketing Services,30
+V0282,Supplier 0282 (fictional),MY,Marketing Services,30
+V0283,Supplier 0283 (fictional),HK,Marketing Services,14
+V0284,Supplier 0284 (fictional),SG,Logistics,60
+V0285,Supplier 0285 (fictional),PH,Logistics,60
+V0286,Supplier 0286 (fictional),DE,Facilities,60
+V0287,Supplier 0287 (fictional),AU,Logistics,60
+V0288,Supplier 0288 (fictional),DE,Marketing Services,14
+V0289,Supplier 0289 (fictional),SG,Facilities,14
+V0290,Supplier 0290 (fictional),AU,Professional Services,45
+V0291,Supplier 0291 (fictional),MY,Office Supplies,14
+V0292,Supplier 0292 (fictional),PH,Office Supplies,30
+V0293,Supplier 0293 (fictional),AU,Facilities,45
+V0294,Supplier 0294 (fictional),AU,Logistics,30
+V0295,Supplier 0295 (fictional),US,IT Services,30
+V0296,Supplier 0296 (fictional),AU,Office Supplies,60
+V0297,Supplier 0297 (fictional),IN,Facilities,60
+V0298,Supplier 0298 (fictional),SG,Marketing Services,30
+V0299,Supplier 0299 (fictional),PH,Logistics,30
+V0300,Supplier 0300 (fictional),MY,IT Services,45

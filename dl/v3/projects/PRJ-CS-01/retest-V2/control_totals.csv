@@ -1,0 +1,5 @@
+control_item,value,source_note
+opening_backlog_signed_off,48,W49 queue list signed off (rows in queue_start file)
+intake_report_new_tickets,118,Intake report for 07-13 Dec 2026; internal test tickets excluded
+event_file_rows,291,Data rows in status_changes_W50.csv (header not counted)
+export_file_rows,74,Data rows in live_queue_13-12-2026.csv (header not counted)

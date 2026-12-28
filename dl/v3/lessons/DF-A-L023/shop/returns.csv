@@ -1,0 +1,9 @@
+return_id,order_id,return_date,qty_returned,reason
+X01,W01,2026-02-04,1,Damaged
+X02,W02,2026-02-10,1,Wrong item
+X03,W07,2026-02-11,1,Damaged
+X04,W03,2026-02-02,1,Changed mind
+X05,W05,2026-02-12,3,Damaged
+X06,W06,2026-02-12,2,Late delivery
+X02,W02,2026-02-10,1,Wrong item
+X07,W04,2026-02-09,1,Damaged

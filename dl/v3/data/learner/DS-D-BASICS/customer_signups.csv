@@ -1,0 +1,13 @@
+signup_id,signup_date,country,age_text,segment
+S01,2026-01-05,AU,42,Retail
+S02,05/01/2026,MY,,Retail
+S03,2026-01-07,,NA,Wholesale
+S04,,SG,17,n/a
+S05,2026-01-09,AU,-,Retail
+S06,2026/01/10,MY,29,NULL
+S07,2026-01-11,SG,0,Retail
+S08,0000-00-00,AU,33,Wholesale
+S09,2026-01-13,N/A,21,Retail
+S10,2026-01-14,MY,18.0,Wholesale
+S11,2026-01-15,AU,38,
+S12,2026-01-16,SG,  ,Retail

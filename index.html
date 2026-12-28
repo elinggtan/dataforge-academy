@@ -4,31 +4,56 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DataForge Academy</title>
-<meta name="claude:search" content="A free self-study website for data analysis and automation: 117 lessons on Excel, SQL, Power BI, Python, VBA and payroll data problem sets, with 510 graded practice tasks, a bilingual glossary and 30 portfolio projects. Learners read a lesson, download the practice data, fill in or upload a result table and get it checked instantly; progress is kept in the browser. Black and white with a mint accent, like a course platform or online academy.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
-<link rel="stylesheet" href="css/app.css">
+<meta name="description" content="用华语慢慢学 Excel、SQL、Power BI、Python 和自动化。每课都有可以动手的小练习，进度只存在自己的浏览器里。">
+<meta name="theme-color" content="#fff8ee">
+<meta name="df-version" content="a892a76d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 12 7 3l7 5h4l7-5 2 9v9q0 8-11 8T5 21Z' fill='%23fff9ee' stroke='%2352384b' stroke-width='2'/%3E%3Ccircle cx='12' cy='17' r='1.6'/%3E%3Ccircle cx='20' cy='17' r='1.6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css?v=a892a76d">
+<link rel="stylesheet" href="css/pages.css?v=a892a76d">
+<link rel="stylesheet" href="css/lab.css?v=a892a76d">
 </head>
 <body>
+<a class="skip" href="#app" id="skip">跳到内容</a>
 <header class="top"><div class="in">
-  <a class="brand" href="#home"><i></i>DataForge Academy</a>
+  <a class="brand" href="#home">DataForge <span>Academy</span></a>
   <nav class="nav" aria-label="主导航">
     <a href="#home" data-nav="home">首页</a>
     <a href="#map" data-nav="map">课程</a>
-    <a href="#projects" data-nav="projects">项目</a>
+    <a href="#find" data-nav="find">找方法</a>
     <a href="#glossary" data-nav="glossary">词典</a>
     <a href="#review" data-nav="review">复习</a>
-    <a href="#progress" data-nav="progress">进度</a>
-    <a href="#about" data-nav="about">说明</a>
+    <a href="#me" data-nav="me" id="menav">我的</a>
   </nav>
 </div></header>
-<main id="app"><p class="loading" id="boot">正在载入课程…</p></main>
-<div class="status" id="toast" hidden><div></div></div>
-<script src="vendor/marked.umd.js"></script>
-<script src="vendor/purify.min.js"></script>
-<script src="vendor/jszip.min.js"></script>
-<script src="js/checker.js"></script>
-<script src="js/runners.js"></script>
-<script src="js/app.js"></script>
+<div id="alert" class="alert" role="alert" hidden></div>
+<main id="app" tabindex="-1"><p class="loading">正在打开…</p><noscript><p>这个网站需要打开 JavaScript 才能做练习。</p></noscript></main>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script defer src="vendor/marked.umd.js?v=a892a76d"></script>
+<script defer src="vendor/purify.min.js?v=a892a76d"></script>
+<script defer src="vendor/jszip.min.js?v=a892a76d"></script>
+<script defer src="js/terms-data.js?v=a892a76d"></script>
+<script defer src="js/terms.js?v=a892a76d"></script>
+<script defer src="js/topics.js?v=a892a76d"></script>
+<script defer src="js/formula.js?v=a892a76d"></script>
+<script defer src="js/store.js?v=a892a76d"></script>
+<script defer src="js/checker.js?v=a892a76d"></script>
+<script defer src="js/checker3.js?v=a892a76d"></script>
+<script defer src="js/runners.js?v=a892a76d"></script>
+<script defer src="js/cafe.js?v=a892a76d"></script>
+<script defer src="js/labs.js?v=a892a76d"></script>
+<script defer src="js/labs-a.js?v=a892a76d"></script>
+<script defer src="js/labs-b.js?v=a892a76d"></script>
+<script defer src="js/labs-c.js?v=a892a76d"></script>
+<script defer src="js/core.js?v=a892a76d"></script>
+<script defer src="js/grid.js?v=a892a76d"></script>
+<script defer src="js/pages.js?v=a892a76d"></script>
+<script defer src="js/project.js?v=a892a76d"></script>
+<script defer src="js/routes.js?v=a892a76d"></script>
+<script defer src="js/steps.js?v=a892a76d"></script>
+<script defer src="js/acts.js?v=a892a76d"></script>
+<script defer src="js/lesson.js?v=a892a76d"></script>
+<script defer src="js/me.js?v=a892a76d"></script>
+<script defer src="js/app.js?v=a892a76d"></script>
 </body>
 </html>

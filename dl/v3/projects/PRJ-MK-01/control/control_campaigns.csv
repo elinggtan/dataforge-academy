@@ -1,0 +1,4 @@
+campaign_id,campaign_name,channel,flight_start,flight_end,owner
+CTL-01,Control Search,Search Ads,2026-12-01,2026-12-31,Aina
+CTL-02,Control Social Burst,Social Ads,2026-12-10,2026-12-20,Ben
+CTL-03,Control Year-end Video,Video Ads,2026-12-18,2026-12-31,Chloe

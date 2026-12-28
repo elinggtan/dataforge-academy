@@ -1,0 +1,3 @@
+question,one_row_means,what_to_count,pivot_setting,dedupe_key,count_value,check_formula,check_value,filters_or_slicers_active,match
+"KL-Central W01: lines vs orders vs customers",one item sold,customers,Distinct Count of Customer,Outlet+Week+Customer,1,"=COUNTA(UNIQUE(FILTER(Customer col,(Outlet col=""KL-Central"")*(Week col=""W01""))))",1,none,yes
+,,,,,,,,,

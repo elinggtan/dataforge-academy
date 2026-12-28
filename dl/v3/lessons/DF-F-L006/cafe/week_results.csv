@@ -1,0 +1,11 @@
+metric,value
+sales_this_week_rm,1260.00
+sales_last_week_rm,1200.00
+sales_same_week_ly_rm,1350.00
+orders_this_week,140
+orders_last_week,150
+refund_rate_this_week_pct,3.0
+refund_rate_last_week_pct,2.0
+top_drink_this_week,Matcha
+top_drink_share_pct,38.5
+new_members_this_week,24

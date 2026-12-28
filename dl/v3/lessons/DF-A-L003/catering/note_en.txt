@@ -1,0 +1,2 @@
+From: Outlet manager
+Our catering vendor changed its export layout this week. Columns were renamed and moved, an Outlet column was added, and amounts now have cents, thousands separators and brackets for refunds. Please give me the same nine control figures for W01 and W02. The invoiced file is the signed-off control.

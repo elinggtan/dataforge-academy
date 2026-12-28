@@ -1,0 +1,4 @@
+region,orders,units,net_sales_usd,customers,avg_order_usd
+AMER,74,453,25367.23,71,342.80
+APAC,54,312,20472.41,51,384.12
+EMEA,44,296,13829.15,43,314.30

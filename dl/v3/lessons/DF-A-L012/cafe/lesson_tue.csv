@@ -1,0 +1,6 @@
+OrderID,Customer,Drink,Amount,Status
+B01,Mei,Latte,8,KEEP
+B02,Ana,Matcha,10,KEEP
+B03,Siti,Chai,8.5,KEEP
+B03,Siti,Chai,8.5,DUPLICATE
+B04,Mei,Refund,-9,KEEP

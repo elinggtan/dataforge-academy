@@ -1,0 +1,10 @@
+line_id,day,till,order_id,item,amount_rm
+Z01,D02,T1,B01,Latte,8
+Z02,D02,T1,B01,Matcha,10
+Z02,D02,T1,B01,Matcha,10
+Z03,D02,T2, B02 ,Matcha,12
+Z04,D02,T2,B03,Cake,12
+Z05,D02,T2,B03,REFUND Cake,-12
+Z06,D02,T1,B04,Latte (free stamp),0
+Z07,D02,T2,B05,Matcha,10
+Z08,D02,T1,B06,Latte,8

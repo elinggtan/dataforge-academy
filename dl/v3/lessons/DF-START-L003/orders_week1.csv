@@ -1,0 +1,11 @@
+Order ID,Drink,Qty,Amount (RM),Note
+001,Latte,1,8.00,
+002,Matcha,1,10.00,
+007,Matcha,2,20.00,
+010,Latte,1,8.00,
+015,Latte,150,"1,200.00",office pack
+016,Matcha,1,10.00,
+020,Latte,2,16.00,
+070,Matcha,125,"1,250.00",office pack
+100,Latte,1,8.00,
+700,Matcha,1,10.00,

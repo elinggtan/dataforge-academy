@@ -1,0 +1,5 @@
+ticket_id,customer_id,channel,status,priority,created_at,last_updated,assignee
+CS-90104,C-90104,Web Form,Open,Normal,2026-11-29 18:00,2026-11-29 18:00,A04
+CS-90101,C-90101,Chat,Open,Normal,2026-11-24 09:00,2026-11-27 12:00,A03
+CS-90102,C-90102,Email,Open,High,2026-11-25 11:00,2026-11-26 09:00,A03
+CS-90003,C-90003,WhatsApp,On Hold,Low,2026-11-21 10:00,2026-11-21 10:00,A05

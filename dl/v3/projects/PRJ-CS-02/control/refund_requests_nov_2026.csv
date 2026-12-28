@@ -1,0 +1,8 @@
+request_id,ticket_id,order_id,customer_id,requested_on,reason,request_amount_rm,status,approved_amount_rm,decided_on
+RR-9001,CS-99001,LB-900001,C-90001,2026-11-05,Damaged item,200.00,Approved,200.00,2026-11-06
+RR-9002,CS-99002,LB-900002,C-90002,2026-11-06,Wrong item,150.00,Approved,150.00,2026-11-07
+RR-9003,CS-99003,LB-900003,C-90003,2026-11-07,Late delivery,80.00,Approved,50.00,2026-11-08
+RR-9004,CS-99004,LB-900004,C-90004,2026-11-08,Missing part,120.00,Approved,120.00,2026-12-04
+RR-9006,CS-99006,LB-900005,C-90005,2026-11-09,Changed mind,60.00,Rejected,,2026-11-10
+RR-9005,CS-99005,LB-900004,C-90004,2026-11-20,Damaged item,100.00,Approved,100.00,2026-11-21
+RR-9007,CS-99007,LB-900005,C-90005,2026-11-28,Damaged item,30.00,Pending Review,,

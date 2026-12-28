@@ -1,0 +1,13 @@
+StepID,Description
+ADD_CUP,第二轮：三个条件都对的行，杯数加 1、金额加上这一行的金额
+CHECK_LINE_ID,第一轮：每一行先看 LineID 是否空白、MemberID 是否空白或不是文字（会丢前导零）；有问题记下行号
+CHECK_PRICE,第一轮：LineID 不是空的之后，看金额：空白或不是数值就记下（0 元赠饮、负数退款都是合法数值）
+CHECK_SAME_ID,第一轮：键和金额都检查过后，把 LineID、MemberID、Day、Item、Amount 规范化拼成一串；同一 LineID 再出现：整串一样 → 完整重复；任何一处不同 → 冲突，记下整组行号
+FIND_HEADERS,按表头名找到 LineID、MemberID、Day、Item、Amount 五列，缺一列就停止
+MATCH_FILTER,第二轮：会员、日期、饮品三项（规范化后）都相等才继续
+OPEN_TABLE,Set t = 这一页的第一个 Table（ListObjects(1)）
+READ_ORDER_FILTER,从 Criteria 读会员、日期、饮品，任何一个为空就停止
+SCAN_ROWS_1,第一轮：For i = 1 To 数据行数（只检查，不加总）
+SCAN_ROWS_2,第二轮：再走一遍；同一个 LineID 只看第一次出现的那一行
+SHOW_RESULT,第二轮结束后显示会员、日期、饮品、杯数、合计
+STOP_IF_PROBLEMS,第一轮结束：只要有任何问题，就列出问题和行号并停止，不进第二轮、不显示合计

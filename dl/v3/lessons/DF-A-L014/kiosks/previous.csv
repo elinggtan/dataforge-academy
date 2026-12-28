@@ -1,0 +1,4 @@
+line_id,week,kiosk_id,item_code,sales_rm
+V01,W05,0201,SALES,1500
+V02,W05,0202,SALES,1300
+V03,W05,0203,SALES,1100

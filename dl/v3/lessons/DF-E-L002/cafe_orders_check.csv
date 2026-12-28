@@ -1,0 +1,6 @@
+Order ID,Drink,Amount,Paid
+A01,Latte,8,Y
+A02,Matcha,10,N
+A03,Mocha,9,Y
+A04,matcha,"10,0",N
+A05,Latte,-8,Y

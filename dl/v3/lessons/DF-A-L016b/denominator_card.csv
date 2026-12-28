@@ -1,0 +1,4 @@
+metric,pivot_setting,numerator,denominator,denominator_value,recheck_formula,pivot_value,formula_value,match
+avg_per_line,Average,Sum of AmountRM,Count of lines (not people),,"=SUMIFS(...)/COUNTIFS(...)",,,
+share_pct,Show Values As > % of Column Total,group Sum,total of the filtered table,,"=ROUND(SUMIFS(group)/SUMIFS(all in filter)*100,2)",,,
+pct_change,Show Values As > % Difference From (previous),this period - previous period,previous period,,"=ROUND((this-prev)/prev*100,2); prev=0 -> N/A",,,

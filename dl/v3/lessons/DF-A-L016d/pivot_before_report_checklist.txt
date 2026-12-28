@@ -1,0 +1,9 @@
+Before you copy any number from a PivotTable into a report (practice checklist)
+1. Data source: PivotTable Analyze > Change Data Source. Is it a Table name (e.g. PayLines), not a fixed range like $B$5:$H$71?
+2. New rows: are they INSIDE the table (same stripe colour, no blank or label row in between)? If not: Table Design > Resize Table.
+3. Refresh: right-click inside the pivot > Refresh (or Alt+F5). Did the Grand Total change as expected?
+4. Filters: open every filter drop-down. Any look-alike item (e.g. "P03" and "P03 ")? Use =LEN() on the source cell.
+5. Report cells use GETPIVOTDATA with cell references, not =K7.
+6. #REF! means the item is not in the pivot. Do not replace it with 0. Check the source and say so in the report.
+7. Second path: SUMIFS / COUNTIFS (or UNIQUE for headcount) gives the same number.
+8. Write the data cut-off and how many late lines were included.

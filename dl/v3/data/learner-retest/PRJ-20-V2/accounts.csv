@@ -1,0 +1,9 @@
+account,name,type
+4000,Revenue,PL
+4900,Intercompany revenue,PL
+5000,Cost of sales,PL
+5900,Intercompany cost,PL
+6000,Operating expenses,PL
+1100,Cash,BS
+1500,Intercompany receivable,BS
+2500,Intercompany payable,BS

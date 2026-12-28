@@ -1,0 +1,6 @@
+check,how,expected,my_result,ok
+matrix grand total = all lines,=SUM(C6:F9) vs =SUM(Table[Amount]),equal,,
+one cell with 2+ lines,"pick a cell, filter lines, add by hand",equal,,
+empty cell is real 0,filter lines for that row+column: 0 rows found,0 rows,,
+formula copied correctly,F2 on bottom-right cell: only $-free parts moved,e.g. $B9 and F$5,,
+late line included,"add a test line under the table, total goes up, then Ctrl+Z",goes up,,

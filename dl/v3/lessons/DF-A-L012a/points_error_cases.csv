@@ -1,0 +1,7 @@
+CaseID,Formula,Shown
+D1,"=Pts!D2+""50 pts""",#VALUE!
+D2,=SORTT(UNIQUE(Pts!C2:C9)),#NAME?
+D3,"=INDEX(Pts!A2:D9,MATCH(""P05"",Pts!A2:A9,0),3)",REFUND-ADJ
+D4,"=FILTER(Pts!A2:D9,Pts!B2:B9=""M07"") typed in Practice!B7 while Practice!B8 already holds a note",#SPILL!
+D5,=SUM(Pts!#REF!),#REF!
+D6,"=XLOOKUP(""M99"",Pts!B2:B9,Pts!A2:A9)",#N/A

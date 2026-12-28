@@ -1,0 +1,16 @@
+{
+ "name": "Payroll change notice (simulated)",
+ "rules": {
+  "only_approved": true,
+  "hold_for_review_if_increase_pct_over": 10,
+  "hold_for_review_if_effective_before_open_month": true,
+  "recipient": "payroll-team@example.invalid (team mailbox, fictional)",
+  "action": "create DRAFT only; a person reviews and sends"
+ },
+ "draft_subject_template": "Salary change {change_id} effective {effective_date}",
+ "never": [
+  "send email automatically",
+  "include the employee's name",
+  "attach payslips"
+ ]
+}

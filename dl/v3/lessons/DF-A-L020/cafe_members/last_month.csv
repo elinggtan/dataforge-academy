@@ -1,0 +1,11 @@
+visit_id,month,member_id,drink,amount_rm
+V001,2026-01,M01,Latte,8
+V002,2026-01,M02,Matcha,10
+V003,2026-01,M01,Matcha,10
+V004,2026-01,M03,Latte,8
+V005,2026-01,M04,Mocha,12
+V006,2026-01,M05,Latte,8
+V007,2026-01,M06,Matcha,10
+V008,2026-01,M07,Latte,8
+V009,2026-01,M08,Matcha,10
+V010,2026-01,M02,Latte,8

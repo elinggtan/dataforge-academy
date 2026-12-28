@@ -1,0 +1,8 @@
+Correlation check card (fill one per claim)
+1. Pair: ______ ~ ______   Months/rows (n): ____  Same length? Missing months?
+2. Pearson r (CORREL) = ______   Spearman r (CORREL of RANK.AVG) = ______
+3. Scatter plot: any one or two points far away? Which row?
+4. Both series trending up/down over time?  Month-change r (this month - last month) = ______
+5. Lag tried? Which ONE lag, decided BEFORE looking? r = ______
+6. Third factor (season, business size, promotion) that could drive both? ______
+7. Sentence: "X and Y move together (r = __), but this does not show X causes Y because __. Next check: __."

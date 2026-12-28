@@ -1,0 +1,18 @@
+line_id,day,order_id,customer,drink,qty,unit_price_rm,amount_rm,note
+W001,Mon,B01,Ana,Latte,1,8,8,
+W002,Mon,B01,Ana,Matcha,1,10,10,
+W003,Mon,B02,Mei,Matcha,1,10,10,
+W004,Mon,B03,Raj,Americano,2,7,14,
+W005,Mon,B04,Siti,Mocha,1,12,12,
+W006,Tue,B05,Ben,Americano,3,7,21,office order
+W007,Tue,B06,Ana,Latte,2,8,16,
+W008,Tue,B07,Lina,Mocha,2,12,24,
+W009,Tue,B08,Omar,Matcha,1,10,10,
+W010,Wed,B09,Mei,Latte,1,8,0,free cup (loyalty points)
+W011,Wed,B10,Raj,Americano,2,7,14,
+W012,Wed,B11,Siti,Mocha,1,12,12,
+W013,Wed,B12,Ben,Latte,2,8,16,
+W014,Wed,B13,Kim,Matcha,2,10,20,
+W015,Wed,B14,Lina,Mocha,2,12,24,
+W016,Wed,B15,Omar,Americano,3,7,21,
+W017,Wed,B15,Omar,Latte,2,8,16,

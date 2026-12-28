@@ -1,0 +1,13 @@
+metric,value,how_to_get_it,note
+count,,=COUNT(range),先和资料行数对一下；COUNT 少于 COUNTA 代表有文字数字
+mean,,=AVERAGE(range),平分后每笔多少；会被少数大值拉高
+median,,=MEDIAN(range),排好队站正中间的那笔；报告「通常」先看它
+mode,,=MODE.SNGL(range),出现最多次的值；没有重复时 Excel 显示 #N/A
+min,,=MIN(range),
+max,,=MAX(range),
+range,,=max-min,最大减最小，只看两头
+stdev_s,,=STDEV.S(range),写明用的是样本（N-1）
+q1_inc,,"=QUARTILE.INC(range,1)",写明 INC
+q3_inc,,"=QUARTILE.INC(range,3)",写明 INC
+iqr,,=q3-q1,中间一半资料有多宽
+sentence,,共 __ 笔，中位数 __，平均 __；（为什么两者不同）,给主管的一句话

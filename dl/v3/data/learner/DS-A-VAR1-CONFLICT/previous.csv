@@ -1,0 +1,5 @@
+line_id,period,employee_id,pay_code,gross_aud
+K01,P05,0101,BASIC,3000
+K02,P05,0102,BASIC,2800
+K03,P05,0103,BASIC,2600
+K04,P05,0104,BASIC,2400

@@ -1,0 +1,4 @@
+line_id,week,outlet_id,item_type,amount_rm
+D1-01,W01,001,SALES,500
+D1-02,W01,002,SALES,400
+D1-03,W01,003,SALES,300

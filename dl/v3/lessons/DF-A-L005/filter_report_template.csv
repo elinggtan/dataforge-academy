@@ -1,0 +1,2 @@
+question,table_name,filters_used,visible_rows,total_shown,total_by_formula,formula_used,counts_add_up
+,tblCafe,Drink=Matcha; Status=Paid,,,,,

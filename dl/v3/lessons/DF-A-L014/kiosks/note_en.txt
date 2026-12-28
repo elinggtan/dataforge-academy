@@ -1,0 +1,1 @@
+Kiosk sales, W05 to W06: the POS vendor regenerated the export and some line IDs repeat. Reconcile to the confirmed amounts by kiosk. Where a line ID has conflicting content, quarantine it and tell me what that does to the comparison.

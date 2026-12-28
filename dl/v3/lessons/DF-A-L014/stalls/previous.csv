@@ -1,0 +1,5 @@
+line_id,week,stall_id,item_code,sales_rm
+S1,W01,01,FOOD,800
+S2,W01,02,FOOD,700
+S3,W01,03,FOOD,900
+S4,W01,04,FOOD,600

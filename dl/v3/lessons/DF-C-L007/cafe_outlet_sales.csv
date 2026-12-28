@@ -1,0 +1,17 @@
+sale_date,outlet,channel,sales_rm
+2025-12-20,PJ,Walk-in,640
+2025-12-20,KL,Delivery,380
+2026-01-15,PJ,Walk-in,820
+2026-01-15,PJ,Delivery,310
+2026-01-15,KL,Walk-in,540
+2026-01-15,KL,Delivery,260
+2026-01-15,Subang,Walk-in,415
+2026-01-15,Penang,Walk-in,390
+2026-02-15,PJ,Walk-in,760
+2026-02-15,PJ,Delivery,295
+2026-02-15,KL,Walk-in,610
+2026-02-15,KL,Delivery,240
+2026-02-15,Subang,Walk-in,455
+2026-02-15,Subang,Delivery,120
+2026-02-15,Penang,Walk-in,365
+2026-02-15,Penang,Delivery,85

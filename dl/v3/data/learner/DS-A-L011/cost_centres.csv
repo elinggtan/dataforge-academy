@@ -1,0 +1,7 @@
+employee_id,cost_centre,effective_from
+0001,CC-RET,P01
+0002,CC-FIN,P01
+0003,CC-SUP,P01
+0003,CC-RET,P02
+0004,CC-FIN,P01
+0005,CC-SUP,P01

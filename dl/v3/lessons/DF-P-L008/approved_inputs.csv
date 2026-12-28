@@ -1,0 +1,11 @@
+input_id,employee_id,pay_code,batch_id,amount_rm,approved_by
+I01,E101,DED,B1,-100,HR
+I02,E103,ALLOW,B1,200,HR
+I03,E105,DED,B1,-80,HR
+I04,E106,ALLOW,B1,150,HR
+I05,E104,BASIC,B2,300,HR
+I06,E107,ALLOW,B2,270,HR
+I07,E102,OT,B3,180,Line Manager
+I08,E105,OT,B3,95,Line Manager
+I09,E106,OT,B3,60,Line Manager
+I10,E108,OT,B3,240,Line Manager

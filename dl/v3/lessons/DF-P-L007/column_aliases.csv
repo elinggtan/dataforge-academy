@@ -1,0 +1,16 @@
+standard_name,accepted_header,required_for_gross
+Emp No,Emp No,KEY
+Emp No,Employee No,KEY
+Emp No,EmpNo,KEY
+Pay Date,Pay Date,YES
+Pay Date,Payment Date,YES
+Ordinary,Ordinary,YES
+Ordinary,Base Pay,YES
+Ordinary,ORD,YES
+Overtime,Overtime,YES
+Overtime,OT,YES
+Allowance,Allowance,YES
+Allowance,Allow,YES
+Tax,Tax,NO
+Net Pay,Net Pay,NO
+Net Pay,Net,NO

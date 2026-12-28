@@ -1,0 +1,9 @@
+step,check,expected_in_starter,your_value
+1,"Row counts of the four files (data rows, header not counted)",previous 10 / current 17 / approved 21 / employees 12,
+2,Current status counts KEEP / DUPLICATE / CONFLICT,16 / 1 / 0,
+3,Current cleaned total = SUM of the KEEP column,23750,
+4,Recon key list count (full outer: every source),12,
+5,Approved totals previous / current,21950 / 23750,
+6,Export minus approved: net and absolute,0 and 160,
+7,Control keys duplicated in approved (must be 0),0,
+8,KEEP + DUPLICATE + CONFLICT - raw rows (must be 0),0,

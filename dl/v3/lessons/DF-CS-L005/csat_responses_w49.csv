@@ -1,0 +1,16 @@
+Response No,Survey ID,Responded At,Score (1-5),Comment
+RS01,SV-001,2026-11-30 11:00,5,Fast and friendly
+RS02,SV-003,2026-12-01 11:00,5,
+RS03,SV-004,2026-12-01 11:55,2,Took too long
+RS04,SV-004,2026-12-01 11:58,4,"Sorry, clicked wrong score. Issue solved."
+RS05,SV-011,2026-12-02 13:35,3,OK but replacement not tested yet
+RS06,SV-008,2026-12-02 16:35,4,
+RS07,SV-014,2026-12-02 19:35,2,Only part of my refund received
+RS08,SV-018,2026-12-03 14:20,4,
+RS09,SV-016,2026-12-03 14:55,1,Approved but no money yet
+RS10,SV-016,2026-12-03 14:56,1,Approved but no money yet
+RS11,SV-020,2026-12-03 17:05,5,
+RS12,SV-019,2026-12-03 19:35,,Still waiting for my refund. Nobody told me what happened.
+RS13,SV-026,2026-12-04 17:25,5,Phone call was clear
+RS14,SV-027,2026-12-05 15:30,5,Thanks Aina
+RS15,SV-030,2026-12-05 16:35,5,Second time fixed

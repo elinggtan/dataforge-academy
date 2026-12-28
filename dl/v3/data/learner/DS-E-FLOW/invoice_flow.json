@@ -1,0 +1,19 @@
+{
+ "name": "Invoice approval (simulated)",
+ "trigger": "When a file is created in the Incoming invoices folder",
+ "rules": {
+  "auto_approve_below_usd": 5000,
+  "finance_director_from_usd": 20000,
+  "reminder_after_hours": 24,
+  "timeout_hours": 48,
+  "on_timeout": "escalate once to the backup approver of the same level (new 48-hour wait, new reminder at 24 hours); if the backup does not answer within 48 hours the run ends as NO_DECISION"
+ },
+ "steps": [
+  "Get file metadata",
+  "Condition: amount < 5,000 -> Approved (no approval)",
+  "Start and wait for approval: manager",
+  "If amount >= 20,000 and manager approved: Start and wait for approval: finance_director",
+  "Any Reject -> Rejected; all required approvals -> Approved",
+  "Create a notification DRAFT for the AP mailbox (never sent)"
+ ]
+}

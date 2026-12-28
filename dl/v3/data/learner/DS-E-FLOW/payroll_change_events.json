@@ -1,0 +1,140 @@
+{
+ "open_month": "2026-12",
+ "changes": [
+  {
+   "change_id": "PC001",
+   "employee_ref": "EMP-7995",
+   "country": "SG",
+   "effective_date": "2026-11-01",
+   "old_annual": 64200,
+   "new_annual": 69336,
+   "approved": true
+  },
+  {
+   "change_id": "PC002",
+   "employee_ref": "EMP-2907",
+   "country": "SG",
+   "effective_date": "2027-01-01",
+   "old_annual": 96900,
+   "new_annual": 111435,
+   "approved": true
+  },
+  {
+   "change_id": "PC003",
+   "employee_ref": "EMP-3709",
+   "country": "AU",
+   "effective_date": "2026-12-01",
+   "old_annual": 129700,
+   "new_annual": 134888,
+   "approved": true
+  },
+  {
+   "change_id": "PC004",
+   "employee_ref": "EMP-3663",
+   "country": "MY",
+   "effective_date": "2026-11-01",
+   "old_annual": 131200,
+   "new_annual": 133824,
+   "approved": true
+  },
+  {
+   "change_id": "PC005",
+   "employee_ref": "EMP-7198",
+   "country": "SG",
+   "effective_date": "2026-12-01",
+   "old_annual": 56400,
+   "new_annual": 58092,
+   "approved": true
+  },
+  {
+   "change_id": "PC006",
+   "employee_ref": "EMP-8660",
+   "country": "SG",
+   "effective_date": "2027-01-01",
+   "old_annual": 127900,
+   "new_annual": 147085,
+   "approved": true
+  },
+  {
+   "change_id": "PC007",
+   "employee_ref": "EMP-8863",
+   "country": "AU",
+   "effective_date": "2026-11-01",
+   "old_annual": 58800,
+   "new_annual": 61740,
+   "approved": true
+  },
+  {
+   "change_id": "PC008",
+   "employee_ref": "EMP-7281",
+   "country": "SG",
+   "effective_date": "2027-01-01",
+   "old_annual": 119100,
+   "new_annual": 121482,
+   "approved": true
+  },
+  {
+   "change_id": "PC009",
+   "employee_ref": "EMP-6136",
+   "country": "MY",
+   "effective_date": "2026-12-01",
+   "old_annual": 117600,
+   "new_annual": 123480,
+   "approved": true
+  },
+  {
+   "change_id": "PC010",
+   "employee_ref": "EMP-7378",
+   "country": "SG",
+   "effective_date": "2026-11-01",
+   "old_annual": 87700,
+   "new_annual": 98224,
+   "approved": false
+  },
+  {
+   "change_id": "PC011",
+   "employee_ref": "EMP-4484",
+   "country": "SG",
+   "effective_date": "2026-12-01",
+   "old_annual": 104400,
+   "new_annual": 107532,
+   "approved": false
+  },
+  {
+   "change_id": "PC012",
+   "employee_ref": "EMP-4580",
+   "country": "MY",
+   "effective_date": "2026-12-01",
+   "old_annual": 49300,
+   "new_annual": 50779,
+   "approved": false
+  },
+  {
+   "change_id": "PC013",
+   "employee_ref": "EMP-8056",
+   "country": "SG",
+   "effective_date": "2026-12-01",
+   "old_annual": 49700,
+   "new_annual": 51191,
+   "approved": true
+  },
+  {
+   "change_id": "PC014",
+   "employee_ref": "EMP-9765",
+   "country": "SG",
+   "effective_date": "2026-12-01",
+   "old_annual": 145100,
+   "new_annual": 150904,
+   "approved": true
+  },
+  {
+   "change_id": "PC015",
+   "employee_ref": "EMP-2587",
+   "country": "AU",
+   "effective_date": "2026-12-01",
+   "old_annual": 91800,
+   "new_annual": 114750,
+   "approved": true
+  }
+ ]
+}

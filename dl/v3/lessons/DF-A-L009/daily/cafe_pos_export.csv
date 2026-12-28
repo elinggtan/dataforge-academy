@@ -1,0 +1,15 @@
+line_id,order_id,customer_id,drink,amount_rm
+A01-1,A01,0007,Latte,8
+A01-2,A01,0007,Matcha,10
+A02-1,A02,0012,Matcha,10
+A03-1,A03, 0007 ,Latte,8
+A04-1,A04,0031,Mocha,12
+A04-2,A04,0031,Latte,8
+A02-1,A02,0012,Matcha,10
+A05-1,A05,0012,Latte,8
+A06-1,A06,0045,Matcha,10
+A06-2,A06,0045,Mocha,12
+A07-1,A07,0031,Mocha,12
+A07-1,A07,0031,Mocha,13
+A08-1,A08,0045,Latte,0
+A04-2,A04,0031,latte,8

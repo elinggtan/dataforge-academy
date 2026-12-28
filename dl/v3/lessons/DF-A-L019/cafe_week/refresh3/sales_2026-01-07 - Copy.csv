@@ -1,0 +1,5 @@
+order_id,item_no,order_date,drink,qty,price_rm
+A08,1,2026-01-07,Latte,3,8
+A09,1,2026-01-07,Matcha,1,10
+A09,2,2026-01-07,Matcha,1,10
+A10,1,2026-01-07,Mocha,2,12

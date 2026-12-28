@@ -1,0 +1,9 @@
+FragmentID,Code
+O1,ThisWorkbook
+O2,"ThisWorkbook.Worksheets(""Lines"")"
+O3,"ws.Range(""F12"")"
+O4,"ws.Cells(12, 6)"
+O5,"ws.ListObjects(""PayLines"")"
+O6,"t.ListColumns(""Amount"")"
+O7,t.ListRows(7)
+O8,"ws.Range(""F12"").Value2"

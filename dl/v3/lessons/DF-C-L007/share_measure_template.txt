@@ -1,0 +1,16 @@
+DataForge DF-C-L007 - Share-of-total measure template (fictional practice)
+-------------------------------------------------------------------------
+Replace TABLE, AMOUNT and SPLIT with your own names. Keep the brackets and quotes.
+
+Sales = SUM ( TABLE[AMOUNT] )
+Sales All SPLIT = CALCULATE ( [Sales], REMOVEFILTERS ( TABLE[SPLIT] ) )
+SPLIT Share % = DIVIDE ( [Sales], [Sales All SPLIT] ) * 100
+
+Fixed condition (one value of another column):
+Online Sales = CALCULATE ( [Sales], TABLE[channel] = "Online" )
+Online Share % = DIVIDE ( [Online Sales], [Sales] ) * 100
+
+3-question check before you send the numbers
+1. Does every row show 100? -> the denominator still sees the row filter.
+2. Does the Total row show 100? If not, the denominator removed too much or too little.
+3. Did a filter you did NOT mean to remove (year, country) disappear? -> remove one column, not the whole table.

@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,channel,country,product_id,quantity,unit_price,discount_pct
+O001,2026-03-16,C03,Online,AU,P5,8,249.90,5
+O002,2026-03-12,C04,Direct,MY,P5,1,249.90,20
+O003,2026-03-02,C05,Partner,AU,P5,0,249.90,5
+O004,2026-03-17,C01,Online,AU,P4,1,12.75,5
+O005,2026-03-05,,Direct,AU,P2,1,4.50,15
+O006,2026-03-28,C01,Direct,MY,P3,3,129.00,20
+O007,2026-03-28,C07,Direct,SG,P1,1,-12.00,5
+O008,2026-03-30,C03,Online,SG,P5,8,249.90,10
+O009,2026-03-29,C02,Phone,MY,P2,1,4.50,15
+O010,2026-03-05,C06,Online,MY,P2,1,4.50,15
+O011,2026-03-13,C04,Online,SG,P2,5,4.50,120
+O012,2026-03-14,,Partner,MY,P4,-2,12.75,20

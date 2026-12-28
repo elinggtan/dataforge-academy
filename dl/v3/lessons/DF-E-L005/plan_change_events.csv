@@ -1,0 +1,16 @@
+change_id,member_ref,member_name,effective_date,old_monthly_rm,new_monthly_rm,approved
+MC01,M-1042,Ana,2026-12-01,40.00,44.00,true
+MC02,M-1077,Mei,2027-01-01,50.00,51.50,true
+MC03,M-1103,Kumar,2026-12-01,30.00,36.00,true
+MC04,M-1120,Siti,2026-11-01,60.00,61.20,true
+MC05,M-1131,Daniel,2026-12-01,45.00,47.25,true
+MC06,M-1158,Priya,2026-12-15,80.00,72.00,true
+MC07,M-1166,Hafiz,2026-10-01,35.00,38.50,true
+MC08,M-1172,Grace,2027-01-01,55.00,56.10,true
+MC09,M-1189,Wei Jie,2026-12-01,25.00,30.00,false
+MC10,M-1194,Nur,2026-12-01,40.00,41.60,true
+MC11,M-1203,Arjun,2026-12-01,70.00,77.70,true
+MC12,M-1215,Chloe,2026-11-15,90.00,94.50,false
+MC13,M-1228,Farah,2026-12-01,20.00,20.60,true
+MC14,M-1236,Jason,2027-02-01,65.00,71.50,false
+MC15,M-1241,Lina,2026-11-30,48.00,52.80,true

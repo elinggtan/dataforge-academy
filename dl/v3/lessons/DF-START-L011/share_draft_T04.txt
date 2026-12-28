@@ -1,0 +1,18 @@
+=== SHARE SIMULATOR (practice only - nothing is sent) ===
+Task: show Wei Lun Tan (POS & Till Support) the Matcha price error.
+
+L01  From:        you@threesisters.example
+L02  To:          Wei Lun <weilun@kopibeans.example>
+L03  Cc:          All Staff <all-staff@threesisters.example>
+L04  Subject:     Till price check - 2 Matcha lines
+L05  Folder:      Working\  minimal_example_v1.csv  (19 Dec 2026 16:05, 7 columns incl. Phone)
+                  Working\  minimal_example_v2.csv  (19 Dec 2026 16:40, 6 columns, mock IDs)
+L06  Attachment:  minimal_example_v1.csv
+L07  Attachment:  orders_dec_master_v3.xlsx
+L08  Link:        orders_dec_master_v3.xlsx - Anyone with the link - Can edit
+L09  Body:        Hi Wei Lun,
+L10  Body:        Two Matcha lines were charged at RM100.00 per cup instead of RM10.00.
+L11  Body:        Both are Ana Lim (012-000 0101) - please check her member card.
+L12  Body:        Thanks!
+
+Hover tip: in a real email app, point at a name to see the full address before you send.

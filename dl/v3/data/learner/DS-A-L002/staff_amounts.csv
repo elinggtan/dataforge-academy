@@ -1,0 +1,13 @@
+src_row,employee_id,amount_text,note
+1,0042,1250.00,BASIC
+2,42,300,OT - leading zeros lost in a spreadsheet
+3,  0042  ,50,ALLOW - spaces around id
+4,0042 ,25,ALLOW - id ends with a non-breaking space
+5,0108,"1,200.50",BASIC - thousands separator
+6,108,(150.00),REVERSAL - accounting style negative
+7,0108,-0,zero written as -0
+8,0007,N/A,text instead of a number
+9,7,,blank amount
+10,0007,75.5,OT
+11,0310,1000,BASIC
+12,031O,10,typo: letter O instead of zero

@@ -1,0 +1,9 @@
+step,question,how_to_check,pass_when
+1,两版的一行代表什么？,写出键：员工 + 成本中心 + 代码,两份文件的键栏名、大小写、空格一致
+2,每一行属于哪种状态？,全外连接（或追加 + Source 栏 + PivotTable）后用 COUNTIFS 判断两边在不在,NEW / REMOVED / CHANGED / UNCHANGED 四种都可能出现
+3,缺一边的金额怎么写？,缺的那边写 0，另一栏 status 记下是哪边缺,0 只出现在真的缺一边或真的为 0 的行
+4,有没有改部门（成本中心）？,同员工同代码一行 REMOVED、一行 NEW、金额一样,配成一对，标 CC_ONLY
+5,逐人差额加起来 = 总差额吗？,每人 diff 合计 vs 两版总额相减 vs 所有行 diff 合计,三个数字一样
+6,差额为 0 的人真的没变吗？,看 changed_lines，不只看 diff,diff = 0 但 changed_lines > 0 的人要单独说明
+7,每个变化都有获批依据吗？,变化与获批清单全外连接,金额一致且类型一致才写 Y
+8,有没有获批了却没出现的变化？,获批清单里找不到对应变化的行,列为 NOT_APPLIED，写进回复

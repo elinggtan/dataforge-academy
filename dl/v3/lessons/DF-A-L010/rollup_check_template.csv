@@ -1,0 +1,7 @@
+check,how,expected,your_value,ok
+key list complete,"keys come from the master list, not only from this period",count of master keys,,
+total by key = total of included rows,SUM(per-key column) vs SUM(included column),equal,,
+total by code = total by key,SUM(per-code column) vs SUM(per-key column),equal,,
+zero results explained,COUNTIFS for every key whose SUMIFS is 0,0 lines = no record / >0 lines = real zero or net zero,,
+control key unique,"COUNTIFS(period,key) on the control table",1 for every key,,
+ranges same size and locked,"F2 on one result cell, every range starts and ends on the same rows","same rows, $ on both",,

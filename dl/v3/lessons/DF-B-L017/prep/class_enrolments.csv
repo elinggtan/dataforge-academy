@@ -1,0 +1,7 @@
+enrol_id,student,class,join_date,quit_date
+E01,Ana,Latte Art,2026-03-02,
+E02,Mei,Latte Art,2026-04-06,2026-05-10
+E03,Ravi,Latte Art,2026-05-15,
+E04,Siti,Barista Basics,2026-05-16,
+E05,Jun,Barista Basics,2026-01-05,2026-05-15
+E06,Ana,Barista Basics,2026-02-02,2026-06-30

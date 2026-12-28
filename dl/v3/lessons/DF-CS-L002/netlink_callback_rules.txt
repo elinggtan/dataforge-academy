@@ -1,0 +1,8 @@
+NetLink Home Internet - call-back list rules (FICTIONAL)
+Snapshot: Tuesday 2026-12-29 15:00. All times are on this same day.
+1. Only Status = Waiting Staff is ranked.
+2. Severity or Requested At blank -> To Check list, do not rank.
+3. Call Back Promised <= 15:30 (within 30 minutes, missed promises included) goes first, earliest promise first.
+4. Then Severity: High, Medium, Low.
+5. Same severity: earlier Requested At first.
+6. Still tied: smaller Ref first.

@@ -1,0 +1,6 @@
+Employee Name,Cost Centre,Pay Date,Ordinary,Overtime,Allowance,Tax,Net Pay
+Aisyah,CC10,03/04/2026,2400,0,0,-555,1845
+Ben,CC10,03/04/2026,2300,40,45,-530,1855
+Ben,CC30,03/04/2026,2050,0,0,-450,1600
+Devi,CC20,03/04/2026,2500,0,30,-600,1930
+Grand Total,,,9250,40,75,-2135,7230

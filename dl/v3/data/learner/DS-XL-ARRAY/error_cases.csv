@@ -1,0 +1,7 @@
+CaseID,Formula,Shown
+C1,"=FILTER(Adj!A2:D9,Adj!B2:B9=""1201"")",#SPILL!
+C2,"=XLOOKUP(""1299"",Adj!B2:B9,Adj!A2:A9)",#N/A
+C3,=SUM(Adj!#REF!),#REF!
+C4,"=Adj!D2+""AUD 45""",#VALUE!
+C5,"=XLOKUP(""1201"",Adj!B2:B9,Adj!A2:A9)",#NAME?
+C6,"=INDEX(Adj!A2:D9,MATCH(""J03"",Adj!A2:A9,0),3)",OT-ADJ

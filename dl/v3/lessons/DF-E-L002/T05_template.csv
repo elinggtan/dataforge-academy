@@ -1,0 +1,13 @@
+scenario,version,outcome,new_result,half_made_left,earlier_kept
+S1_second_run,V2,,,,
+S1_second_run,V3,,,,
+S2_only_exceptions_sheet,V2,,,,
+S2_only_exceptions_sheet,V3,,,,
+S3_blank_id_row40,V2,,,,
+S3_blank_id_row40,V3,,,,
+S4_duplicate_id_row30,V2,,,,
+S4_duplicate_id_row30,V3,,,,
+S5_dmy_date_row52,V2,,,,
+S5_dmy_date_row52,V3,,,,
+S6_rerun_after_fixing_S5,V2,,,,
+S6_rerun_after_fixing_S5,V3,,,,

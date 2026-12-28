@@ -1,0 +1,7 @@
+order_id,order_date,customer_id,utm_campaign,gross_rm,discount_rm,status
+CT-1,2026-11-01,C1,ctl_search,100.00,0.00,paid
+CT-2,2026-11-02,C2,ctl_search,120.00,20.00,paid
+CT-3,2026-11-02,C3,ctl_search,80.00,0.00,cancelled
+CT-4,2026-11-03,C1,ctl_search,200.00,0.00,paid
+CT-5,2026-11-05,C4,ctl_email,90.00,0.00,paid
+CT-6,2026-11-06,C5,ctl_email,60.00,0.00,paid

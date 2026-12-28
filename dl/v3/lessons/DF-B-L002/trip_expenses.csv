@@ -1,0 +1,13 @@
+expense_id,payer,item,amount_rm
+E01,Ana,Breakfast,18.00
+E02,Mei,Lunch,22.00
+E03,Raj,Lunch,20.00
+E04,Ana,Dinner,25.00
+E05,Siti,Breakfast,1.00
+E06,Mei,Dinner,24.00
+E07,Raj,Hotel deposit,480.00
+E08,Siti,Lunch,21.00
+E09,Ana,Lunch,19.00
+E10,Mei,Breakfast,20.00
+E11,Raj,Dinner,23.00
+E12,Siti,Dinner,22.00

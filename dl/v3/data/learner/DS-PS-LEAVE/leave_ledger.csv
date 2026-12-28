@@ -1,0 +1,6 @@
+EmpID,LeaveType,OpeningHours,AccruedHours,TakenHours
+2601,ANNUAL,120,5.85,15.2
+2601,RDO,4,3.8,7.6
+2602,ANNUAL,64.5,5.85,-7.6
+2602,RDO,0,3.8,0
+2603,ANNUAL,30,5.85,38

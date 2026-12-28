@@ -1,0 +1,10 @@
+step,question,my_answer,check
+1,One row per what? One column per what?,,"e.g. one row per employee, one column per measure"
+2,Key column range (no header),,starts on the same row as the data block
+3,Header row range,,starts in the same column as the data block
+4,Data block range,,includes the last column
+5,Key appears once? (COUNTIF),,if >1 use SUMIFS or ask
+6,"Row position (MATCH ... ,0)",,"position inside the range, not the sheet row number"
+7,"Column position (MATCH ... ,0)",,"from the header, never typed by hand"
+8,Value (INDEX) + IFNA Missing,,"not found = Missing, never 0"
+9,Second path (SUMIFS) agrees?,,same numbers = no hidden duplicates

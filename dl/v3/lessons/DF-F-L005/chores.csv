@@ -1,0 +1,11 @@
+chore_id,description_zh,runs_per_month,minutes_per_run,same_steps,needs_judgement,build_minutes
+C01,把供应商 PDF 对账单里的表格转录进 Excel，再核对总数（每月 PDF 版面都不一样）,1,40,N,Y,300
+C02,每次从系统导出报表前，先确认日期范围和版本号,4,5,Y,N,60
+C03,OneDrive 共用文件出现冲突副本（conflicted copy），比对两份差在哪里,2,25,N,Y,240
+C04,在 Outlook 里把供应商来信一封封拖进同一个文件夹,60,1,Y,N,10
+C05,在 Teams 跟进还没回复的同事,8,3,Y,Y,120
+C06,每周报告：复制上周文件、改日期、贴新数字、写本周说明,4,45,Y,Y,600
+C07,每月合并 6 个格式相同的系统导出 CSV,1,90,Y,N,180
+C08,待办事项散在邮件和便条里，每天整理一次,20,6,Y,Y,30
+C09,每月给 3 张表套颜色、冻结首行（想写 Macro 自动做）,1,35,Y,N,300
+C10,请 AI 工具把会议笔记整理成草稿，再自己核对,8,20,Y,Y,60

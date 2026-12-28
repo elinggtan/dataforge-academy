@@ -1,0 +1,10 @@
+metric,value,how
+n,,=COUNT(B2:B10)
+mean,,=AVERAGE(B2:B10)
+stdev_s,,=STDEV.S(B2:B10)
+std_error,,=stdev_s / SQRT(n)
+z_95,1.96,=NORM.S.INV(0.975)
+margin,,"=z_95 * std_error  (or =CONFIDENCE.NORM(0.05, stdev_s, n))"
+lower,,=mean - margin
+upper,,=mean + margin
+sentence,,"Average X is M (95% CI L to U, n = N). Compare intervals, not only averages."

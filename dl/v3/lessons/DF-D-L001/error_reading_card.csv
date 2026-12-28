@@ -1,0 +1,8 @@
+error_type,plain_meaning_zh,first_thing_to_check_zh,small_example,example_fix
+NameError,用到一个 Python 还不认识的名字,名字拼写、大小写；这个名字是不是在更下面才赋值,print(drnk),print(drink)
+TypeError,两种不能直接一起算的类型放在一起了,用 type() 看两边各是什么；文字 + 数字要先 str() 或用 f-string,"print(""Total: RM"" + 20)","print(""Total: RM"" + str(20))"
+ValueError,类型对，但内容的样子不对,看引号里的文字能不能变成那种数字,"int(""12.5"")","int(""12"")"
+SyntaxError,句子写法不完整，Python 读不懂,引号、括号是否成对；是否用了中文括号或全角符号,"print(""Latte)","print(""Latte"")"
+IndentationError,行首空格不对,只有冒号 : 下一行才需要缩进；删掉多出来的行首空格,  print(qty),print(qty)
+ZeroDivisionError,除以 0,分母那个变量是不是 0 或还没填,print(10 / 0),先检查分母不是 0
+none (no error),没有报错，但结果不对（silent error）,用 type() 看类型；拿计算器验一个数,"print(""2"" * 10) 显示 2222222222",print(2 * 10)

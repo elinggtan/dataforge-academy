@@ -1,0 +1,10 @@
+CAMPAIGN REVIEW - <period>          Prepared by: <name>   Data as of: <date time>
+
+1. Question we are answering:
+2. Data used (file names + period + rules):
+3. Results by Channel (table: Spend / Orders / Net Sales / ROAS / CPA):
+4. What the data supports:
+5. What the data does NOT support yet (unknowns, constraints):
+6. Recommendation for next week (Keep / Cap / Pause / Test) + reason:
+7. Open questions and owner:
+8. How to re-run next week (steps):

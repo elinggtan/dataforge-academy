@@ -1,0 +1,11 @@
+txn_id,paid_date,category,amount_rm,note
+T01,2026-01-05,Milk,260,Weekly milk
+T02,2026-01-19,Milk,250,Weekly milk
+T03,2026-01-12,Beans,790,Monthly beans
+T04,2026-01-15,Matcha,180,Matcha powder
+T05,2026-02-03,Milk,480,Milk for Feb
+T06,2026-02-08,Beans,800,Monthly beans
+T07,2026-02-10,Beans,240,Matcha powder - should be Matcha
+T08,2026-02-14,Beans,-50,Refund for damaged bag
+T09,2026-02-20,Cups,45,Emergency cups
+T10,2026-03-02,Milk,120,Feb milk paid in March

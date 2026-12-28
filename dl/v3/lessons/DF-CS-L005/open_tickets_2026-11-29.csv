@@ -1,0 +1,19 @@
+Ticket ID,Customer ID,Channel,Category,Priority,Created Date,Status
+TK0131,C101,Chat,Product,Normal,2026-11-16,Open
+TK0132,C102,Email,Account,Normal,2026-11-18,Open
+TK0133,C103,Email,Delivery,High,2026-11-18,Escalated
+TK0134,C104,Chat,Product,Normal,2026-11-22,Open
+TK0135,C105,Email,Delivery,Normal,2026-11-24,Open
+TK0136,C106,Phone,Product,Normal,2026-11-26,Open
+TK0137,C107,Email,Account,Low,2026-11-28,Pending Customer
+TK0138,C108,Chat,Delivery,Normal,2026-11-17,Open
+TK0139,C109,Email,Product,Normal,2026-11-19,Pending Customer
+TK0140,C110,Phone,Delivery,Normal,2026-11-21,Open
+TK0141,C111,Chat,Product,Normal,2026-11-23,Open
+TK0142,C112,Chat,Account,High,2026-11-25,Open
+TK0143,C113,Email,Delivery,Normal,2026-11-27,Open
+TK0144,C114,Chat,Product,Normal,2026-11-16,Escalated
+TK0145,C115,Phone,Delivery,Normal,2026-11-18,Open
+TK0146,C116,Phone,Product,Low,2026-11-20,Open
+TK0147,C117,Chat,Account,Normal,2026-11-22,Open
+TK0148,C118,Email,Delivery,Normal,2026-11-24,Open

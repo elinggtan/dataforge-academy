@@ -1,0 +1,6 @@
+From: Lina (CS Team Lead)
+Subject: SLA this week?
+
+Quick one - are we compliant on SLA this week?
+The Ops Director wants a yes or no by 3pm.
+Also tell me which tickets were late.

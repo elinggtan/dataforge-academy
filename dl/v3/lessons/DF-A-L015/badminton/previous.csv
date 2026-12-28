@@ -1,0 +1,6 @@
+line_id,month,member_id,fee_code,amount_rm
+K01,OCT,B01,FEE,80
+K02,OCT,B02,FEE,90
+K03,OCT,B03,FEE,100
+K04,OCT,B04,FEE,110
+K05,OCT,B05,FEE,120

@@ -1,0 +1,9 @@
+line_id,order_id,order_date,customer,drink,qty,amount_rm
+L01,A01,2026-12-01,Ana,Latte,1,8
+L02,A01,2026-12-01,Ana,Matcha,1,10
+L03,A02,2026-12-01,Mei,Matcha,1,10
+L04,A03,2026-12-02,Raj,Latte,2,16
+L05,A04,2026-12-02,Ana,Mocha,1,12
+L06,A05,2026-12-03,Mei,Matcha,1,10
+L07,A05,2026-12-03,Mei,Latte,1,8
+L08,A06,2026-12-03,Siti,Matcha,2,20

@@ -1,0 +1,5 @@
+line_id,month,member_id,item,amount_rm
+K01,M05,0101,TOPUP,50
+K02,M05,0102,TOPUP,40
+K03,M05,0103,TOPUP,30
+K04,M05,0104,TOPUP,45

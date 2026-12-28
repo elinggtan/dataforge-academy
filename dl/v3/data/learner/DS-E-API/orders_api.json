@@ -1,0 +1,1081 @@
+{
+ "generated_at": "2026-12-20T00:00:00Z",
+ "count": 40,
+ "orders": [
+  {
+   "order_id": "WEB-0001",
+   "created_at": "2026-11-02T01:00:00Z",
+   "customer": {
+    "id": "CU006",
+    "segment": "Enterprise",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 2,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 2,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [
+    "promo"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0002",
+   "created_at": "2026-11-02T18:00:00Z",
+   "customer": {
+    "id": "CU002",
+    "segment": "Enterprise",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 2,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-006",
+     "qty": 4,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 3,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [],
+   "shipping": null
+  },
+  {
+   "order_id": "WEB-0003",
+   "created_at": "2026-11-03T11:00:00Z",
+   "customer": {
+    "id": "CU002",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-003",
+     "qty": 5,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [
+    "gift"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0004",
+   "created_at": "2026-11-04T04:00:00Z",
+   "customer": {
+    "id": "CU006",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 4,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 5,
+     "unit_price": "3.25"
+    },
+    {
+     "sku": "SKU-005",
+     "qty": 1,
+     "unit_price": "120.00"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "standard",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0005",
+   "created_at": "2026-11-04T21:00:00Z",
+   "customer": {
+    "id": "CU011",
+    "segment": "SMB",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-004",
+     "qty": 2,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [
+    "priority"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0006",
+   "created_at": "2026-11-05T14:00:00Z",
+   "customer": {
+    "id": "CU009",
+    "segment": "SMB",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 2,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 2,
+     "unit_price": "3.25"
+    },
+    {
+     "sku": "SKU-005",
+     "qty": 1,
+     "unit_price": "120.00"
+    }
+   ],
+   "tags": [
+    "gift"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0007",
+   "created_at": "2026-11-06T07:00:00Z",
+   "customer": {
+    "id": "CU011",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-001",
+     "qty": 5,
+     "unit_price": "12.50"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 1,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [
+    "gift",
+    "promo"
+   ]
+  },
+  {
+   "order_id": "WEB-0008",
+   "created_at": "2026-11-07T00:00:00Z",
+   "customer": {
+    "id": "CU010",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-004",
+     "qty": 5,
+     "unit_price": "3.25"
+    },
+    {
+     "sku": "SKU-005",
+     "qty": 4,
+     "unit_price": "120.00"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 3,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [
+    "priority"
+   ]
+  },
+  {
+   "order_id": "WEB-0009",
+   "created_at": "2026-11-07T17:00:00Z",
+   "customer": {
+    "id": "CU003",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 1,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 3,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0010",
+   "created_at": "2026-11-08T10:00:00Z",
+   "customer": {
+    "id": "CU004",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 5,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-001",
+     "qty": 3,
+     "unit_price": "12.50"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 3,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0011",
+   "created_at": "2026-11-09T03:00:00Z",
+   "customer": {
+    "id": "CU008",
+    "segment": "Enterprise",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 2,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 3,
+     "unit_price": "3.25"
+    },
+    {
+     "sku": "SKU-006",
+     "qty": 1,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "order_id": "WEB-0012",
+   "created_at": "2026-11-09T20:00:00Z",
+   "customer": {
+    "id": "CU008",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-003",
+     "qty": 3,
+     "unit_price": "45.00"
+    },
+    {
+     "sku": "SKU-006",
+     "qty": 5,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "gift"
+   ]
+  },
+  {
+   "order_id": "WEB-0013",
+   "created_at": "2026-11-10T13:00:00Z",
+   "customer": {
+    "id": "CU007",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-004",
+     "qty": 1,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [
+    "gift",
+    "promo"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0014",
+   "created_at": "2026-11-11T06:00:00Z",
+   "customer": {
+    "id": "CU011",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-001",
+     "qty": 5,
+     "unit_price": "12.50"
+    },
+    {
+     "sku": "SKU-006",
+     "qty": 4,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "priority",
+    "promo"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0015",
+   "created_at": "2026-11-11T23:00:00Z",
+   "customer": {
+    "id": "CU011",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 1,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 4,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [
+    "priority"
+   ]
+  },
+  {
+   "order_id": "WEB-0016",
+   "created_at": "2026-11-12T16:00:00Z",
+   "customer": {
+    "id": "CU005",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-003",
+     "qty": 2,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0017",
+   "created_at": "2026-11-13T09:00:00Z",
+   "customer": {
+    "id": "CU003",
+    "segment": "Enterprise",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-001",
+     "qty": 1,
+     "unit_price": "12.50"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 5,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0018",
+   "created_at": "2026-11-14T02:00:00Z",
+   "customer": {
+    "id": "CU014",
+    "segment": "Enterprise",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 4,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-001",
+     "qty": 3,
+     "unit_price": "12.50"
+    }
+   ],
+   "tags": [
+    "promo"
+   ],
+   "shipping": null
+  },
+  {
+   "order_id": "WEB-0019",
+   "created_at": "2026-11-14T19:00:00Z",
+   "customer": {
+    "id": "CU002",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-001",
+     "qty": 4,
+     "unit_price": "12.50"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 5,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [
+    "promo"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0020",
+   "created_at": "2026-11-15T12:00:00Z",
+   "customer": {
+    "id": "CU011",
+    "segment": "SMB",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-004",
+     "qty": 5,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0021",
+   "created_at": "2026-11-16T05:00:00Z",
+   "customer": {
+    "id": "CU005",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 4,
+     "unit_price": "8.00"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0022",
+   "created_at": "2026-11-16T22:00:00Z",
+   "customer": {
+    "id": "CU006",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-003",
+     "qty": 4,
+     "unit_price": "45.00"
+    },
+    {
+     "sku": "SKU-006",
+     "qty": 4,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "gift"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0023",
+   "created_at": "2026-11-17T15:00:00Z",
+   "customer": {
+    "id": "CU007",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-001",
+     "qty": 1,
+     "unit_price": "12.50"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 1,
+     "unit_price": "45.00"
+    }
+   ],
+   "tags": [
+    "repeat",
+    "priority"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0024",
+   "created_at": "2026-11-18T08:00:00Z",
+   "customer": {
+    "id": "CU014",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 2,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0025",
+   "created_at": "2026-11-19T01:00:00Z",
+   "customer": {
+    "id": "CU005",
+    "segment": "SMB",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 1,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "gift",
+    "repeat"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0026",
+   "created_at": "2026-11-19T18:00:00Z",
+   "customer": {
+    "id": "CU004",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 1,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 3,
+     "unit_price": "45.00"
+    },
+    {
+     "sku": "SKU-005",
+     "qty": 3,
+     "unit_price": "120.00"
+    }
+   ],
+   "tags": [
+    "priority"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0027",
+   "created_at": "2026-11-20T11:00:00Z",
+   "customer": {
+    "id": "CU002",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 5,
+     "unit_price": "8.00"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0028",
+   "created_at": "2026-11-21T04:00:00Z",
+   "customer": {
+    "id": "CU014",
+    "segment": "Enterprise",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 1,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-001",
+     "qty": 1,
+     "unit_price": "12.50"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0029",
+   "created_at": "2026-11-21T21:00:00Z",
+   "customer": {
+    "id": "CU006",
+    "segment": "SMB",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-004",
+     "qty": 1,
+     "unit_price": "3.25"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 1,
+     "unit_price": "45.00"
+    },
+    {
+     "sku": "SKU-002",
+     "qty": 2,
+     "unit_price": "8.00"
+    }
+   ],
+   "tags": [
+    "repeat",
+    "promo"
+   ]
+  },
+  {
+   "order_id": "WEB-0030",
+   "created_at": "2026-11-22T14:00:00Z",
+   "customer": {
+    "id": "CU008",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 2,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "promo",
+    "repeat"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0031",
+   "created_at": "2026-11-23T07:00:00Z",
+   "customer": {
+    "id": "CU006",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 1,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "promo",
+    "repeat"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0032",
+   "created_at": "2026-11-24T00:00:00Z",
+   "customer": {
+    "id": "CU014",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 4,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-006",
+     "qty": 5,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 1,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [
+    "promo"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0033",
+   "created_at": "2026-11-24T17:00:00Z",
+   "customer": {
+    "id": "CU014",
+    "segment": "SMB",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 5,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-002",
+     "qty": 5,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-005",
+     "qty": 5,
+     "unit_price": "120.00"
+    }
+   ],
+   "tags": [
+    "promo"
+   ],
+   "shipping": null
+  },
+  {
+   "order_id": "WEB-0034",
+   "created_at": "2026-11-25T10:00:00Z",
+   "customer": {
+    "id": "CU014",
+    "segment": "Enterprise",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 4,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-005",
+     "qty": 5,
+     "unit_price": "120.00"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 3,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [
+    "gift"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0035",
+   "created_at": "2026-11-26T03:00:00Z",
+   "customer": {
+    "id": "CU013",
+    "segment": "Enterprise",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 5,
+     "unit_price": "19.90"
+    },
+    {
+     "sku": "SKU-003",
+     "qty": 3,
+     "unit_price": "45.00"
+    },
+    {
+     "sku": "SKU-002",
+     "qty": 3,
+     "unit_price": "8.00"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0036",
+   "created_at": "2026-11-26T20:00:00Z",
+   "customer": {
+    "id": "CU007",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-002",
+     "qty": 1,
+     "unit_price": "8.00"
+    }
+   ],
+   "tags": [],
+   "shipping": {
+    "method": "express",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0037",
+   "created_at": "2026-11-27T13:00:00Z",
+   "customer": {
+    "id": "CU005",
+    "segment": "SMB",
+    "country": "MY"
+   },
+   "lines": [
+    {
+     "sku": "SKU-003",
+     "qty": 2,
+     "unit_price": "45.00"
+    },
+    {
+     "sku": "SKU-002",
+     "qty": 2,
+     "unit_price": "8.00"
+    },
+    {
+     "sku": "SKU-001",
+     "qty": 1,
+     "unit_price": "12.50"
+    }
+   ],
+   "tags": [
+    "promo",
+    "repeat"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "9.50"
+   }
+  },
+  {
+   "order_id": "WEB-0038",
+   "created_at": "2026-11-28T06:00:00Z",
+   "customer": {
+    "id": "CU008",
+    "segment": "SMB",
+    "country": "AU"
+   },
+   "lines": [
+    {
+     "sku": "SKU-001",
+     "qty": 3,
+     "unit_price": "12.50"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 5,
+     "unit_price": "3.25"
+    },
+    {
+     "sku": "SKU-006",
+     "qty": 5,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "priority",
+    "promo"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "5.00"
+   }
+  },
+  {
+   "order_id": "WEB-0039",
+   "created_at": "2026-11-28T23:00:00Z",
+   "customer": {
+    "id": "CU007",
+    "segment": "SMB",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-003",
+     "qty": 3,
+     "unit_price": "45.00"
+    },
+    {
+     "sku": "SKU-004",
+     "qty": 2,
+     "unit_price": "3.25"
+    }
+   ],
+   "tags": [
+    "priority"
+   ],
+   "shipping": {
+    "method": "express",
+    "cost": "0.00"
+   }
+  },
+  {
+   "order_id": "WEB-0040",
+   "created_at": "2026-11-29T16:00:00Z",
+   "customer": {
+    "id": "CU008",
+    "segment": "Enterprise",
+    "country": "SG"
+   },
+   "lines": [
+    {
+     "sku": "SKU-006",
+     "qty": 3,
+     "unit_price": "19.90"
+    }
+   ],
+   "tags": [
+    "gift",
+    "promo"
+   ],
+   "shipping": {
+    "method": "standard",
+    "cost": "9.50"
+   }
+  }
+ ]
+}

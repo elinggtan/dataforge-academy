@@ -1,0 +1,15 @@
+Ticket ID,Customer ID,Channel,Priority,Created At,Promised By,Waiting On,Assigned To
+TK-0104,C-001,Chat,P2,2026-12-21 14:00,2026-12-22 09:30,Agent,Aina
+TK-0105,C-004,Email,P2,2026-12-21 17:40,,Customer,Ben
+TK-0106,C-005,Email,P1,2026-12-22 09:00,,Customer,Chen
+TK-0114,C-011,Email,P2,2026-12-22 08:45,,Agent,Aina
+TK-0115,C-012,Web Form,,2026-12-22 09:40,,Agent,
+TK-0116,C-013,Email,P3,2026-12-21 16:00,,Agent,Ben
+TK-0119,C-015,Chat,P2,2026-12-22 09:50,,Agent,Ben
+TK-0120,C-016,Email,P2,2026-12-22 09:10,,Agent,Chen
+TK-0121,C-017,Email,P1,2026-12-21 17:00,2026-12-22 10:15,Agent,Aina
+TK-0122,C-018,Web Form,P2,2026-12-22 09:10,,Agent,Chen
+TK-0123,C-019,Email,P1,2026-12-22 09:55,,Agent,Aina
+TK-0124,C-020,Chat,P3,2026-12-22 09:58,,Agent,Ben
+TK-0125,C-021,Email,P3,,,Agent,Chen
+TK-0126,C-022,Email,P3,2026-12-21 11:00,2026-12-22 11:00,Agent,Chen

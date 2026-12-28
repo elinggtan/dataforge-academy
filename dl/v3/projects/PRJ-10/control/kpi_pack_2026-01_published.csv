@@ -1,0 +1,3 @@
+region,orders,units,net_sales_usd,customers,avg_order_usd
+N,2,5,300.00,2,150.00
+S,2,3,200.00,1,100.00

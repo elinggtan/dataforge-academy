@@ -1,0 +1,9 @@
+line_id,day,member_id,item,amount_rm
+Y01,D01,001,Latte,8
+Y02,D01,002,Matcha,10
+Y03,D01,003,Mocha,9
+Y04,D01,004,Latte,8
+Y05,D01,005,Chai,8.5
+Y06,D01,006,Matcha,10
+Y07,D01,007,Americano,6
+Y08,D01,008,Latte,8

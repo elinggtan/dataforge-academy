@@ -1,0 +1,27 @@
+promo,user_id,event_name,event_time,order_ref
+BK-07,U01,view_page,2026-12-08 10:00,
+BK-07,U01,add_to_cart,2026-12-08 10:05,
+BK-07,U01,checkout,2026-12-08 10:07,B501
+BK-07,U01,pay,2026-12-08 10:08,B501
+BK-07,U01,pay,2026-12-08 10:08,B501
+BK-07,U02,view_page,2026-12-08 11:00,
+BK-07,U02,view_page,2026-12-09 09:00,
+BK-07,U03,view_page,2026-12-08 12:00,
+BK-07,U03,add_to_cart,2026-12-08 12:03,
+BK-07,U03,add_to_cart,2026-12-08 12:04,
+BK-07,U04,view_page,2026-12-08 13:00,
+BK-07,U04,add_to_cart,2026-12-08 13:02,
+BK-07,U04,checkout,2026-12-08 13:05,B502
+BK-07,U05,view_page,2026-12-09 15:00,
+BK-07,U05,add_to_cart,2026-12-09 15:01,
+BK-07,U05,checkout,2026-12-13 16:00,B503
+BK-07,U05,pay,2026-12-13 16:01,B503
+BK-07,U06,view_page,2026-12-09 16:00,
+BK-07,U06,add_to_cart,2026-12-09 16:02,
+BK-07,U06,checkout,2026-12-09 16:04,B504
+BK-07,U06,pay,2026-12-09 16:05,B504
+BK-07,U07,view_page,2026-12-10 08:00,
+BK-07,U08,view_page,2026-12-10 09:00,
+BK-07,U08,add_to_cart,2026-12-10 09:10,
+BK-07,U08,checkout,2026-12-10 09:12,B505
+BK-07,U08,pay,2026-12-10 09:13,B505

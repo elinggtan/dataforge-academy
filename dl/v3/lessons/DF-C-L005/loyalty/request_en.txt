@@ -1,0 +1,4 @@
+Average 2026 spend per paying member, by branch, in RM.
+A member who buys at two branches counts once in each branch.
+Refunds are negative and stay in the spend.
+Purchases dated in 2025 or 2027 are out of scope.

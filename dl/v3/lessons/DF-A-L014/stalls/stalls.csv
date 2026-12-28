@@ -1,0 +1,6 @@
+stall_id,zone,open_from,open_to
+01,A,W01,
+02,B,W01,
+03,C,W01,
+04,A,W01,W01
+05,B,W02,

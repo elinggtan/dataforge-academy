@@ -1,0 +1,9 @@
+step,check,formula_or_action,good_result
+1,Import IDs as Text,Data > Get Data > From Text/CSV > Transform Data > ID column ABC Text,"IDs still show 0042, left-aligned"
+2,Look for invisible characters,"=LEN(B2) and =UNICODE(RIGHT(B2,1))","LEN equals visible length; code 32 = space, 160 = NBSP"
+3,Replace NBSP then TRIM,"=TRIM(SUBSTITUTE(B2,UNICHAR(160),"" ""))",no spaces left before or after
+4,Pad to fixed width only if the rule says so,"=IF(ISNUMBER(--G2),TEXT(--G2,""0000""),G2)",4-character text; letters stay as found
+5,Flag IDs that are not digits,"=IF(ISNUMBER(--G2),""yes"",""no"")",every no goes to the exception list
+6,Convert amount text,remove commas and brackets; brackets mean minus,(150.00) becomes -150
+7,Label every amount,ok / not_numeric / blank,no text value silently becomes 0
+8,Total only valid rows and count problem rows,"SUMIFS + COUNTIFS with ""<>ok""",problem_rows shown next to every total

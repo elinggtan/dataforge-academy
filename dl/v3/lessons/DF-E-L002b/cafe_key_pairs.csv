@@ -1,0 +1,5 @@
+PairID,A_MemberID,A_Day,A_Item,B_MemberID,B_Day,B_Item
+P1,1,10,Latte,11,0,Latte
+P2,003,D0,2Matcha,003,D02,Matcha
+P3,003,D02,Matcha,003,D02,Matcha 
+P4,005,D01,Latte,005,D01,Mocha

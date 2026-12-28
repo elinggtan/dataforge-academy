@@ -1,0 +1,7 @@
+day,payer,item,amount,currency
+2026-06-01,Ana,Hotel,4200.00,THB
+2026-06-01,Mei,Dinner,980.00,thb
+2026-06-02,Ana,Tuk-tuk,350.00,THB 
+2026-06-02,Lin,Museum ticket refund,-120.00,THB
+2026-06-03,Mei,Hotel,310.00,SGD
+2026-06-03,Lin,Lunch,46.80,SGD

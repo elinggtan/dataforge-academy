@@ -1,0 +1,6 @@
+batch_id,version,line_no,employee_id,pay_code,amount_rm
+B2,v2,1,E104,BASIC,300
+B2,v2,2,E107,ALLOW,270
+B3,v2,1,E102,OT,180
+B3,v2,2,E105,OT,59
+B3,v2,3,E108,OT,240

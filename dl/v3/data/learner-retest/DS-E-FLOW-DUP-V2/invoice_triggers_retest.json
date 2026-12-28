@@ -1,0 +1,41 @@
+{
+ "trigger_events": [
+  {
+   "event_id": "RV1",
+   "file": "INV-201.pdf",
+   "content_hash": "h-9a",
+   "at": "2026-12-16T09:00:00",
+   "amount_usd": "6500.00"
+  },
+  {
+   "event_id": "RV2",
+   "file": "INV-201.pdf",
+   "content_hash": "h-9a",
+   "at": "2026-12-16T09:00:30",
+   "amount_usd": "6500.00"
+  },
+  {
+   "event_id": "RV3",
+   "file": "INV-201.pdf",
+   "content_hash": "h-9b",
+   "at": "2026-12-16T15:00:00",
+   "amount_usd": "6400.00"
+  },
+  {
+   "event_id": "RV4",
+   "file": "INV-202.pdf",
+   "content_hash": "h-8a",
+   "at": "2026-12-16T16:00:00",
+   "amount_usd": "4200.00"
+  }
+ ],
+ "approval_responses": [
+  {
+   "event_id": "RV3",
+   "approver": "manager",
+   "response": "Approve",
+   "after_hours": 30
+  }
+ ],
+ "simulation_ends": "2026-12-21T09:00:00"
+}

@@ -1,0 +1,6 @@
+Decision rules (fictional exercise)
+1. monthly_saved_minutes = items_per_month x minutes_saved_per_item - maintenance_minutes_per_month
+2. If monthly_saved_minutes <= 0: leave months_to_payback blank and recommend MANUAL.
+3. Otherwise months_to_payback = build_minutes / monthly_saved_minutes, rounded UP to a whole month.
+4. months_to_payback <= 6 -> AUTOMATE_DRAFTS; more than 6 -> MANUAL.
+5. If sends_sensitive_data_automatically = yes, recommend REDESIGN whatever the payback (change it to drafts + human review first). Still fill monthly_saved_minutes and months_to_payback.

@@ -1,0 +1,13 @@
+Return No,Request Date,Buyer Name,Buyer Email,Delivery Address,Item,Qty,Item Price (RM),Refund (RM),Agent
+R-301,2026-11-02,Nur Aina,aina.n@mail.example,"8 Jalan Mawar, 47300 PJ",Tote Bag,1,35.00,35.00,Zul
+R-302,2026-11-03,Kelvin Goh,kelvin.g@mail.example,"21 Lorong Kenari, 11900 Penang",Phone Case,2,25.00,50.00,Zul
+R-303,2026-11-05,Priya Devi,priya.d@mail.example,"5 Jalan Teratai, 81100 Johor Bahru",Water Bottle,1,42.00,42.00,Mira
+R-304,2026-11-08,Kelvin Goh,kelvin.g@mail.example,"21 Lorong Kenari, 11900 Penang",Water Bottle,1,42.00,84.00,Mira
+R-305,2026-11-09,Ahmad Faiz,faiz.a@mail.example,"3 Jalan Cempaka, 50450 KL",Tote Bag,2,35.00,70.00,Zul
+R-306,2026-11-12,Lily Chong,lily.c@mail.example,"17 Jalan Melur, 93350 Kuching",Phone Case,1,25.00,25.00,Mira
+R-307,2026-11-15,Nur Aina,aina.n@mail.example,"8 Jalan Mawar, 47300 PJ",Water Bottle,1,42.00,42.00,Zul
+R-308,2026-11-18,Priya Devi,priya.d@mail.example,"5 Jalan Teratai, 81100 Johor Bahru",Tote Bag,1,35.00,35.00,Mira
+R-309,2026-11-21,Kelvin Goh,kelvin.g@mail.example,"21 Lorong Kenari, 11900 Penang",Water Bottle,2,42.00,168.00,Mira
+R-310,2026-11-24,Ahmad Faiz,faiz.a@mail.example,"3 Jalan Cempaka, 50450 KL",Phone Case,1,25.00,25.00,Zul
+R-311,2026-11-27,Lily Chong,lily.c@mail.example,"17 Jalan Melur, 93350 Kuching",Water Bottle,1,42.00,42.00,Zul
+R-312,2026-11-29,Nur Aina,aina.n@mail.example,"8 Jalan Mawar, 47300 PJ",Phone Case,3,25.00,75.00,Mira

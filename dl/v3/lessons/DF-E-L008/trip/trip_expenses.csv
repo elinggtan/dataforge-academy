@@ -1,0 +1,9 @@
+expense_id,date,paid_by,category,amount_rm,split_with
+E01,2026-11-07,Ana,Hotel,360,Ana;Mei;Raj;Siti
+E02,2026-11-07,Mei,Food,84,Ana;Mei;Raj;Siti
+E03,2026-11-07,Raj,Petrol,60,Ana;Mei;Raj;Siti
+E04,2026-11-08,Siti,Food,96,Ana;Mei;Raj;Siti
+E05,2026-11-08,Ana,Tickets,120,Ana;Mei;Raj;Siti
+E06,2026-11-08,Mei,Food,48,Mei;Siti
+E07,2026-11-09,Raj,Food,72,Ana;Mei;Raj;Siti
+E08,2026-11-09,Ana,Toll,24,Ana;Mei;Raj;Siti

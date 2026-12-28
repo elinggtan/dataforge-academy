@@ -1,0 +1,20 @@
+Txn ID,Store,Txn Time (MYT),Member No,Type,Points,Status
+P-1001,Shah Alam,2026-10-31 23:59,HB-0012,Earn,120,Posted
+P-1002,Shah Alam,2026-11-01 10:15,HB-0012,Earn,250,Posted
+P-1003,Ipoh,2026-11-02 14:40,HB-0031,Earn,80,Posted
+P-1004,Shah Alam,2026-11-03 11:05,HB-0045,Redeem,500,Posted
+P-1005,Ipoh,2026-11-05 16:20,HB-0031,Earn,150,Posted
+P-1006,Shah Alam,2026-11-07 12:00,HB-0058,Earn,300,Reversed
+P-1007,Ipoh,2026-11-09 09:30,HB-0060,Redeem,200,Posted
+P-1008,Shah Alam,2026-11-11 18:45,HB-0012,Earn,90,Posted
+P-1009,Ipoh,2026-11-14 13:10,HB-0072,Earn,400,Posted
+P-1010,Shah Alam,2026-11-16 15:25,HB-0045,Earn,60,Posted
+P-1011,Ipoh,2026-11-18 10:50,HB-0031,Redeem,300,Posted
+P-1012,Shah Alam,2026-11-20 17:35,HB-0058,Redeem,1000,Posted
+P-1013,Ipoh,2026-11-22 11:15,HB-0060,Earn,220,Posted
+P-1014,Shah Alam,2026-11-24 14:00,HB-0081,Earn,180,Posted
+P-1015,Ipoh,2026-11-26 19:05,HB-0072,Redeem,400,Reversed
+P-1016,Shah Alam,2026-11-28 12:30,HB-0081,Expired,150,Posted
+P-1017,Ipoh,2026-11-30 21:40,HB-0031,Earn,70,Posted
+P-1018,Shah Alam,2026-11-30 23:58,HB-0012,Redeem,200,Posted
+P-1019,Ipoh,2026-12-01 00:01,HB-0060,Earn,110,Posted

@@ -1,0 +1,7 @@
+order_id,order_date,region,channel,product_id,qty,unit_price_rm,discount_pct
+W01,2026-02-01,Central,Online,P1,2,25.00,0
+W02,2026-02-02,North,Store,P2,1,60.00,0.10
+W03,2026-02-03,Central,Online,P3,3,12.00,0
+W04,2026-02-05,South,Online,P1,1,25.00,0.20
+W05,2026-02-06,North,Online,P2,2,60.00,0
+W06,2026-02-08,South,Store,P3,4,12.00,0.05

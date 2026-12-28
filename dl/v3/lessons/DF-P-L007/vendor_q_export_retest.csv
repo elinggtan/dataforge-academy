@@ -1,0 +1,13 @@
+Pay Register Export (fictional vendor),,,,,,,,
+Run: Q2-P11,,,,,,,,
+EmpNo,Name,Payment Date,ORD,OT,OT Hrs,Allow,Tax,Net
+0087,Iris,05-06-2026,2700,0,0,50,-655,2095
+0091,Jun,05-06-2026,2450,110,4,0,-590,1970
+0102,Kamal,05-06-2026,2350,40,2,0,-560,1830
+Page Total,,,7500,150,6,50,-1805,5895
+,,,,,,,,
+EmpNo,Name,Payment Date,ORD,OT,OT Hrs,Allow,Tax,Net
+0091,Jun,05-06-2026,0,55,2,0,-13,42
+0115,Lina,05-06-2026,2600,0,0,30,-620,2010
+Page Total,,,2600,55,2,30,-633,2052
+Report Total,,,10100,205,8,80,-2438,7947

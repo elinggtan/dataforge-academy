@@ -1,0 +1,8 @@
+line,reason,count
+1,platform_reported,
+2,duplicate_row,
+3,outside_window,
+4,no_session,
+5,pending_payment,
+6,cancelled,
+7,our_paid_conversions,

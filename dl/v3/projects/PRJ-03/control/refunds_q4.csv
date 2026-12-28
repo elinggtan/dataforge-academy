@@ -1,0 +1,4 @@
+refund_id,order_id,line_no,refund_date,refund_amount_usd
+RC01,O0001,1,2026-10-05,20.00
+RC02,O0003,1,2026-11-02,50.00
+RC03,O0004,1,2026-12-01,80.00

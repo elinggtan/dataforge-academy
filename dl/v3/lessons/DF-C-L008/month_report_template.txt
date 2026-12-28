@@ -1,0 +1,16 @@
+DataForge DF-C-L008 - Monthly report measure set (fictional practice)
+--------------------------------------------------------------------
+Replace FACT, AMOUNT and CAL with your own names. CAL must be a continuous date table, marked as date table.
+
+Sales      = SUM ( FACT[AMOUNT] )
+Sales YTD  = TOTALYTD ( [Sales], CAL[date] )
+Sales FYTD = TOTALYTD ( [Sales], CAL[date], "6-30" )      -- fiscal year starts 1 July; use "3-31" for April
+Sales PY   = CALCULATE ( [Sales], SAMEPERIODLASTYEAR ( CAL[date] ) )
+YoY %      = DIVIDE ( [Sales] - [Sales PY], [Sales PY] ) * 100
+
+Before you send the monthly report
+1. Rows use CAL[year_month], not the date column of FACT.
+2. YTD in January equals January; YTD in March = Jan + Feb + Mar.
+3. Fiscal YTD restarts in the first fiscal month (July for "6-30").
+4. YoY is blank (not 0, not Infinity) when last year has no sales; 0.00 means "same as last year".
+5. Say in one line which date drives the month (order date? pay date?).

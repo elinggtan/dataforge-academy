@@ -1,0 +1,6 @@
+control_item,value,source_note
+order_file_rows,230,Data rows in the order file (header not counted)
+order_file_total_rm,95525.80,Sum of all order totals in the order file
+refund_request_rows,89,Data rows in the refund request file
+processor_settled_count,73,Payment processor month-end statement: distinct settled refund payouts
+processor_settled_total_rm,18695.20,Payment processor month-end statement: total settled refund money out

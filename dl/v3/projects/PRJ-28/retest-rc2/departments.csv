@@ -1,0 +1,6 @@
+dept_id,dept_name,status
+D12,Finance,OPEN
+D24,People,OPEN
+D35,Legacy Projects,CLOSED
+D46,Technology,OPEN
+D58,Operations,OPEN

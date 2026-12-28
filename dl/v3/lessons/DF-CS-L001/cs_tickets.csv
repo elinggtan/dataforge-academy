@@ -1,0 +1,27 @@
+Ticket ID,Customer ID,Customer Name,Channel,Created At,Priority,Category,Order ID,Status,Solved At
+TK-0101,C-001,Ana,Email,2026-12-21 08:10,P2,Late delivery,A01,Solved,2026-12-21 10:45
+TK-0102,C-002,Mei,Chat,2026-12-21 09:05,P1,Wrong item,A02,Solved,2026-12-21 11:00
+TK-0103,C-003,Raj,Web Form,2026-12-21 11:20,P3,Product question,,Solved,2026-12-21 15:30
+TK-0104,C-001,Ana,Chat,2026-12-21 14:00,P2,Refund request,A01,Solved,2026-12-22 10:30
+TK-0105,C-004,Siti,Email,2026-12-21 17:40,P2,Late delivery,A05,Solved,2026-12-22 11:40
+TK-0106,C-005,Wei Jie,Email,2026-12-22 09:00,P1,Payment failed,A06,Solved,2026-12-22 12:10
+TK-0107,C-006,Farah,Web Form,2026-12-22 10:15,P3,Spam,,Solved,2026-12-22 10:40
+TK-0108,C-002,Mei,Email,2026-12-22 13:30,P2,Wrong item,A02,Merged,2026-12-22 13:50
+TK-0109,C-007,Kumar,Chat,2026-12-23 16:50,P2,Refund request,A09,Solved,2026-12-23 17:58
+TK-0110,C-008,Nora,Email,2026-12-23 17:59,P3,Product question,,Solved,2026-12-24 09:10
+TK-0111,C-009,Daniel,Email,2026-12-24 16:30,P2,Late delivery,A11,Solved,2026-12-28 10:05
+TK-0112,C-010,Lim,Web Form,2026-12-26 10:00,P3,Product question,,Open,
+TK-0113,C-004,Siti,Chat,2026-12-24 10:00,P1,Payment failed,A13,Solved,2026-12-24 10:30
+TK-0114,C-011,Hafiz,Email,2026-12-22 08:45,P2,Damaged item,A14,Solved,2026-12-22 14:30
+TK-0115,C-012,Priya,Web Form,2026-12-22 09:40,P2,Address change,A15,Solved,2026-12-22 10:45
+TK-0116,C-013,Tan,Email,2026-12-21 16:00,P3,Product question,,Solved,2026-12-22 11:05
+TK-0117,C-005,Wei Jie,Chat,2026-12-23 11:00,P2,Late delivery,A17,Solved,2026-12-23 11:25
+TK-0118,C-014,Mira,Email,2026-12-24 17:50,P1,Payment failed,A18,Open,
+TK-0119,C-015,Ahmad,Chat,2026-12-22 09:50,P2,Late delivery,A19,Solved,2026-12-22 10:20
+TK-0120,C-016,Grace,Email,2026-12-22 09:10,P2,Damaged item,A20,Solved,2026-12-22 13:00
+TK-0121,C-017,Yusof,Email,2026-12-21 17:00,P1,Payment failed,A21,Solved,2026-12-22 10:20
+TK-0122,C-018,Hui Min,Web Form,2026-12-22 09:10,P2,Damaged item,A22,Solved,2026-12-22 11:30
+TK-0123,C-019,Sam,Email,2026-12-22 09:55,P1,Payment failed,A23,Solved,2026-12-22 10:40
+TK-0124,C-020,Zara,Chat,2026-12-22 09:58,P3,Product question,,Solved,2026-12-22 10:15
+TK-0125,C-021,Kelvin,Email,2026-12-21 15:00,P3,Product question,,Solved,2026-12-22 11:50
+TK-0126,C-022,Ravi,Email,2026-12-21 11:00,P3,Address change,A26,Solved,2026-12-22 10:55

@@ -1,0 +1,4 @@
+metric_name,basis,grouping_column,date_column,filter_direction,total_rule,note_for_reader
+Sales RM by tier,tier at order time,fact_orders[tier_at_order],order_date,Single,Total = sum of rows,升级前买的算旧等级
+Sales RM by tier (current),current tier,dim_member[current_tier],order_date,Single,Total = sum of rows,会员全部历史跟着现在的等级走
+Members who bought,distinct members,dim_drink[drink_name],order_date,Single (DISTINCTCOUNT on fact),Total is NOT sum of rows,同一人买两样只算一次

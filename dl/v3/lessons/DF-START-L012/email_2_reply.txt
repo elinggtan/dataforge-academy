@@ -1,0 +1,13 @@
+From: Hana Yusof <hana.yusof@threesisters.example>
+Subject: RE: numbers for Monday
+
+Hi,
+Good questions, thanks.
+1. Last week = Monday 14 Dec to Sunday 20 Dec 2026, Malaysia time (MYT).
+2. I need net sales in RM: completed sales minus refunds. Leave out cancelled orders.
+3. Both branches, SS2 and Bangsar, shown separately, plus a total.
+4. Please add the number of cups sold, and take refunded cups out too.
+5. A small table in Excel is fine. Please send it by 9:00 am on Monday 21 Dec.
+6. Save it in the Reports folder with a backup, so Ken can redo it next week if I am away.
+Thanks,
+Hana

@@ -1,0 +1,121 @@
+{
+ "name": "Cafe purchase approval (simulated, fictional)",
+ "trigger": "When a purchase request is added to the Requests list",
+ "rules": {
+  "auto_approve_below_rm": 500,
+  "second_approval_from_rm": 2000,
+  "level_1": {
+   "approver": "owner",
+   "backup": "co_owner"
+  },
+  "level_2": {
+   "approver": "accountant",
+   "backup": "backup_accountant"
+  },
+  "reminder_after_hours": 24,
+  "timeout_hours": 48,
+  "on_timeout": "escalate once to the backup of the same level (new 48-hour wait, new reminder at 24 hours); a reply that arrives after the timeout is ignored because the request was already escalated; if the backup does not answer within 48 hours the run ends as NO_DECISION"
+ },
+ "requests": [
+  {
+   "request_id": "PR-01",
+   "item": "Fresh milk restock",
+   "arrived": "2026-12-07T08:00:00",
+   "amount_rm": "180.00"
+  },
+  {
+   "request_id": "PR-02",
+   "item": "Coffee beans 10 kg",
+   "arrived": "2026-12-07T09:00:00",
+   "amount_rm": "500.00"
+  },
+  {
+   "request_id": "PR-03",
+   "item": "Grinder repair",
+   "arrived": "2026-12-07T10:00:00",
+   "amount_rm": "499.90"
+  },
+  {
+   "request_id": "PR-04",
+   "item": "Espresso machine service",
+   "arrived": "2026-12-07T11:00:00",
+   "amount_rm": "1999.00"
+  },
+  {
+   "request_id": "PR-05",
+   "item": "New display fridge",
+   "arrived": "2026-12-07T12:00:00",
+   "amount_rm": "2000.00"
+  },
+  {
+   "request_id": "PR-06",
+   "item": "Paper cups (bulk)",
+   "arrived": "2026-12-07T13:00:00",
+   "amount_rm": "850.00"
+  },
+  {
+   "request_id": "PR-07",
+   "item": "Renovation deposit",
+   "arrived": "2026-12-07T14:00:00",
+   "amount_rm": "6500.00"
+  },
+  {
+   "request_id": "PR-08",
+   "item": "Shop signage",
+   "arrived": "2026-12-07T15:00:00",
+   "amount_rm": "1200.00"
+  }
+ ],
+ "approval_responses": [
+  {
+   "request_id": "PR-02",
+   "approver": "owner",
+   "response": "Approve",
+   "after_hours": 2
+  },
+  {
+   "request_id": "PR-04",
+   "approver": "owner",
+   "response": "Approve",
+   "after_hours": 30
+  },
+  {
+   "request_id": "PR-05",
+   "approver": "owner",
+   "response": "Approve",
+   "after_hours": 1
+  },
+  {
+   "request_id": "PR-05",
+   "approver": "accountant",
+   "response": "Approve",
+   "after_hours": 50
+  },
+  {
+   "request_id": "PR-05",
+   "approver": "backup_accountant",
+   "response": "Approve",
+   "after_hours": 5
+  },
+  {
+   "request_id": "PR-06",
+   "approver": "owner",
+   "response": "Reject",
+   "after_hours": 3
+  },
+  {
+   "request_id": "PR-07",
+   "approver": "owner",
+   "response": "Approve",
+   "after_hours": 4
+  },
+  {
+   "request_id": "PR-07",
+   "approver": "accountant",
+   "response": "Reject",
+   "after_hours": 20
+  }
+ ],
+ "note": "after_hours counts from the moment that approver's own request was sent. All names and amounts are fictional.",
+ "simulation_ends": "2026-12-14T09:00:00"
+}

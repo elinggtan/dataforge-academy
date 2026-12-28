@@ -1,0 +1,3 @@
+Dashboard tile (copied by a colleague on 2026-12-28)
+Tickets handled last week: 103
+Source: cs_replies_export_dup.csv (row count, header not counted)

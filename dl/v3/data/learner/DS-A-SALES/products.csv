@@ -1,0 +1,13 @@
+product_id,category,product_name,unit_cost_aud,list_price_aud
+PR01,Mugs,Mug 1,9.00,16.00
+PR02,Plates,Plate 2,8.00,14.00
+PR03,Bowls,Bowl 3,8.00,14.00
+PR04,Kettles,Kettle 4,35.00,63.00
+PR05,Lamps,Lamp 5,45.00,81.00
+PR06,Rugs,Rug 6,63.00,113.00
+PR07,Mugs,Mug 7,15.00,27.00
+PR08,Plates,Plate 8,14.00,25.00
+PR09,Bowls,Bowl 9,14.00,25.00
+PR10,Kettles,Kettle 10,41.00,74.00
+PR11,Lamps,Lamp 11,51.00,92.00
+PR12,Rugs,Rug 12,69.00,124.00

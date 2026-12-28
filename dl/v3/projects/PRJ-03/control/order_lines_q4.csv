@@ -1,0 +1,5 @@
+order_id,line_no,category,line_amount_usd
+O0001,1,Apparel,100.00
+O0002,1,Apparel,50.00
+O0003,1,Footwear,200.00
+O0004,1,Footwear,80.00

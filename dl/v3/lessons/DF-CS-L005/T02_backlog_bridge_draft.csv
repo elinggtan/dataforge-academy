@@ -1,0 +1,8 @@
+line,item,draft_value,draft_note
+1,opening_backlog,18,rows in open_tickets_2026-11-29.csv
+2,new_created,30,Event Type = Created
+3,reopened,0,"not new tickets, so not counted"
+4,resolved_closed,34,"Closed + Merged, all counted as resolved"
+5,merged_duplicates,0,(already inside line 4)
+6,expected_closing,14,=18+30+0-34
+7,export_rows,21,rows in open_tickets_export_2026-12-06_1800.csv

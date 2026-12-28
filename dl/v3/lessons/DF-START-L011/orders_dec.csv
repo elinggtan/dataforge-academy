@@ -1,0 +1,23 @@
+Order ID,Order Date,Customer Name,Phone,Member No,Drink,Qty,Unit Price (RM),Amount (RM),Staff,Note
+A01,2026-12-14,Ana Lim,012-000 0101,M0101,Latte,1,8.00,8.00,Raj,
+A01,2026-12-14,Ana Lim,012-000 0101,M0101,Matcha,1,10.00,10.00,Raj,
+A02,2026-12-14,Mei Tan,013-000 0202,M0202,Matcha,1,10.00,10.00,Nora,
+A03,2026-12-14,Kumar Selvam,014-000 0303,,Americano,1,6.00,6.00,Nora,
+A04,2026-12-15,Farah Aziz,016-000 0404,M0404,Latte,2,8.00,16.00,Raj,Oat milk
+A05,2026-12-15,Ana Lim,012-000 0101,M0101,Matcha,1,10.00,10.00,Nora,
+A06,2026-12-15,Jason Lee,017-000 0606,,Latte,1,8.00,8.00,Nora,
+A07,2026-12-16,Ana Lim,012-000 0101,M0101,Matcha,1,100.00,100.00,Raj,Birthday month - WhatsApp 012-000 0101 for free cake
+A08,2026-12-16,Mei Tan,013-000 0202,M0202,Latte,1,8.00,8.00,Raj,
+A09,2026-12-16,Kumar Selvam,014-000 0303,,Americano,2,6.00,12.00,Raj,
+A09,2026-12-16,Kumar Selvam,014-000 0303,,Latte,1,8.00,8.00,Raj,
+A10,2026-12-17,Farah Aziz,016-000 0404,M0404,Matcha,1,10.00,10.00,Nora,
+A11,2026-12-17,Daniel Ong,018-000 1111,,Latte,1,8.00,8.00,Nora,
+A12,2026-12-17,Mei Tan,013-000 0202,M0202,Matcha,2,10.00,20.00,Raj,
+A13,2026-12-18,Jason Lee,017-000 0606,,Americano,1,6.00,6.00,Nora,
+A14,2026-12-18,Siti Rahman,019-000 1414,M1414,Matcha,1,10.00,10.00,Raj,Less sugar
+A15,2026-12-18,Ana Lim,012-000 0101,M0101,Matcha,2,100.00,200.00,Raj,"Lives at 12 Jalan Contoh 3, call before delivery"
+A16,2026-12-19,Daniel Ong,018-000 1111,,Latte,3,8.00,24.00,Nora,
+A17,2026-12-19,Farah Aziz,016-000 0404,M0404,Americano,1,6.00,6.00,Raj,
+A18,2026-12-19,Kumar Selvam,014-000 0303,,Matcha,1,10.00,10.00,Nora,
+A19,2026-12-20,Mei Tan,013-000 0202,M0202,Latte,1,8.00,8.00,Nora,
+A20,2026-12-20,Siti Rahman,019-000 1414,M1414,Latte,2,8.00,16.00,Raj,

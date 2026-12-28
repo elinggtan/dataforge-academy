@@ -1,0 +1,8 @@
+order_no,customer,package,boxes,price_per_box_rm,event_date
+C101,Ana,Latte Box,3,24.00,2026-05-08
+C102,Mei,Matcha Box,2,30.00,2026-05-09
+C103,Ravi,latte box ,4,24.00,2026-05-10
+C104,Siti,Mocha Box,1,27.00,2026-05-12
+C105,Ana,MATCHA BOX,5,30.00,2026-05-15
+C106,Jun,Latte Box,2,24.00,2026-05-16
+C107,Mei, Mocha box,2,27.00,2026-05-20

@@ -1,0 +1,1 @@
+Fictional trip-split data for DF-A-L010-R01#daily. trip_lines.csv: one row per payment line (who paid what). trip_share.csv: one row per trip per friend (agreed share). F05 Ken left the group after T1. Amounts are whole RM.

@@ -1,0 +1,7 @@
+table,months_available,currency,grain,notes
+sales_orders,2025-01..2026-12,local currency per country,one row per order,order time stored in UTC
+sales_order_lines,2025-01..2026-12,local currency per country,one row per order line,net amount after discount
+sales_returns,2025-01..2026-12,local currency per country,one row per returned line,refunds dated on return date
+fx_rates,2025-01..2026-12,units per USD,one row per currency per working day,no weekend rates
+customers,current snapshot,-,one row per customer,no customer group or key-account flag
+budget,2025-07..2026-12,local currency,"one row per country, cost centre, account, month","expense accounts only, no sales budget"

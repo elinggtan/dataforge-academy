@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,channel,country,product_id,quantity,unit_price,discount_pct
+0001,2026-04-01,C02,Direct,MY,P2,1,2.00,0
+0002,2026-04-01,C05,Online,MY,P1,1,1.50,0
+0003,2026-04-02,C01,Partner,SG,P4,4,25.00,0
+0004,2026-04-02,C03,Direct,MY,P6,2,0.60,0
+0005,2026-04-03,C04,Online,MY,P5,1,9.00,0
+0006,2026-04-03,C06,Partner,AU,P3,8,129.00,0
+0007,2026-04-04,C02,Direct,MY,P2,5,2.00,0
+0008,2026-04-04,C07,Online,SG,P7,3,10.00,15
+0009,2026-04-05,C08,Direct,MY,P6,1,0.90,0
+0010,2026-04-05,C03,Online,MY,P1,1,1.45,0
+0011,2026-04-06,C01,Direct,MY,P8,1,4.10,5
+0012,2026-04-06,C05,Online,AU,P6,2,0.50,0

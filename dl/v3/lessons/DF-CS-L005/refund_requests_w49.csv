@@ -1,0 +1,13 @@
+Request ID,Ticket ID,Order ID,Request Date,Requested (RM),Reason,Approval Status,Approved (RM),Approved Date
+RF-01,TK0203,W5003,2026-11-30,45.00,Item not received,Approved,45.00,2026-12-01
+RF-02,TK0204,W5007,2026-11-30,120.00,Damaged item (2 of 3 mugs),Approved,120.00,2026-12-01
+RF-03,TK0207,W5009,2026-12-01,60.00,Wrong item,Approved,60.00,2026-12-01
+RF-04,TK0209,W5011,2026-12-01,35.50,Missing drip bags,Approved,35.50,2026-12-02
+RF-05,TK0210,W5012,2026-12-02,32.00,Changed mind,Rejected,,
+RF-06,TK0214,W5014,2026-12-02,88.00,Item not received,Under Review,,
+RF-07,TK0216,W5015,2026-12-03,250.00,Damaged item,Approved,250.00,2026-12-03
+RF-08,TK0208,W5003,2026-12-01,45.00,Item not received,Approved,45.00,2026-12-02
+RF-09,TK0220,W5018,2026-12-03,28.00,Wrong flavour,Approved,28.00,2026-12-04
+RF-10,TK0222,W5020,2026-12-03,30.00,Damaged item (1 mug),Approved,30.00,2026-12-03
+RF-11,TK0222,W5020,2026-12-04,20.00,Late delivery goodwill,Approved,20.00,2026-12-04
+RF-12,TK0224,W5021,2026-12-04,15.00,Expired product,Approved,15.00,2026-12-04

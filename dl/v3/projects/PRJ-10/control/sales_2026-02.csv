@@ -1,0 +1,4 @@
+order_date,region,customer_id,units,net_sales_usd
+2026-02-03,N,C1,1,120.00
+2026-02-04,N,C3,2,80.00
+2026-02-05,S,C3,4,260.00

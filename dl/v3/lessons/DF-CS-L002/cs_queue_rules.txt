@@ -1,0 +1,16 @@
+Queue rules for the 10:00 huddle (FICTIONAL practice rules)
+排队规则（虚构练习规则）。Snapshot time / 快照时间: 2026-12-22 10:00 (MYT)
+
+Rule 1  Only rows with Waiting On = Agent are in the queue.
+        只排 Waiting On = Agent（等我们回）的单；Waiting On = Customer（等客户回）的不排。
+Rule 2  If Priority or Created At is blank, do NOT guess. Put the ticket on the To Check list.
+        Priority 或 Created At 空白时不要猜，放进 To Check（待查）清单。
+Rule 3  Due soon first: Promised By <= 11:00 (snapshot + 60 minutes), including promises already missed.
+        Sort these by Promised By, earliest first.
+        先排「承诺快到期」：Promised By <= 11:00（快照后 60 分钟内，已经过期的也算），按 Promised By 早到晚。
+Rule 4  Everyone else: P1 before P2 before P3.
+        其余按 Priority：P1 → P2 → P3。
+Rule 5  Same priority: longer wait first. Wait (min) = snapshot time - Created At, in clock minutes.
+        同一 Priority：等得越久越前面。Wait（分钟）= 快照时间 - Created At，按钟表分钟算（本课简化）。
+Rule 6  Still tied: smaller Ticket ID first.
+        还是平手：Ticket ID 小的在前。

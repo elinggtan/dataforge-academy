@@ -1,0 +1,9 @@
+line_id,order_id,order_date,branch,customer,drink,amount_text,rating_text
+L01,A01,2026-01-05,PJ,Ana,Latte,8,5
+L02,A01,2026-01-05,PJ,Ana,Matcha,10,5
+L03,A02,2026-01-05,NA,Mei,Matcha,10,-
+L04,A03,05/01/2026,KL,Ravi,Latte,8,0
+L05,A04,,PJ,Siti,Matcha,N/A,4
+L06,A05,2026-01-06,KL,Ken,Latte,,NULL
+L07,A06,0000-00-00,NA,Lina,Matcha,10,  
+L08,A07,2026/01/06,PJ,Ana,Latte,8,n/a

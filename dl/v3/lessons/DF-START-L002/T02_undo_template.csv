@@ -1,0 +1,7 @@
+metric,value
+total_before,
+total_after_delete_row6,
+total_after_D4_zero,
+total_after_one_undo,
+undo_presses_to_restore_all,
+total_after_restore,

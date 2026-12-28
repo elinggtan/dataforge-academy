@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,order_total_rm,payment_method
+LB-900001,C-90001,2026-11-01,200.00,Card
+LB-900002,C-90002,2026-11-02,150.00,Online banking
+LB-900003,C-90003,2026-11-03,80.00,E-wallet
+LB-900004,C-90004,2026-11-04,300.00,Card
+LB-900005,C-90005,2026-11-05,60.00,Online banking

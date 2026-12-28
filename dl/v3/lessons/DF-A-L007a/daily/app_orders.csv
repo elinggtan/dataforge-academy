@@ -1,0 +1,9 @@
+OrderID,Customer,Drink,Amount,Timestamp
+O1,Ana,Latte,8,2026-07-01 23:59:59
+O2,Ana,Matcha,10,2026-07-02 00:00:00
+O3,Mei,Matcha,10,2026-07-29 21:15:00
+O4,Ben,Latte,8,2026-08-13 08:05:00
+O5,Mei,Latte,8,2026-09-09 23:30:00
+O6,Ana,Matcha,10,2026-09-10 00:00:00
+O7,Ben,Matcha,10,2026-06-17 22:00:00
+O8,Mei,Latte,8,2026-07-15 23:59:00
