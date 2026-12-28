@@ -170,7 +170,7 @@
       }).catch(function (e) { say("载入失败：" + e.message); });
     };
     el.querySelector("#pyrun").onclick = function () {
-      out.textContent = "";
+      out.textContent = "正在准备 Python，好了就会运行…";
       getPy(say).then(prepare).then(function (py) {
         say("运行中…");
         var buf = [];

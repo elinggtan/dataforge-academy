@@ -95,7 +95,7 @@ L("C-L011",
 // ---- Python ----
 const py = (o) => Object.assign({ k: "py" }, o);
 L("D-L001",
-  { k: "trace", code: ["price = 8", "cups = 2", "print(price * cups)"], data: { price: 8, cups: 2 }, run: d => [{ line: 0, vars: { price: d.price }, say: "记住一个数字，取名 price。" }, { line: 1, vars: { price: d.price, cups: d.cups }, say: "再记一个，取名 cups。" }, { line: 2, vars: { price: d.price, cups: d.cups, "屏幕显示": d.price * d.cups }, say: "拿出两个数字相乘，显示在屏幕上。" }], quiz: { v: "屏幕显示", q: "屏幕会显示多少？", miss: "price 乘 cups。" }, ask: "让电脑算两杯 Latte 多少钱。", do: "一行一行走。也可以改上面的数字再走一次。", ok: "取名字的东西叫 {Variable}。" },
+  { k: "trace", code: ["price = 8", "cups = 2", "print(price * cups)"], codeOf: d => ["price = " + d.price, "cups = " + d.cups, "print(price * cups)"], data: { price: 8, cups: 2 }, run: d => [{ line: 0, vars: { price: d.price }, say: "记住一个数字，取名 price。" }, { line: 1, vars: { price: d.price, cups: d.cups }, say: "再记一个，取名 cups。" }, { line: 2, vars: { price: d.price, cups: d.cups, "屏幕显示": d.price * d.cups }, say: "拿出两个数字相乘，显示在屏幕上。" }], quiz: { v: "屏幕显示", q: "屏幕会显示多少？", miss: "price 乘 cups。" }, ask: "让电脑算两杯 Latte 多少钱。", do: "一行一行走。也可以改上面的数字再走一次。", ok: "取名字的东西叫 {Variable}。" },
   py({ ask: "换你写。三杯 Matcha 多少钱？", do: "Matcha 一杯 RM10。用 price 和 cups 两个名字，把答案显示出来。", start: "price = 10\n", ref: "price = 10\ncups = 3\nprint(price * cups)", miss: "显示的内容要是 30。乘号是 *，用 print( ) 显示。", hint: "写三行。price、cups，再 print(price * cups)。", ok: "这是你真的在执行的 {Python}。" }));
 L("D-L001a",
   { k: "num", t: [["项目", "折后"], ["Latte", 7.125], ["Matcha", 9.125]], ask: "先各自留两位小数再加，是多少？", do: "0.005 要进位。每行先变成两位小数。", unit: "RM", ans: 16.26, tol: .001, chk: "=ROUND(B2,2)+ROUND(B3,2)", near: { 16.25: "你先加再取两位了。题目要每行先取。" }, ok: "16.26。先加再取是 16.25。差一分钱，所以规则要先讲好。" },
