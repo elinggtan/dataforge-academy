@@ -26,7 +26,7 @@
       }
       if (/[“”‘’，（）；：＝]/.test(c)) throw new SyntaxErr("fullwidth");
       if ((m = /^(?:'([^']+)'|([A-Za-z_\u4e00-\u9fff][A-Za-z0-9_.\u4e00-\u9fff]*))!(?=\$?[A-Za-z])/.exec(rest))) { out.push({ t: "sh", v: m[1] || m[2], s: i, e: i + m[0].length }); i += m[0].length; continue; }
-      if ((m = /^([A-Za-z_][A-Za-z0-9_.]*)?\[(?:\[?(#All|#Data|#Headers|#Totals)\]?,\s*)?(@)?\[?([^\[\]@#]*)\]?\]/.exec(rest)) && (m[1] || m[3])) { out.push({ t: "tb", tb: m[1] || "", at: !!m[3], part: m[2] || "", v: m[4], s: i, e: i + m[0].length }); i += m[0].length; continue; }
+      if ((m = /^([A-Za-z_][A-Za-z0-9_.]*)?\[(?:\[?(#All|#Data|#Headers|#Totals)\]?,\s*)?(@)?\[?([^\[\]@#]*)\]?\]/.exec(rest)) && (m[1] || m[3])) { if (m[3] && !/@\[/.test(m[0]) && /[^A-Za-z0-9.\u4e00-\u9fff]/.test(m[4])) throw new SyntaxErr("bracket " + m[4]); out.push({ t: "tb", tb: m[1] || "", at: !!m[3], part: m[2] || "", v: m[4], s: i, e: i + m[0].length }); i += m[0].length; continue; }
       if ((m = /^(\$?)([A-Za-z]{1,3}):(\$?)([A-Za-z]{1,3})(?![A-Za-z0-9_.(])/.exec(rest))) { out.push({ t: "cols", c1: colNum(m[2]), c2: colNum(m[4]), a1: !!m[1], a2: !!m[3], s: i, e: i + m[0].length }); i += m[0].length; continue; }
       if ((m = /^#(?![A-Z])/.exec(rest)) && out.length && out[out.length - 1].t === "ref") { out[out.length - 1].sp = 1; i++; continue; }
       if ((m = REFRE.exec(rest))) { out.push({ t: "ref", v: m[0], ac: !!m[1], c: colNum(m[2]), ar: !!m[3], r: +m[4], s: i, e: i + m[0].length }); i += m[0].length; continue; }
@@ -88,7 +88,7 @@
 
   // ---------- helpers ----------
   const serial = (y, m, d) => Math.round((Date.UTC(y, m - 1, d) - Date.UTC(1899, 11, 30)) / 864e5);
-  const fromSerial = n => new Date(Date.UTC(1899, 11, 30) + Math.floor(n) * 864e5);
+  const fromSerial = n => new Date(Date.UTC(1899, 11, 30) + (Math.floor(n) + (n >= 1 && n < 60 ? 1 : 0)) * 864e5);
   const r10 = x => Number(x.toPrecision(15));
   function num(v) {
     if (isErr(v)) return v; if (v == null) return 0; if (typeof v === "number") return v; if (typeof v === "boolean") return v ? 1 : 0;
@@ -96,6 +96,7 @@
     const s = String(v).trim(); let m;
     if (s === "") return VAL;
     if ((m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(s))) return serial(+m[1], +m[2], +m[3]);
+    if ((m = /^(?:(\d{4})-(\d{1,2})-(\d{1,2})[ T]+)?(\d{1,2}):([0-5]\d)(?::([0-5]\d))?$/.exec(s)) && +m[4] < 24) return (m[1] ? serial(+m[1], +m[2], +m[3]) : 0) + (+m[4] * 3600 + +m[5] * 60 + +(m[6] || 0)) / 86400;
     if (/^[-+]?(\d{1,3}(,\d{3})+|\d+)?(\.\d+)?(e[-+]?\d+)?%?$/i.test(s) && /\d/.test(s)) { const pc = s.endsWith("%"); const n = Number(s.replace(/[,%]/g, "")); return pc ? n / 100 : n; }
     return VAL;
   }
@@ -144,7 +145,12 @@
   const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], DOW = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   function text(v, f) {
     if (typeof v === "string") { const n = num(v); if (isErr(n)) return v; v = n; }
-    if (/[ymd]/i.test(f) && !/[0#]/.test(f)) { const d = fromSerial(v); return f.replace(/yyyy|yy|mmmm|mmm|mm|m|dddd|ddd|dd|d/gi, k => { k = k.toLowerCase(); const Y = d.getUTCFullYear(), M = d.getUTCMonth(), D = d.getUTCDate(); return k === "yyyy" ? Y : k === "yy" ? String(Y).slice(2) : k === "mmmm" ? d.toLocaleString("en", { month: "long", timeZone: "UTC" }) : k === "mmm" ? MON[M] : k === "mm" ? String(M + 1).padStart(2, "0") : k === "m" ? M + 1 : k === "dddd" ? DOW[d.getUTCDay()] : k === "ddd" ? DOW[d.getUTCDay()].slice(0, 3) : k === "dd" ? String(D).padStart(2, "0") : D; }); }
+    if (/[ymdhs]/i.test(f.replace(/"[^"]*"/g, "")) && !/[0#]/.test(f)) {
+      let sec = Math.round((v - Math.floor(v)) * 86400), day = Math.floor(v); if (sec === 86400) { sec = 0; day++; }
+      const d = fromSerial(day), Y = day ? d.getUTCFullYear() : 1900, M = day ? d.getUTCMonth() : 0, D = day ? d.getUTCDate() : 0, p2 = n => String(n).padStart(2, "0"), ap = /am\/pm/i.test(f), h = Math.floor(sec / 3600), H = ap ? h % 12 || 12 : h, mi = Math.floor(sec / 60) % 60, T = f.match(/"[^"]*"|\[h+\]|am\/pm|yyyy|yy|mmmm|mmm|mm|m|dddd|ddd|dd|d|hh|h|ss|s|[^]/gi), clock = k => /^(\[h+\]|h+|s+|m+|[yd]+)$/i.test(k);
+      return T.map((k0, n) => { const k = k0.toLowerCase(); if (k[0] === '"') return k0.slice(1, -1); if (k === "mm" || k === "m") { const b = T.slice(0, n).reverse().find(clock), a = T.slice(n + 1).find(clock); if (b && /h/i.test(b) || a && /^s/i.test(a)) return k === "mm" ? p2(mi) : mi; }
+        return k === "yyyy" ? Y : k === "yy" ? String(Y).slice(2) : k === "mmmm" ? d.toLocaleString("en", { month: "long", timeZone: "UTC" }) : k === "mmm" ? MON[M] : k === "mm" ? p2(M + 1) : k === "m" ? M + 1 : k === "dddd" ? DOW[d.getUTCDay()] : k === "ddd" ? DOW[d.getUTCDay()].slice(0, 3) : k === "dd" ? p2(D) : k === "d" ? D : k === "hh" ? p2(H) : k === "h" ? H : k === "ss" ? p2(sec % 60) : k === "s" ? sec % 60 : k[0] === "[" ? day * 24 + h : k === "am/pm" ? (h < 12 ? "AM" : "PM") : k0; }).join("");
+    }
     const m = /^([^0#]*)([#,0]+)(?:\.(0+))?(%?)(.*)$/.exec(f); if (!m) throw new Unsupported('TEXT "' + f + '"');
     const x = round(Math.abs(v) * (m[4] ? 100 : 1), (m[3] || "").length); let [a, b] = x.toFixed((m[3] || "").length).split(".");
     a = a.padStart((m[2].match(/0/g) || []).length, "0"); if (m[2].includes(",")) a = a.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
@@ -176,7 +182,7 @@
     CORREL: [2, 2, (a, b) => { a = flat(a); b = flat(b); const n = a.length, ma = a.reduce((x, y) => x + y, 0) / n, mb = b.reduce((x, y) => x + y, 0) / n; let s = 0, sa = 0, sb = 0; a.forEach((x, i) => { s += (x - ma) * (b[i] - mb); sa += (x - ma) ** 2; sb += (b[i] - mb) ** 2; }); return sa && sb ? r10(s / Math.sqrt(sa * sb)) : DIV0; }],
     LARGE: [2, 2, (a, k) => { a = flat(a).filter(x => typeof x === "number").sort((x, y) => y - x); return a[num(k) - 1] ?? NUM; }], SMALL: [2, 2, (a, k) => { a = flat(a).filter(x => typeof x === "number").sort((x, y) => x - y); return a[num(k) - 1] ?? NUM; }],
     SUMPRODUCT: [1, 20, (...v) => { let a = v[0]; for (let i = 1; i < v.length; i++) a = map2(a, v[i], (x, y) => isErr(x) ? x : isErr(y) ? y : (typeof x === "number" ? x : 0) * (typeof y === "number" ? y : 0)); let s = 0; for (const x of flat(a)) { if (isErr(x)) return x; if (typeof x === "number") s += x; } return r10(s); }],
-    COUNTIF: [2, 2, (r, c) => flat(r).filter(criteria(c)).length], COUNTIFS: [2, 40, (...a) => { const k = condIdx(a, 0); return isErr(k) ? k : k.filter(Boolean).length; }],
+    COUNTIF: [2, 2, (r, c) => isErr(r) ? r : flat(r).filter(criteria(c)).length], COUNTIFS: [2, 40, (...a) => { const e = a.find((x, i) => i % 2 === 0 && isErr(x)); if (e) return e; const k = condIdx(a, 0); return isErr(k) ? k : k.filter(Boolean).length; }],
     SUMIF: [2, 3, (r, c, s) => { const k = flat(r).map(criteria(c)), v = flat(s === undefined ? r : s); let t = 0; for (let i = 0; i < k.length; i++) if (k[i]) { if (isErr(v[i])) return v[i]; if (typeof v[i] === "number") t += v[i]; } return r10(t); }],
     SUMIFS: [3, 41, (s, ...a) => cagg(s, a, x => x.reduce((p, q) => p + q, 0))], AVERAGEIF: [2, 3, (r, c, s) => cagg(s === undefined ? r : s, [r, c], x => x.length ? x.reduce((p, q) => p + q, 0) / x.length : DIV0)],
     AVERAGEIFS: [3, 41, (s, ...a) => cagg(s, a, x => x.length ? x.reduce((p, q) => p + q, 0) / x.length : DIV0)], MINIFS: [3, 41, (s, ...a) => cagg(s, a, x => x.length ? Math.min(...x) : 0)], MAXIFS: [3, 41, (s, ...a) => cagg(s, a, x => x.length ? Math.max(...x) : 0)],
@@ -185,9 +191,11 @@
     REPT: [2, 2, (s, n) => str(s).repeat(Math.max(0, num(n)))], NUMBERVALUE: [1, 3, s => { const v = num(String(str(s)).replace(/\s+/g, "")); return v; }], UNICHAR: [1, 1, N(n => String.fromCodePoint(n))], UNICODE: [1, 1, S(s => s ? s.codePointAt(0) : VAL)], CODE: [1, 1, S(s => s ? s.codePointAt(0) : VAL)], TIME: [3, 3, N((h, m, x) => (h * 3600 + m * 60 + x) / 86400 % 1)], REPLACE: [4, 4, (s, a, n, t) => { s = str(s); return s.slice(0, num(a) - 1) + str(t) + s.slice(num(a) - 1 + num(n)); }], CHOOSE: [2, 30, (i, ...v) => v[num(i) - 1] ?? VAL], CHOOSECOLS: [2, 30, (a, ...c) => a.map(r => c.map(j => num(j) > 0 ? r[num(j) - 1] : r[r.length + num(j)]))], ISOWEEKNUM: [1, 1, N(n => { const d = fromSerial(n), t = new Date(d); t.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7)); return Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7); })], MODE: [1, 30, (...a) => mode(a)], "MODE.SNGL": [1, 30, (...a) => mode(a)], "STDEV.S": [1, 30, (...a) => stdev(a, 1)], STDEV: [1, 30, (...a) => stdev(a, 1)], "STDEV.P": [1, 30, (...a) => stdev(a, 0)], "QUARTILE.INC": [2, 2, (a, q) => pctl(a, num(q) / 4)], "PERCENTILE.INC": [2, 2, (a, q) => pctl(a, num(q))], "RANK.EQ": [2, 3, (x, a, o) => rankOf(x, a, o)], RANK: [2, 3, (x, a, o) => rankOf(x, a, o)],
     ABS: [1, 1, a => map1(a, N(Math.abs))], ROUND: [2, 2, (a, d) => map1(a, v => N((x, y) => round(x, y))(v, d))], ROUNDUP: [2, 2, N((x, d) => round(x, d, "up"))], ROUNDDOWN: [2, 2, N((x, d) => round(x, d, "down"))], INT: [1, 1, a => map1(a, N(Math.floor))], MOD: [2, 2, N((a, b) => b === 0 ? DIV0 : a - b * Math.floor(a / b))], SQRT: [1, 1, N(a => a < 0 ? NUM : Math.sqrt(a))],
     LEN: [1, 1, S(s => s.length)], TRIM: [1, 1, S(s => s.replace(/ +/g, " ").replace(/^ | $/g, ""))], CLEAN: [1, 1, S(s => s.replace(/[\x00-\x1f]/g, ""))], UPPER: [1, 1, S(s => s.toUpperCase())], LOWER: [1, 1, S(s => s.toLowerCase())], PROPER: [1, 1, S(s => s.toLowerCase().replace(/(^|[^a-z])([a-z])/g, (m, a, b) => a + b.toUpperCase()))],
-    LEFT: [1, 2, (a, n) => S(s => s.slice(0, n === undefined ? 1 : num(n)))(a)], RIGHT: [1, 2, (a, n) => S(s => { const k = n === undefined ? 1 : num(n); return k ? s.slice(-k) : ""; })(a)], MID: [3, 3, (a, s, n) => S(t => t.substr(num(s) - 1, num(n)))(a)],
+    LEFT: [1, 2, (a, n) => S(s => { const k = n === undefined ? 1 : num(n); return isErr(k) ? k : k < 0 ? VAL : s.slice(0, k); })(a)], RIGHT: [1, 2, (a, n) => S(s => { const k = n === undefined ? 1 : num(n); return isErr(k) ? k : k < 0 ? VAL : k ? s.slice(-k) : ""; })(a)], MID: [3, 3, (a, s, n) => S(t => t.substr(num(s) - 1, num(n)))(a)],
     FIND: [2, 3, (f, t, s) => { const i = str(t).indexOf(str(f), (s === undefined ? 1 : num(s)) - 1); return i < 0 ? VAL : i + 1; }], SEARCH: [2, 3, (f, t, s) => { const i = str(t).toLowerCase().indexOf(str(f).toLowerCase(), (s === undefined ? 1 : num(s)) - 1); return i < 0 ? VAL : i + 1; }],
     SUBSTITUTE: [3, 4, (a, f, t, n) => S(s => { f = str(f); t = str(t); if (!f) return s; if (n === undefined) return s.split(f).join(t); let i = -1; for (let k = 0; k < num(n); k++) { i = s.indexOf(f, i + 1); if (i < 0) return s; } return s.slice(0, i) + t + s.slice(i + f.length); })(a)],
+    ...(() => { const rk = avg => [2, 3, (x, r, o) => { const v = num(x), L = flat(r).filter(y => typeof y === "number"); if (isErr(v)) return v; if (!L.includes(v)) return NA; const up = o !== undefined && num(o) !== 0, before = L.filter(y => up ? y < v : y > v).length, same = L.filter(y => y === v).length; return before + 1 + (avg ? (same - 1) / 2 : 0); }]; return { "RANK.AVG": rk(true) }; })(),
+    DATEVALUE: [1, 1, a => map1(a, v => { if (typeof v !== "string") return isErr(v) ? v : VAL; const n = num(v); return isErr(n) ? n : n < 1 ? 0 : Math.floor(n); })], TIMEVALUE: [1, 1, a => map1(a, v => { if (typeof v !== "string") return isErr(v) ? v : VAL; const n = num(v); return isErr(n) ? n : n % 1; })],
     VALUE: [1, 1, a => map1(a, v => num(v))], TEXT: [2, 2, (a, f) => map1(a, v => isErr(v) ? v : text(v == null ? 0 : v, str(f)))], CHAR: [1, 1, N(n => String.fromCharCode(n))], EXACT: [2, 2, (a, b) => str(a) === str(b)],
     CONCAT: [1, 40, (...a) => { let s = ""; for (const v of flat(a.map(flat))) { if (isErr(v)) return v; s += str(v); } return s; }], TEXTJOIN: [3, 40, (d, ig, ...a) => { const l = flat(a.map(flat)); const e = l.find(isErr); return e || l.map(str).filter(x => !bool(ig) || x !== "").join(str(d)); }],
     TEXTBEFORE: [2, 2, (a, d) => { const s = str(a), i = s.indexOf(str(d)); return i < 0 ? NA : s.slice(0, i); }], TEXTAFTER: [2, 2, (a, d) => { const s = str(a), i = s.indexOf(str(d)); return i < 0 ? NA : s.slice(i + str(d).length); }],
@@ -240,7 +248,7 @@
       }
     }
   }
-  const KNOWN = new Set("GETPIVOTDATA OFFSET INDIRECT REDUCE LAMBDA MAP BYROW PMT NPV IRR FORECAST TREND RAND RANDBETWEEN TODAY NOW TIMEVALUE DATEVALUE CELL HLOOKUP LOOKUP TEXTSPLIT WORKDAY PIVOTBY GROUPBY VAR.S Z.TEST T.TEST CONFIDENCE.NORM AVERAGEA HYPERLINK DROP DATEDIF AGGREGATE CONCATENATE".split(" "));
+  const KNOWN = new Set("GETPIVOTDATA OFFSET INDIRECT REDUCE LAMBDA MAP BYROW PMT NPV IRR FORECAST TREND RAND RANDBETWEEN TODAY NOW CELL HLOOKUP LOOKUP TEXTSPLIT WORKDAY PIVOTBY GROUPBY VAR.S Z.TEST T.TEST CONFIDENCE.NORM AVERAGEA HYPERLINK DROP DATEDIF AGGREGATE CONCATENATE".split(" "));
 
   // ---------- a sheet ----------
   class Sheet {

@@ -32,3 +32,5 @@
 .fset .file{border-bottom:1px solid #f1e6dc;padding:5px 0}.fdir{border:1px solid var(--line);border-radius:14px;padding:6px 16px 10px;margin:10px 0;background:#fff}.fdir p{margin:.4em 0}.fset>.soft{margin-top:10px}
 .cols td{white-space:normal;min-width:8em}
 .ck b,.ck span{min-width:0;overflow-wrap:anywhere}
+
+#steps .opts, #steps .opts button, #steps .act-pick, #steps .step {min-width:0;max-width:100%;overflow-wrap:anywhere;white-space:normal}

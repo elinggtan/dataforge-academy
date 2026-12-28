@@ -26,16 +26,18 @@ V.project = async id => {
   <section class="panel"><h2>2. 拿资料</h2>${D.files(x.files, id)}${x.control.length ? D.fold("先用很小的一份试做", `<p>这份很小，也没有坏资料。先在这里试你的做法，对了再碰正式资料。</p>${D.files(x.control, id + "-control")}${x.controlText ? `<p>${D.fmt(x.controlText)}</p>` : ""}`) : x.controlText ? D.fold("先用很小的一份试做", `<p>${D.fmt(x.controlText)}</p>`) : ""}</section>
   <section class="panel"><h2>3. 要交什么</h2>${x.deliverables.map(f => D.fold(`<code>${esc(clean(f.file))}</code>${need(f) ? "" : " <small>可以不交</small>"}`, colsOf(f) + (f.acceptFormat ? `<p>${D.fmt(f.acceptFormat)}</p>` : ""))).join("")}${x.codes.length ? D.fold("问题代码是什么意思", `<ul>${x.codes.map(c => `<li><code>${esc(c.code)}</code> ${D.fmt(c.zh)}</li>`).join("")}</ul>`) : ""}</section>
   <section class="panel"><h2>4. 一步一步做</h2>${x.fold ? D.fold("先自己试。卡住了再打开步骤", steps(x.steps, "")) : steps(x.steps, "")}${x.sim ? `<p class="small">${D.fmt(x.sim)}</p>` : ""}</section>
-  <section class="panel"><h2>5. 交作业</h2><p>表格交上来，网站逐格核对。行的顺序不一样没关系。</p>${csvs.map(f => slot(f, "")).join("")}
+  <section class="panel"><h2>5. 交作业</h2><p class="tipb" id="reffix" hidden>这个项目以前的评分资料放错了，用了小样本来核对。现在修好了。你写的内容和重测都还在，三个主要表格请再交一次。</p><p>表格交上来，网站逐格核对。行的顺序不一样没关系。</p>${csvs.map(f => slot(f, "")).join("")}
     ${texts.map(f => `<label for="tx-${esc(clean(f.file))}"><code>${esc(clean(f.file))}</code> 写在这里</label><textarea id="tx-${esc(clean(f.file))}" data-tx="${esc(clean(f.file))}">${esc((get().text || {})[clean(f.file)] || "")}</textarea>`).join("")}
     ${get().notes ? `<label for="pn">以前的笔记</label><textarea id="pn">${esc(get().notes)}</textarea>` : ""}<h3>交出去以前，自己看一遍</h3><ul class="plain">${x.checks.map((c, i) => `<li><label class="ck"><input type="checkbox" data-st="c${i}"> <span>${D.fmt(c)}</span></label></li>`).join("")}</ul>
     <button type="button" class="go" id="sub">交了，看讲评</button><p id="subm" role="status"></p></section>
   <div id="after"></div>`;
   $$(".brief[data-md]").forEach(b => { D.md(b.dataset.md, b, false); b.removeAttribute("data-md"); });
+  // these two were once marked against the small control sample: hand-ins from then are kept, but the main tables are asked for again
+  const fixed = /^PRJ-CS-0[12]$/.test(id) && (() => { const s = D.S.projects[id]; if (!s || s.refFix) return s && s.refFix === 2; const was = must.filter(n => (s.files || {})[n]); s.refFix = was.length ? 2 : 1; was.forEach(n => { (s.oldFiles = s.oldFiles || {})[n] = s.files[n]; delete s.files[n]; }); if (was.length && ["done", "followed"].includes(s.status)) s.status = "doing"; D.save(); return was.length > 0; })();
   const okAll = pre => { const f = get().files || {}; return must.length > 0 && must.every(n => (f[pre + n] || {}).ok); };
   const settle = () => { const s = S(), was = s.status; if (okAll("V2/")) s.status = "variant"; else if (okAll("") && s.self) s.status = !s.sub || must.every(n => s.files[n].ts <= s.sub) ? "done" : "followed"; else if (!["done", "variant"].includes(s.status)) s.status = "doing"; s.u = Date.now(); D.save(); draw(); if (was !== s.status && s.status !== "doing") D.toast(PST[s.status][0]); };
   const draw = () => { const q = PST[get().status || ""], e = $("#pstat"); if (e) { e.textContent = q[0]; e.className = "tag " + q[1]; } };
-  draw();
+  draw(); if (fixed) $("#reffix").hidden = false;
   const ticks = root => $$("[data-st]", root).forEach(c => { if (c.dataset.on) return; c.dataset.on = 1; c.checked = !!((get().steps || {})[c.dataset.st]); c.onchange = () => { const s = S(); (s.steps = s.steps || {})[c.dataset.st] = c.checked ? 1 : 0; if (!s.status) s.status = "doing"; s.u = Date.now(); D.save(); draw(); }; });
   const slots = root => $$(".slot", root).forEach(b => {
     if (b.dataset.on) return; b.dataset.on = 1; const name = b.dataset.f, res = $(".res", b), mark = () => { const f = (get().files || {})[name]; $(".sr1", b).innerHTML = f ? f.ok ? '<span class="tag ok">对了</span>' : '<span class="tag half">还没对</span>' : ""; }; mark();

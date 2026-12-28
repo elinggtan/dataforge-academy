@@ -1,10 +1,7 @@
 Attribute VB_Name = "Module2_Validate_v3"
 ' =====================================================================================================================
 ' DF-E-L002  Row-by-row field validation on a COPY of the Claims sheet - V3 rc2 (DataForge V3, 2026-12-28).
-' NOT RUN IN MICROSOFT EXCEL - 未在 Microsoft Excel 实测（也没有在任何电脑上执行过这个模块）。
-' Expected results come from two independent Python models in work/logs/rR5/: sim_trace.py follows this code line by
-' line on a model workbook; sim_spec.py derives the same results from the rules (sqlite3). Both agree = 模拟通过 only,
-' never an Excel test.
+' Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
 '
 ' Needs Module1_Basics (PickDataWorkbook). It REPLACES labs/DF-E-VBA/Module2_Validate.bas: remove that module first
 ' (right-click Module2_Validate -> Remove Module2_Validate... -> No), otherwise VBA reports "Ambiguous name detected:

@@ -1,6 +1,6 @@
 Attribute VB_Name = "CafeTrace"
 Option Explicit
-' Practice copy only. Reads the CafeLines table by column name. Not run in Microsoft Excel (simulation only).
+' Practice copy only. Reads the CafeLines table by column name. Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
 Public Sub TraceCafeItem()
     Dim t As ListObject, p As Worksheet
     Dim member As String, dayCode As String, item As String

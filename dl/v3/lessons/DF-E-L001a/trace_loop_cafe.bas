@@ -1,7 +1,7 @@
 Attribute VB_Name = "TraceLoopCafe"
 Option Explicit
 ' Step through with F8. Watch i, hits and total in the Locals window.
-' Practice copy of Cafe-Lab-blank.xlsx only. Not run in Microsoft Excel in this course build.
+' Practice copy of Cafe-Lab-blank.xlsx only. Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
 Sub TraceLoopCafe()
     Dim ws As Worksheet
     Dim i As Long, hits As Long

@@ -30,3 +30,4 @@ details>summary{cursor:pointer;font-weight:600;padding:8px 0;min-height:42px}.fb
 @media print{.top,.pn,.row,button{display:none}}
 .go .zh,.fbtn .zh,button[aria-pressed=true] .zh{color:inherit;opacity:.92}
 .rhead[hidden]{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

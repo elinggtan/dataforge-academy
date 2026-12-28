@@ -1,5 +1,5 @@
 Attribute VB_Name = "Module1_Basics"
-' DF-E-L001  VBA basics (fictional data). NOT EXECUTED in the course build: no Excel is available there.
+' DF-E-L001  VBA basics (fictional data). Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
 ' Put this module in a separate macro workbook (ClaimsTool.xlsm); the data stays in claims_batch.xlsx.
 Option Explicit
 

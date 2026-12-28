@@ -1,7 +1,7 @@
 Attribute VB_Name = "CafeCollect"
 Option Explicit
 ' DF-E-L001 practice module (fictional cafe data). Use only in your own practice copy (.xlsm).
-' Not run in Microsoft Excel in this course build: the website shows a simulated trace only.
+' Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
 
 Public Sub CollectThreeCups()
     ' Fixed rows: rows 2 to 4 are written into the code

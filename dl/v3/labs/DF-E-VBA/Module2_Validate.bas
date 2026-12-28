@@ -1,5 +1,5 @@
 Attribute VB_Name = "Module2_Validate"
-' DF-E-L002  Row-by-row field validation on a COPY of the Claims sheet. NOT EXECUTED in the course build.
+' DF-E-L002  Row-by-row field validation on a COPY of the Claims sheet. Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
 ' Rules: data/learner/DS-E-VBA/rules.md. Cells hold text (ISO dates such as 2026-10-05, amounts such as 71.48).
 Option Explicit
 

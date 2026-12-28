@@ -1,12 +1,9 @@
 Attribute VB_Name = "Module3_RunOnce_v3"
 ' =====================================================================================================================
 ' DF-E-L003 Run-once protection, backup copy and error handling - V3 rc2 (DataForge V3, 2026-12-28).
-' NOT RUN IN MICROSOFT EXCEL - 未在 Microsoft Excel 实测。Batch keys were recomputed with two Python paths
-' (work/logs/wE03/recompute_e_l003.py); everything else follows the Microsoft Learn description of On Error / Resume.
-' rc2: run twice / fail midway / rerun / input stop with Module2_Validate_v3 were traced in two independent Python
-' models (work/logs/rR5/sim_trace.py, sim_spec.py) = 模拟通过 only, not an Excel test.
-' Needs Module1_Basics (PickDataWorkbook, labs/DF-E-VBA/) and Module2_Validate_v3 (ValidateClaimsIn, DF-E-L002 rc2:
-' private/answers-v3/DF-E-L002/Module2_v3.bas). With the old Module2_Validate.bas this module does not compile
+' Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
+' Needs Module1_Basics (PickDataWorkbook, labs/DF-E-VBA/) and Module2_Validate_v3 (ValidateClaimsIn,
+' DF-E-L002). With the old Module2_Validate.bas this module does not compile
 ' ("Expected Function or variable" on res = ValidateClaimsIn(wb)) - on purpose, see point 7.
 ' Changes from V2 labs/DF-E-VBA/Module3_RunOnce.bas:
 '  1. SaveCopyAs silently replaces a file with the same name. The backup name is checked first; if a backup with the

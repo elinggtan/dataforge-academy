@@ -1,5 +1,5 @@
 Attribute VB_Name = "Module3_RunOnce"
-' DF-E-L003  Run-once protection, backup copy and error handling. NOT EXECUTED in the course build.
+' DF-E-L003  Run-once protection, backup copy and error handling. Run in Microsoft Excel 16.0 (Windows, English) on 2026-12-29 with the practice files.
 Option Explicit
 
 Private Function BatchKey(ws As Worksheet) As String

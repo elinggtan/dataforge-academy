@@ -1,0 +1,20 @@
+/* Compares what a learner's code gave with what the step asks for: tables by fingerprint, printed text by pieces that must stand together. */
+(function (root) {
+"use strict";
+const cell = v => { if (v === null || v === undefined) return "\u2205"; if (typeof v === "number" || (typeof v === "string" && /^-?(0|[1-9]\d*)(\.\d+)?$/.test(v.trim()))) { const n = Math.round(Number(v) * 1e4) / 1e4; return "n" + (Object.is(n, -0) ? 0 : n); } return "t" + v; };
+const hash = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); } a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909); return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36); };
+const S = "\u0001", col = (rows, i, o) => { const c = rows.map(r => cell(r[i])); return hash((o ? c : c.sort()).join(S)); }, all = (rows, ix, o) => { const c = rows.map(r => ix.map(i => cell(r[i])).join(S)); return hash((o ? c : c.sort()).join("\n")); };
+const want = (rows, o) => { const n = rows[0] ? rows[0].length : 0, ix = Array.from({ length: n }, (_, i) => i); return { n: rows.length, c: ix.map(i => col(rows, i, o)), h: all(rows, ix, o), ...(o ? { o: 1 } : {}) }; };
+// "" when it matches, otherwise what is different: rows, cols, order, values
+const table = (rows, w) => { const m = rows[0] ? rows[0].length : 0; if (rows.length !== w.n) return "rows"; if (m < w.c.length || (m > w.c.length && !w.more)) return "cols"; const mine = Array.from({ length: m }, (_, i) => col(rows, i, w.o)), pick = w.c.map(h => mine.map((x, i) => x === h ? i : -1).filter(i => i >= 0)); if (pick.some(p => !p.length)) { if (w.o) { const un = Array.from({ length: m }, (_, i) => col(rows, i, 0)); if (w.u && w.u.every(h => un.includes(h))) return "order"; } return "values"; }
+  const go = (k, ix) => k === pick.length ? all(rows, ix, w.o) === w.h : pick[k].some(i => !ix.includes(i) && go(k + 1, ix.concat(i))); return go(0, []) ? "" : "values"; };
+const num = t => { const x = t.replace(/(\d),(?=\d{3}(\D|$))/g, "$1"); return /^[+-]?(0|[1-9]\d*)(\.\d+)?$/.test(x) ? String(Math.round(Number(x) * 1e6) / 1e6) : /^nan$/i.test(x) ? "nan" : x; };
+const words = s => (String(s).replace(/Decimal\('([^']*)'\)/g, " $1 ").replace(/np\.\w+\(([^()]*)\)/g, " $1 ").match(/[\p{L}\p{N}_'+\-.:=/]+/gu) || []).map(t => t.replace(/^['.:=]+|['.:]+$/g, "")).filter(Boolean).map(num);
+const inside = (all, part) => { for (let i = 0; i + part.length <= all.length; i++) if (part.every((x, k) => all[i + k] === x)) return true; return false; };
+const plain = s => String(s).replace(/(?<![\d.])\d{1,3}(?:,\d{3})+(?!\d)/g, x => x.replace(/,/g, ""));
+const said = (out, alts) => { const a = words(out), b = words(plain(out)); return alts.some(g => g.every(p => inside(a, words(p)) || inside(b, words(p)))); };
+// what the learner typed in as an answer: anything printed as it stands, and any value that was not in the starting code
+const STR = /(["'])(?:\\.|(?!\1).)*\1/g, lits = c => { const s = c.match(STR) || []; return words(s.map(x => x.slice(1, -1)).join(" ") + " " + (c.replace(STR, " ").match(/(?<![\w.])\d[\d_]*(\.\d+)?/g) || []).join(" ").replace(/_/g, "")); };
+const typed = (code, alts, start) => { const clean = c => c.replace(/#.*$/gm, "").replace(/\bassert\b.*$/gm, ""), c = clean(code), s0 = clean(start || ""); if (s0.trim() && words(c).join(" ") === words(s0).join(" ")) return false; const had = lits(s0), w = lits(c.replace(/(==|!=|<=|>=|<|>)\s*[\w."'-]+/g, " ")).filter(x => !had.includes(x)).concat(lits((c.match(/\bprint\s*\(.*/g) || []).join("\n"))); return alts.some(g => g.every(p => words(p).every(x => w.includes(x)))); };
+const api = { want, table, said, typed, words, hash }; if (typeof module !== "undefined" && module.exports) module.exports = api; else root.DFPrint = api;
+})(typeof window !== "undefined" ? window : globalThis);
